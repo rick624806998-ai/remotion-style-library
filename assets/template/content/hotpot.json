@@ -1,0 +1,101 @@
+{
+  "id": "digital-human-coffee-template-demo-v4-8480ms",
+  "sourceStartMs": 0,
+  "durationMs": 8480,
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "captions": [
+    {
+      "text": "不用露脸",
+      "startMs": 0,
+      "endMs": 920,
+      "timestampMs": null,
+      "confidence": 0.833716
+    },
+    {
+      "text": "不用背词",
+      "startMs": 1000,
+      "endMs": 2180,
+      "timestampMs": null,
+      "confidence": 0.856923
+    },
+    {
+      "text": "数字人帮你",
+      "startMs": 2380,
+      "endMs": 3400,
+      "timestampMs": null,
+      "confidence": 0.878089
+    },
+    {
+      "text": "把话说完",
+      "startMs": 3400,
+      "endMs": 4460,
+      "timestampMs": null,
+      "confidence": 0.985801
+    },
+    {
+      "text": "省下的时间",
+      "startMs": 5020,
+      "endMs": 6280,
+      "timestampMs": null,
+      "confidence": 0.990549
+    },
+    {
+      "text": "去喝杯咖啡",
+      "startMs": 6400,
+      "endMs": 7540,
+      "timestampMs": null,
+      "confidence": 0.92995
+    },
+    {
+      "text": "不好吗",
+      "startMs": 7620,
+      "endMs": 8480,
+      "timestampMs": null,
+      "confidence": 0.975651
+    }
+  ],
+  "assets": {
+    "presenter": "source.mp4",
+    "portrait": "portrait.jpg",
+    "detail": "detail.jpg"
+  },
+  "facts": [
+    "口播说明不用露脸、不用背词，数字人帮用户把话说完。",
+    "口播把省下的时间与喝咖啡联系；不量化节省时长或效率比例。",
+    "附带画面均从本次数字人原片提取，无外部商品素材。"
+  ],
+  "measurements": {
+    "kind": "authored_semantic_scene_seconds",
+    "labels": [
+      "免露脸",
+      "免背词",
+      "数字人代说",
+      "咖啡时间"
+    ],
+    "values": [
+      1.12,
+      1.32,
+      2.56,
+      3.48
+    ],
+    "source": "本次分镜帧边界0/28/61/125/212除以25fps；不是数字人省时或效率统计。"
+  },
+  "beatBoundariesFrames": [
+    0,
+    28,
+    61,
+    125,
+    212
+  ],
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "transcriptionMethod": "Local Whisper small/tiny cross-check plus waveform quiet-gap calibration; no manual listening approval claimed.",
+  "legacyContentFilename": "hotpot.json retained only for Skill manager compatibility; every content binding is replaced.",
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "presentationVersion": "4.0.0",
+  "treatment_id": "template-demo-v4",
+  "demoPurpose": "Template selection demo: original speaker leads outside authored opaque primary-animation intervals; each style has at least71 actual animation-primary frames of212.",
+  "purpose": "template_demo"
+}

@@ -1,0 +1,110 @@
+{
+  "scope": "rules-and-tooling-only; no new video rendering or aesthetic certification",
+  "skillVersion": "1.2.0",
+  "historicalRenderBaselineVersion": "1.1.0",
+  "all_pass": true,
+  "skill_validation": [
+    {
+      "path": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+      "exit_code": 0,
+      "output": "Skill is valid!"
+    },
+    {
+      "path": "C:\\Users\\Admin\\.codex\\skills\\remotion-style-library",
+      "exit_code": 0,
+      "output": "Skill is valid!"
+    }
+  ],
+  "canonical_and_installed_equal": true,
+  "files": {
+    "SKILL.md": "d2e3142e736d4abf0015c8717eb2a2bcbc7bfec490426a4457ec882991473925",
+    "references/presentation-policy.md": "182a345389b248a655221b51c22f300fd53f3791169b4658d089ad4866df33e9",
+    "references/presentation-policy-schema.md": "708ce5552c85f863d1c484608eac6ff815d7ba8a285029a4c17a0991aed44667",
+    "references/adapt-new-content.md": "47dc46db1504e0235997604488e7c9773abf1511357a4c914fed0a7832fc1614",
+    "references/reproduce-and-switch.md": "8206ff9e38f69da0d470a3e2019f887f7aa344bd59797c87419259345bebfc24",
+    "references/quality-and-version.md": "a0f3bef3db10207a951527e58d3f9474b6df0ce96fd9a6705e1381ba1ad3658e",
+    "references/install-and-runtime.md": "991042978ab5e40960031863752759e9e61ca1428db193acb94c9a470735ff4d",
+    "references/style-index.md": "d52113d94e4c3ef52d3f4e77001b03eab7201be49398c30427d1fa7b5abbc735",
+    "scripts/manage.py": "82534e47feb1592c24d038438bb25ac0fc3b2a33cc7ab71eba7f49b45fe866be",
+    "scripts/presentation_policy.py": "f479837bb88d88e4fceb8454c90d458ce7e0f427c04d51178aaddf73ffb900e4",
+    "scripts/presentation_guard.mjs": "689e1d1b116887731b5387fe86bf30ee586ab9f49c22bf5a541004470a77666a",
+    "tests/test_presentation_policy.py": "504e3d51783c8104aa6e2619e750e18a23a56949765304a2faa00588fdbafc9c",
+    "assets/template/AGENTS.md": "b4351856497b55bc86184bcaaa3d894295594ff52f066beb51747b2f5305b950",
+    "assets/template/README.md": "0d8346c8fe95ecab1a8df72b56aeaf0a2bff675cecbbc0c81bf391a87617b2a4",
+    "assets/template/docs/WORKFLOW.md": "ab1c7b26f985d6d405472eaac587bdc29a604bb510c76e6bc87bc5e910e1acee",
+    "assets/template/docs/presentation-policy.md": "182a345389b248a655221b51c22f300fd53f3791169b4658d089ad4866df33e9",
+    "assets/template/docs/presentation-policy-schema.md": "708ce5552c85f863d1c484608eac6ff815d7ba8a285029a4c17a0991aed44667"
+  },
+  "existing_prepolicy_project_expected_rejection": {
+    "exit_code": 1,
+    "result": {
+      "version": 1,
+      "phase": "planning",
+      "status": "fail",
+      "planning": {
+        "pass": false,
+        "errors": []
+      },
+      "actual_qa_pass": false,
+      "new_policy_compliant": false,
+      "all_pass": false,
+      "automatic_visual_judgement": false,
+      "evidence_scope": "File/hash integrity and explicitly recorded visual/motion reviews only; no automatic judgement of primary visual role,subject completeness,or style quality.",
+      "selected_clip_count": 1,
+      "expected_clips": [
+        [
+          "doodle",
+          "A"
+        ]
+      ],
+      "missing_clips": [],
+      "clips": [
+        {
+          "clip_id": "doodle-A",
+          "style_id": "doodle",
+          "variant": "A",
+          "purpose": "final_video",
+          "status": "fail",
+          "planning_sha256": "49f2fdca5e4d392b5787c4817e150c881b4b5eab4a83cbcc81d0a90f981e1557",
+          "planning": {
+            "pass": false,
+            "errors": [
+              "segments must describe the complete clip",
+              "Segment union must cover the whole clip without gaps",
+              "hotpot: customer photo never receives its own full-screen primary foreground exposure; blur backdrop/supporting cards do not count",
+              "beef: customer photo never receives its own full-screen primary foreground exposure; blur backdrop/supporting cards do not count"
+            ]
+          },
+          "actual_qa": {
+            "status": "pending",
+            "pass": false,
+            "issues": []
+          },
+          "animation": {
+            "required_frames": 0,
+            "declared_unique_primary_frames": 0,
+            "union_intervals": [],
+            "required_seconds": 0.0,
+            "qualifying_segment_ids": []
+          },
+          "customer_asset_exposure": {
+            "hotpot": {
+              "qualifying_segment_ids": [],
+              "explicit_exception": null
+            },
+            "beef": {
+              "qualifying_segment_ids": [],
+              "explicit_exception": null
+            }
+          },
+          "render_sha256": null,
+          "new_policy_compliant": false,
+          "all_pass": false
+        }
+      ],
+      "policy_file": "E:\\AI Project\\自动剪辑\\hotpot-doodle-final\\content\\presentation-policy.json",
+      "policy_sha256": "949348bcc210fa0a9e8fd5156f282984cca8ae8462237f559fd6b6c5ff47a73e"
+    }
+  },
+  "backup": "E:\\AI Project\\自动剪辑\\制作输出\\skills\\backups\\remotion-style-library_before_sync_v1.2.0.zip"
+}

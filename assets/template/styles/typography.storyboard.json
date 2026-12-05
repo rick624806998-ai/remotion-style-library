@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "typography-hidden",
+      "duration": 28,
+      "layout": "a-stacked-forward",
+      "motion": "kinetic-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "typography-script",
+      "duration": 33,
+      "layout": "a-stacked-forward",
+      "motion": "kinetic-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "typography-avatar",
+      "duration": 64,
+      "layout": "a-stacked-forward",
+      "motion": "kinetic-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "typography-coffee",
+      "duration": 87,
+      "layout": "a-stacked-forward",
+      "motion": "kinetic-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "B": [
+    {
+      "id": "typography-hidden",
+      "duration": 28,
+      "layout": "b-staggered-reverse",
+      "motion": "kinetic-editorial-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "typography-script",
+      "duration": 33,
+      "layout": "b-staggered-reverse",
+      "motion": "kinetic-editorial-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "typography-avatar",
+      "duration": 64,
+      "layout": "b-staggered-reverse",
+      "motion": "kinetic-editorial-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "typography-coffee",
+      "duration": 87,
+      "layout": "b-staggered-reverse",
+      "motion": "kinetic-editorial-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 60,
+      "duration": 84,
+      "layout": "a-full-editorial-two-line-recomposition",
+      "motion": "Characters stagger/translate/rotate into two bold rows,then recompose by speech phase;accent mask and full-width traveling baseline.",
+      "transition": "opaque-full-canvas-semantic-cut;internal-authored-motion",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 60,
+      "duration": 84,
+      "layout": "b-full-vertical-column-and-side-word",
+      "motion": "Main word becomes vertical column,secondary word moves to right;reverse character reveal and vertical structural rules.",
+      "transition": "opaque-full-canvas-semantic-cut;internal-authored-motion",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "treatment_id": "template-demo-v4",
+  "createdLocal": "2026-11-05T19:48:46.292808+08:00",
+  "all_pass": true,
+  "reviewed_variant": "A",
+  "styles": [
+    {
+      "id": "doodle",
+      "style_id": "doodle",
+      "variant": "A",
+      "status": "pass",
+      "render_path": "references/current/06_手绘涂鸦.mp4",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "planning_sha256": "f52c2a3c9bcdf56eb3d12edd6d883fecb93b8863a7984fccdd8498bd705f1f1a",
+      "notes": [
+        "实际编码124帧仍是人物，125首帧已有明确的大钟表主画面，无空场淡入。",
+        "132/144/159可见指针、外圈与弯箭头逐步变化；160之前没有咖啡图形。160开始咖啡语义，166转化、175杯体成形，191/200/211蒸汽、心形与小钟继续参与主动画。",
+        "主场是笔迹/插画，普通底部字幕独立清楚。咖啡标题使用最终排版，没有旧标题压缩后小钟的问题；211未提前清空主场。"
+      ],
+      "frames": [
+        124,
+        125,
+        132,
+        144,
+        159,
+        160,
+        166,
+        175,
+        191,
+        200,
+        211
+      ],
+      "frame_evidence": [
+        {
+          "path": "docs/qa/proof/doodle/encoded-f124.jpg",
+          "sha256": "f86ba54917a35559752ca173ec1e504d0557c716a9f109357899c669ed0132d3",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f125.jpg",
+          "sha256": "be78d9c7a1385af5e647bd65d8cdc59f1dba901c35b960884659cdb727d1ce22",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f132.jpg",
+          "sha256": "0a6a2f411ec7d9e5d608660b57e03a43b309c38c84eb217525e1522fae0be01b",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f144.jpg",
+          "sha256": "d6d7d983bfab42605175b01c73aead6ab7b4633df26c3c99808b22d003c9d0c8",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f159.jpg",
+          "sha256": "3e26d771fa0b230a8d18c43ead092542ce1126ffc01ea50cb799106654a06921",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f160.jpg",
+          "sha256": "ce0f67b13bed5513e5234815e9b7abddd9f5c1529b7fc5d72e443c9faba964f0",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f166.jpg",
+          "sha256": "b6e7220ecf6354667c65c5c5598504d0bc3f74d28a6fcc6f4b1c904b6655df8b",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f175.jpg",
+          "sha256": "8f326f36ee635c3dfbd54c57c494cc5e776820cca65c6ea98f9c426ed496f4b9",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f191.jpg",
+          "sha256": "e4a7ea4e16447059e31d158f6c606941baf46945a5f696e8fe9edc67b21908de",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f200.jpg",
+          "sha256": "4540f61ead1e754bf071b07e0e0ee7790bf245af81ec0c7218dd961781a36b74",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f211.jpg",
+          "sha256": "085c79910523ec92c21473169d69f2adde75dd83c933f7c2099656373193bd72",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/doodle/encoded-contact.jpg",
+      "contact_sha256": "54895c7957e31e8cb7a5ad07cef3a54afe70eb4c99ab11ee59e27e5ca7c88ef9",
+      "primary_interval": [
+        125,
+        212
+      ],
+      "primary_frames_planned": 87,
+      "primary_lead_review": "Sampled encoded sequence confirms the authored full-canvas style-animation stage is visually primary throughout the supplied primary checkpoints, with actual motion progression. Planned duration is not a pixel-area measurement.",
+      "hash_checks": {
+        "reference_mp4_matches_manifest": true,
+        "output_mp4_matches_reference": true,
+        "all_supplied_encoded_frame_hashes_match": true
+      },
+      "source_sha256": "257495e1ae0275013e6aea4b56596cf5eb697a2201013cc16ca4e136b7fe8028"
+    },
+    {
+      "id": "paper",
+      "style_id": "paper",
+      "variant": "A",
+      "status": "pass",
+      "render_path": "references/current/07_拼贴剪纸.mp4",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "planning_sha256": "b6bb28f6499e37119c1463e89df4df519cd845f44c7fbd6558f233769a065ee6",
+      "notes": [
+        "实际编码59帧人物到60帧直接进入完整纸偶和撕纸工作台，首帧不空白。",
+        "64/75/85/100纸偶手臂、纸条位置和层叠角度有可见定格变化；125开始纸钟，136/143纸钟放大且角色上移，144按计划回人物。",
+        "纸片文字完整、剪纸角色与字幕分离；本段围绕数字人传话/时间，没有提前出现咖啡或虚构效率数字。"
+      ],
+      "frames": [
+        59,
+        60,
+        64,
+        75,
+        85,
+        100,
+        124,
+        125,
+        136,
+        143,
+        144
+      ],
+      "frame_evidence": [
+        {
+          "path": "docs/qa/proof/paper/encoded-f059.jpg",
+          "sha256": "18123a68af6dd41a4deddf4b58835cc99f652b0a490ec0d770787ca7b3f07f0f",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f060.jpg",
+          "sha256": "446c99a1812c2dee891caac171c1e30626796f4fc6c3e462df543ec955b2c198",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f064.jpg",
+          "sha256": "45d77c9cf1b9dc4c1595fd5081c09574e86ab32b2a209d9ff014d9a356ec9a25",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f075.jpg",
+          "sha256": "5a9d5a824fac576f5c0dfa263bee2fb5e64044aeefd613fa6b684dea2c8fc6ec",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f085.jpg",
+          "sha256": "63b7107ec5aab33fae9e3fa336593b4f059ba4649aff8354bd08b8ad02c4f258",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f100.jpg",
+          "sha256": "979815c3810a4d492ad9ac85d3fccb335fd1f6430a56ddd9219d170e141c8585",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f124.jpg",
+          "sha256": "ccddfcc036ad1457b68afbced5b2451a72ea143c26ec9f2aa5176927680959d1",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f125.jpg",
+          "sha256": "eea6fc21b3097e3dd611638b946ee54a4af50115d7d13d11f10f1c498ac83891",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f136.jpg",
+          "sha256": "2a7eee76f5b6106563f95996b263eaf563430766df3ef5475c74836dac0f4e53",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f143.jpg",
+          "sha256": "b3406f053cc701db5d6a75be3766115ff521f69a1a637d79bff7917fe954d93c",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f144.jpg",
+          "sha256": "32ca7b39b611c414ce449220910898cca1b291d220bfc61951d79930c97a3906",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/paper/encoded-contact.jpg",
+      "contact_sha256": "30c14783fae783c43a5088306dc0420fbf748b26cc1d08379e11418db3a965b2",
+      "primary_interval": [
+        60,
+        144
+      ],
+      "primary_frames_planned": 84,
+      "primary_lead_review": "Sampled encoded sequence confirms the authored full-canvas style-animation stage is visually primary throughout the supplied primary checkpoints, with actual motion progression. Planned duration is not a pixel-area measurement.",
+      "hash_checks": {
+        "reference_mp4_matches_manifest": true,
+        "output_mp4_matches_reference": true,
+        "all_supplied_encoded_frame_hashes_match": true
+      },
+      "source_sha256": "38d1bf7cb5c57d194dbae13cdde5a31ccc658d6f7f7bc158162097aa564205b2"
+    },
+    {
+      "id": "pixel",
+      "style_id": "pixel",
+      "variant": "A",
+      "status": "pass",
+      "render_path": "references/current/08_复古像素.mp4",
+      "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "planning_sha256": "7f30045ddbc064abafed42b212006d26114219a3b4d968cd16dc91b193b3c5b3",
+      "notes": [
+        "实际编码59帧人物到60帧完整低分辨率游戏主场，机器人、路线和话框已有明确主视觉。",
+        "64/75/85/100机器人位置/步态、话句和进度砖随帧改变；125小机器人已在下方，与上方按像素行构建的大钟完全分离，原混叠修复已进入最终MP4。",
+        "136/143大钟完成，144回到人物；中文、状态框、普通字幕完整可读，未以普通字幕或单条进度装饰冒充整个主动画。"
+      ],
+      "frames": [
+        59,
+        60,
+        64,
+        75,
+        85,
+        100,
+        124,
+        125,
+        136,
+        143,
+        144
+      ],
+      "frame_evidence": [
+        {
+          "path": "docs/qa/proof/pixel/encoded-f059.jpg",
+          "sha256": "f389d0e3b63f1f125691e1c650ef3d382ae0f7423ff2d20c942ea9ea852892dc",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f060.jpg",
+          "sha256": "3efaafbbe7d646b513ac282c581343dbde082e4211506023904a6922bdf54875",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f064.jpg",
+          "sha256": "2eab48e96d1fe249920d2c21f45b3432d47416c86e3bafb503399778d6aa74aa",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f075.jpg",
+          "sha256": "09011f1977d9171810dc0bf3761c6da0e7e44c24370d6115c0d30969fcb60564",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f085.jpg",
+          "sha256": "9fa2de69aab41ff9043705dc71bcc10eb2f0bda0d22a79442309a00d23a026b3",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f100.jpg",
+          "sha256": "148cdb1d839390dd3f0be3f5348e3bd6c0c342b0be7617433ebb006aabbc437a",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f124.jpg",
+          "sha256": "485980eb9ee60d26c3d90c3ba62bdb239ca2118569727b792d2e801b1fabb089",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f125.jpg",
+          "sha256": "ad3eb0799b0ca4ca5ab6e53f203d7535e77d14c77b29ca9421556a032e515ab4",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f136.jpg",
+          "sha256": "15262b3b937f527683dd3c3c5e729d45d415058decdd2cf3440199e79c484348",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f143.jpg",
+          "sha256": "afb98dd65dfc45d436598689aa5f98fee14271a6372c4cebf36b7c2aa89acf67",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f144.jpg",
+          "sha256": "77b6e8e8cbb0dc66d390271d1b7bc67b1be620927ebbbff67ef8fd038b57996a",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/pixel/encoded-contact.jpg",
+      "contact_sha256": "6b9297b911e2724849fd46d27118dcd901ceeb5d22edf975e762eb5e149652f0",
+      "primary_interval": [
+        60,
+        144
+      ],
+      "primary_frames_planned": 84,
+      "primary_lead_review": "Sampled encoded sequence confirms the authored full-canvas style-animation stage is visually primary throughout the supplied primary checkpoints, with actual motion progression. Planned duration is not a pixel-area measurement.",
+      "hash_checks": {
+        "reference_mp4_matches_manifest": true,
+        "output_mp4_matches_reference": true,
+        "all_supplied_encoded_frame_hashes_match": true
+      },
+      "source_sha256": "78998c1fabcc824f20431b7dcca5534436f9cbaf9afcbfbaf5fea4797d0154f7"
+    },
+    {
+      "id": "three-d",
+      "style_id": "three-d",
+      "variant": "A",
+      "status": "pass",
+      "render_path": "references/current/09_3D动画.mp4",
+      "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "planning_sha256": "a55a4ffc252cad1687cb745f41cd4d7f37f4ca6771da7b915ded399cbe9399f3",
+      "notes": [
+        "实际编码124帧人物到125帧真实钟表、实体台、地面阴影和灯光主场，首帧主体清楚。",
+        "132/144/159镜头、钟面角度、手部与立体小物可见变化；160才切咖啡语义，166小杯进入，175/191/200/211杯体向前景放大并保持蒸汽、波形和阴影。",
+        "模型盖沿/杯身/表盘自然呈现体积和高光，未裁主模型；字幕与模型分区。最终211仍保持完整3D主场，不以空白凑时长。"
+      ],
+      "frames": [
+        124,
+        125,
+        132,
+        144,
+        159,
+        160,
+        166,
+        175,
+        191,
+        200,
+        211
+      ],
+      "frame_evidence": [
+        {
+          "path": "docs/qa/proof/three-d/encoded-f124.jpg",
+          "sha256": "6d62f90362cd31c7632f3ab5e9848f66abc092a2e6348f8fe1c44db710d41b2a",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f125.jpg",
+          "sha256": "b5aefd94b064e6815bfa9d00b5a7df6477059c7575f624cb1ce7f47a21473415",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f132.jpg",
+          "sha256": "5503475e0456aaf1d6d5590ee2a848e0f65e38d8b15f462c595127785fa2dbd8",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f144.jpg",
+          "sha256": "3de7f3e011ff9cbc91264570786e7312859740a0fd1231263b14361318c8ce29",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f159.jpg",
+          "sha256": "4ebafb724a49eeac2512209aaddfb19f6fd4e731c28b85f5e5a00d7fe00747f7",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f160.jpg",
+          "sha256": "a7f72287133c8a351d39b1d2c8621435f25fa5247efe82fd9362beb4265c9bd0",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f166.jpg",
+          "sha256": "8c5806bc19a7ac2cf6efcb600767a502aaeab1c944fa9c2e7b4143f67f7a1427",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f175.jpg",
+          "sha256": "e72f5f04b5e1cbe71119cd31ff58daa07d26262b0bffb3e170dd973f82e59bd9",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f191.jpg",
+          "sha256": "709feedfcebffcdf954de08028a54c2f51cded0649ea0b014a9fb0ab3e3df68b",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f200.jpg",
+          "sha256": "9b48f71b5ad81b6def6d49e315a0fa6c2687a280dda34fdd0476adf8baa9b539",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f211.jpg",
+          "sha256": "de7e710cb16b9f492eeff845a77b2b5b64de6b168072218df254d4503f6136ba",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/three-d/encoded-contact.jpg",
+      "contact_sha256": "55fa24401ab93b0b088cf5d30b4bb30ad2eacf96d9f157b6f6b839c0b766ffe2",
+      "primary_interval": [
+        125,
+        212
+      ],
+      "primary_frames_planned": 87,
+      "primary_lead_review": "Sampled encoded sequence confirms the authored full-canvas style-animation stage is visually primary throughout the supplied primary checkpoints, with actual motion progression. Planned duration is not a pixel-area measurement.",
+      "hash_checks": {
+        "reference_mp4_matches_manifest": true,
+        "output_mp4_matches_reference": true,
+        "all_supplied_encoded_frame_hashes_match": true
+      },
+      "source_sha256": "906a311ba0132b9cf22ed9559d07d44002a75e1c201f9d1349fc6915b6f7d806"
+    }
+  ],
+  "blocking_issues": [],
+  "scope": {
+    "files": 4,
+    "encoded_frames": 44,
+    "method": "Actually viewed all four supplied encoded-contact.jpg sequences from the final MP4 extractions,11 full-frame samples per style; independently hashed the references/current MP4, actual output MP4 and each supplied encoded frame. No new extraction, copy or render was performed.",
+    "limits": "Bounded sampled-sequence review, not realtime playback, not listening/audio approval, not every-intermediate-frame inspection. This report covers these four actual A MP4s only; B remains independently reviewed stills, with no encodedB proof claim.",
+    "planning_hash_source": "Exact planning_sha256 values carried from the current extraction manifests; central policy validation remains with the policy owner."
+  }
+}

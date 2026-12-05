@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 4,
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "showcase": {
+    "from": 60,
+    "duration": 84,
+    "layout": "b-fullscreen-diagonal-right-machine-left-flow",
+    "motion": "saturated vector shape morph, speaking mouth, moving flow nodes and output ribbons",
+    "transition": "opaque-semantic-cut-in-and-return-to-presenter",
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "presentationTimeline": [
+    {
+      "id": "flat-mg-presenter-intro",
+      "from": 0,
+      "duration": 60,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "flat-mg-primary-animation",
+      "from": 60,
+      "duration": 84,
+      "lead": "style_animation",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "flat-mg-presenter-outro",
+      "from": 144,
+      "duration": 68,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  ],
+  "presenterVisibleIntervals": [
+    {
+      "from": 0,
+      "end": 60
+    },
+    {
+      "from": 144,
+      "end": 212
+    }
+  ],
+  "primary": {
+    "from": 0,
+    "duration": 212,
+    "fullFrame": true,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%",
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "styleId": "flat-mg",
+  "styleVersion": "4.0.0",
+  "composition": "FlatMG",
+  "componentModule": "src/styles/FlatMG.tsx",
+  "variant": "B",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reuseTranscript": true,
+  "reusePreviousStoryboard": false,
+  "signature": {
+    "composition": "full-primary-flat-mg-showcase-v4",
+    "medium": "solid-vector-shapes",
+    "motion": "path-and-shape-morph",
+    "transition": "shape-wipe",
+    "sound": "rubber-morph-pop"
+  },
+  "scenes": [
+    {
+      "id": "flat-mg-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "b-demo-camera-geometric-chain-art-right",
+      "motion": "spring-icon-linked-dots-sliding-labels-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "flat-mg-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "b-demo-script-linked-tiles-art-right",
+      "motion": "spring-document-linked-dots-label-stagger-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "flat-mg-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "b-demo-avatar-message-machine-art-right",
+      "motion": "spring-avatar-speaking-lines-linked-labels-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "flat-mg-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "b-demo-time-to-coffee-chain-art-right",
+      "motion": "clock-completion-to-coffee-steam-linked-pills-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "fingerprint": "dc1b132695b73909a79f8f481d2e146ef46ddcc53117fc62991c14a8fd662245"
+}

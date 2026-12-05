@@ -1,0 +1,378 @@
+{
+  "platform_tested": "Ubuntu 22.04 x86_64 under WSL2, glibc 2.35",
+  "python": "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+  "project": "/root/remotion-style-linux-20261105/项目/十风格项目",
+  "source_skill": "/mnt/e/AI Project/自动剪辑/skill-packages/remotion-style-library",
+  "doctor": {
+    "skillVersion": "1.1.0",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "offlineWindowsRuntime": false,
+    "project": "/root/remotion-style-linux-20261105/项目/十风格项目",
+    "all_pass": true,
+    "checks": [
+      {
+        "check": "Remotion Linux requirement",
+        "pass": true,
+        "result": "ubuntu; glibc 2.35; x86_64; requires glibc >= 2.35 on arm64/x64; Alpine/NixOS unsupported"
+      },
+      {
+        "check": "Node",
+        "pass": true,
+        "result": [
+          "v24.14.0"
+        ]
+      },
+      {
+        "check": "Python scientific runtime (locked versions)",
+        "pass": true,
+        "result": [
+          "3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0]",
+          "1.26.4 1.13.1 10.4.0 6.0.2"
+        ]
+      },
+      {
+        "check": "ffmpeg",
+        "pass": true,
+        "result": [
+          "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+          "built with gcc 8 (Debian 8.3.0-6)",
+          "configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libvmaf --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzvbi --enable-libzimg"
+        ]
+      },
+      {
+        "check": "ffprobe",
+        "pass": true,
+        "result": [
+          "ffprobe version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2007-2024 the FFmpeg developers",
+          "built with gcc 8 (Debian 8.3.0-6)",
+          "configuration: --enable-gpl --enable-version3 --enable-static --disable-debug --disable-ffplay --disable-indev=sndio --disable-outdev=sndio --cc=gcc --enable-fontconfig --enable-frei0r --enable-gnutls --enable-gmp --enable-libgme --enable-gray --enable-libaom --enable-libfribidi --enable-libass --enable-libvmaf --enable-libfreetype --enable-libmp3lame --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-librubberband --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libvorbis --enable-libopus --enable-libtheora --enable-libvidstab --enable-libvo-amrwbenc --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libdav1d --enable-libxvid --enable-libzvbi --enable-libzimg"
+        ]
+      },
+      {
+        "check": "FFmpeg filters needed by QA/preview",
+        "pass": true,
+        "missing": []
+      },
+      {
+        "check": "FFmpeg encoders needed by QA/preview",
+        "pass": true,
+        "missing": []
+      },
+      {
+        "check": "complete Remotion CLI and lock",
+        "pass": true
+      },
+      {
+        "check": "Remotion CLI",
+        "pass": true,
+        "result": [
+          "@remotion/cli 4.0.540",
+          "© 2026 Remotion AG",
+          ""
+        ]
+      },
+      {
+        "check": "Remotion bundled browser",
+        "pass": true,
+        "result": [
+          "Chromium 158.0.8127.2"
+        ]
+      },
+      {
+        "check": "StyleSans",
+        "pass": true
+      },
+      {
+        "check": "StyleHand",
+        "pass": true
+      },
+      {
+        "check": "StyleSerif",
+        "pass": true
+      },
+      {
+        "check": "StyleMono",
+        "pass": true
+      }
+    ]
+  },
+  "typeScript_and_node_tests": {
+    "pass": true,
+    "tests": 9,
+    "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/check-after-default-gl-fix.log"
+  },
+  "baseline_hash_validation": {
+    "pass": true,
+    "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/check-after-default-gl-fix.log"
+  },
+  "chinese_path_style_switch": {
+    "pass": true,
+    "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/switch-hud-B.log"
+  },
+  "native_binary_evidence": {
+    "node": {
+      "path": "/root/remotion-style-linux-20261105/tools/nodejs/bin/node",
+      "ELF": true,
+      "sha256": "e237a2839d0cbdc9a9a2adda1a184afc0f5b20306ffbe923af5686550472d8a8"
+    },
+    "chromium": {
+      "path": "/root/remotion-style-linux-20261105/项目/十风格项目/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
+      "ELF": true,
+      "sha256": "4f6cff93f279fc856ad7eabaa8ebf96d52513ec8bc0808e9896c46768dbf33b7"
+    },
+    "compositor": {
+      "path": "/root/remotion-style-linux-20261105/项目/十风格项目/node_modules/@remotion/compositor-linux-x64-gnu/remotion",
+      "ELF": true,
+      "sha256": "987b641ee4a175b596da1b1fd5a46cf460471869b98c59facfa4199f2d00a1f5"
+    },
+    "ffmpeg": {
+      "path": "/root/remotion-style-linux-20261105/tools/ffmpeg/ffmpeg",
+      "ELF": true,
+      "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+    }
+  },
+  "hud_B_frame95": {
+    "file": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/hud-B-linux-frame095.jpeg",
+    "size": [
+      648,
+      1152
+    ],
+    "pass": true
+  },
+  "short_video_validation": [
+    {
+      "style": "hud",
+      "file": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/HUD-B-linux-short.mp4",
+      "source_linux_file": "/root/remotion-style-linux-20261105/项目/十风格项目/out/HUD-B-linux-short.mp4",
+      "video": {
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": "25/1",
+        "frames": 25,
+        "duration_s": 1.0
+      },
+      "audio": {
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate": "48000",
+        "duration_s": 1.003,
+        "integrated_lufs": -15.59,
+        "true_peak_dbtp": -5.5
+      },
+      "black_intervals": [],
+      "alignment_window_s": [
+        0.3,
+        0.9
+      ],
+      "alignment_lag_samples": 0,
+      "alignment_zero_lag_correlation": 0.9999569393781191,
+      "poster": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/hud-linux-short-frame12.png",
+      "checks": {
+        "h264": true,
+        "dimensions_1080x1920": true,
+        "fps25": true,
+        "frames25": true,
+        "video_duration_1s": true,
+        "audio_AAC_stereo_48k": true,
+        "full_decode": true,
+        "no_black_segment_over_120ms": true,
+        "true_peak_below_minus_1": true,
+        "audio_zero_delay": true
+      },
+      "pass": true
+    },
+    {
+      "style": "three-d",
+      "file": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/ThreeD-linux-short.mp4",
+      "source_linux_file": "/root/remotion-style-linux-20261105/项目/十风格项目/out/ThreeD-linux-short.mp4",
+      "video": {
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": "25/1",
+        "frames": 25,
+        "duration_s": 1.0
+      },
+      "audio": {
+        "codec": "aac",
+        "channels": 2,
+        "sample_rate": "48000",
+        "duration_s": 1.003,
+        "integrated_lufs": -15.65,
+        "true_peak_dbtp": -5.33
+      },
+      "black_intervals": [],
+      "alignment_window_s": [
+        0.3,
+        0.9
+      ],
+      "alignment_lag_samples": 0,
+      "alignment_zero_lag_correlation": 0.9999756486427613,
+      "poster": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/three-d-linux-short-frame12.png",
+      "checks": {
+        "h264": true,
+        "dimensions_1080x1920": true,
+        "fps25": true,
+        "frames25": true,
+        "video_duration_1s": true,
+        "audio_AAC_stereo_48k": true,
+        "full_decode": true,
+        "no_black_segment_over_120ms": true,
+        "true_peak_below_minus_1": true,
+        "audio_zero_delay": true
+      },
+      "pass": true
+    }
+  ],
+  "three_d_GL_regression": {
+    "initial_backend": "angle",
+    "initial_result": "Failed creating WebGL context at frame0",
+    "failure_log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/render-three-d-short.log",
+    "explicit_recovery_backend": "swangle",
+    "recovery_log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/render-three-d-short-swangle.log",
+    "default_fixed_command": "manage.py render --project <Chinese Linux project> --style three-d --frames 35 --scale 0.6",
+    "explicit_GL_override_in_default_fixed_command": false,
+    "default_fix_log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/render-three-d-default-fixed-frame35.log",
+    "default_fix_frame": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/three-d-linux-default-frame35.jpeg",
+    "default_fix_pass": true
+  },
+  "setup_workarounds": [
+    {
+      "issue": "Ubuntu system Python has no ensurepip/pip",
+      "resolution": "Official PyPA virtualenv.pyz created a private project venv; packages installed only there."
+    },
+    {
+      "issue": "WSL Node Chrome downloader failed TLS ECONNRESET",
+      "resolution": "Downloaded the exact matching official Remotion Linux ZIP over host HTTPS and extracted native ELF browser in the Linux dependency tree."
+    },
+    {
+      "issue": "Chrome lacked NSS/NSPR libraries",
+      "resolution": "Downloaded Ubuntu libnspr4 and current jammy libnss3 DEBs, extracted to task user directory, and set only process LD_LIBRARY_PATH. No apt install/update or system config writes."
+    },
+    {
+      "issue": "Task /tmp directory disappeared between invocations",
+      "resolution": "Rebuilt under persistent /root task directory. This was environment-specific, not a Skill content failure."
+    }
+  ],
+  "FFmpeg_scope": "The native full static FFmpeg has blackdetect/loudnorm/overlay/concat/libx264/AAC. Its drawtext filter is absent; root changed preview labels to Pillow PNG overlays separately.",
+  "macOS_tested": false,
+  "Windows_binaries_reused": false,
+  "limits": [
+    "Only native Linux x64 WSL smoke tested; not macOS or bare-metal Linux ARM64.",
+    "Only 25-frame / 1-second HUD and ThreeD MP4s rendered here, plus HUD frame95. No Linux full ten-style 10-second export claim.",
+    "Built-in verify.py expects 250 frames/10 seconds, so this separate verifier applies matching short-video checks instead of falsely accepting or rejecting a different duration.",
+    "Environment required user-local dependency setup; bootstrap was not fully unattended on the first minimal Ubuntu attempt."
+  ],
+  "all_requested_core_checks_pass": true,
+  "visual_review": {
+    "status": "agent-reviewed",
+    "artifact": "linux-smoke-contact.jpg",
+    "observations": [
+      "HUD B第95帧与短片第12帧中文标题/字幕均可读，主图、真人、索引无重叠。",
+      "ThreeD默认修复后的第35帧可见立体锅体、把手、蒸汽、光照与阴影，实拍贴图与人物也正确出现。",
+      "未将像素差异或技术通过当作用户审美批准。"
+    ]
+  },
+  "execution_evidence_scripts": [
+    "setup-persistent.sh",
+    "chrome-user-libs.sh",
+    "chrome-user-libs-finish.sh",
+    "check-and-switch-persistent.sh",
+    "render-smoke.sh",
+    "render-three-d-swangle.sh",
+    "verify-default-gl-fix.sh",
+    "verify_linux_smoke.py"
+  ],
+  "system_mutation_policy": {
+    "apt_install_or_update_executed": false,
+    "global_config_modified": false,
+    "Windows_node_modules_or_exe_reused": false,
+    "task_user_root": "/root/remotion-style-linux-20261105",
+    "NSS_resolution": "Only downloaded DEBs then dpkg-deb -x into task directory; process-local LD_LIBRARY_PATH."
+  },
+  "final_unix_python_launcher_regression": {
+    "synced_files": [
+      "scripts/python.mjs",
+      "package.json",
+      "scripts/freeze_baseline.mjs",
+      "styles/baseline-lock.json"
+    ],
+    "network_or_render_executed": false,
+    "project_venv_python": "/root/remotion-style-linux-20261105/项目/十风格项目/.venv/bin/python",
+    "checks": [
+      {
+        "name": "final_check_after_python_wrapper",
+        "command": [
+          "python3",
+          "/mnt/e/AI Project/自动剪辑/skill-packages/remotion-style-library/scripts/manage.py",
+          "check",
+          "--project",
+          "/root/remotion-style-linux-20261105/项目/十风格项目"
+        ],
+        "exit_code": 0,
+        "pass": true,
+        "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/check-after-python-wrapper.log",
+        "output": "✔ same content, style and version reproduce the same plan (2.746284ms)\n✔ all ten styles route to independent components and valid A/B timelines (2.820338ms)\n✔ Chinese mixed-case style names and composition aliases select the canonical plan (2.08791ms)\n✔ switching style rebuilds the storyboard and preserves content (0.407016ms)\n✔ variant B changes at least two planned scenes for every style (1.38566ms)\n✔ stale content and forged old storyboard cannot pass validation (0.747805ms)\n✔ unknown styles, unsupported duration and inherited storyboards are rejected (0.268673ms)\n✔ data values require provenance and valid numbers (0.223062ms)\n✔ new content cannot silently render with old hotpot bindings (0.20506ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 62.966204\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline.\n"
+      },
+      {
+        "name": "venv_python_wrapper_verify_help",
+        "command": [
+          "node",
+          "scripts/python.mjs",
+          "verify.py",
+          "--help"
+        ],
+        "exit_code": 0,
+        "pass": true,
+        "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/python-wrapper-verify-help.log",
+        "output": "usage: verify.py [-h] [--out OUT]\n                 [--style {all,typography,flat-mg,hud,minimal,data-viz,doodle,paper,pixel,three-d,mixed-media}]\n                 [--variant {A,B}] [--ffmpeg FFMPEG] [--ffprobe FFPROBE]\n\nRead-only MP4 verification plus derived QA artifacts for the ten-style\nlibrary. Usage: python scripts/verify.py --out ../制作输出/hotpot-style-lab-v1\npython scripts/verify.py --style hud --variant B --out ../制作输出/workflow-proof\nMissing videos are failures. Visual differences are review signals, never\naesthetic approval.\n\noptions:\n  -h, --help            show this help message and exit\n  --out OUT             Directory containing the 10 final MP4s\n  --style {all,typography,flat-mg,hud,minimal,data-viz,doodle,paper,pixel,three-d,mixed-media}\n                        Verify only the selected style, or all ten\n  --variant {A,B}       B selects the _B filename and separate QA artifacts\n  --ffmpeg FFMPEG\n  --ffprobe FFPROBE\n"
+      }
+    ],
+    "all_pass": true,
+    "previous_video_and_GL_evidence_preserved": true
+  },
+  "final_asset_lock_regression": {
+    "synced_files": [
+      "scripts/freeze_baseline.mjs",
+      "styles/baseline-lock.json"
+    ],
+    "command": [
+      "python3",
+      "/mnt/e/AI Project/自动剪辑/skill-packages/remotion-style-library/scripts/manage.py",
+      "check",
+      "--project",
+      "/root/remotion-style-linux-20261105/项目/十风格项目"
+    ],
+    "exit_code": 0,
+    "pass": true,
+    "baseline_lock_sha256": "559f29e679a54177b8d700d179e9e63226a158704250a8bd486fe960301d0779",
+    "source_baseline_lock_sha256": "559f29e679a54177b8d700d179e9e63226a158704250a8bd486fe960301d0779",
+    "source_hash_matches": true,
+    "locked_public_asset_count": 19,
+    "locked_public_assets": [
+      "public/fonts/Lora-Variable.ttf",
+      "public/fonts/NotoSansSC-Variable.ttf",
+      "public/fonts/RobotoMono-Variable.ttf",
+      "public/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "public/beef-detail.jpg",
+      "public/beef.jpg",
+      "public/hotpot.jpg",
+      "public/sample.mp4",
+      "public/voice.wav",
+      "public/audio/data-viz.wav",
+      "public/audio/doodle.wav",
+      "public/audio/flat-mg.wav",
+      "public/audio/hud.wav",
+      "public/audio/minimal.wav",
+      "public/audio/mixed-media.wav",
+      "public/audio/paper.wav",
+      "public/audio/pixel.wav",
+      "public/audio/three-d.wav",
+      "public/audio/typography.wav"
+    ],
+    "log": "/mnt/e/AI Project/自动剪辑/skill-packages/runtime-checks/linux-wsl/check-final-asset-lock.log",
+    "network_or_render_executed": false,
+    "previous_video_and_GL_evidence_preserved": true
+  }
+}

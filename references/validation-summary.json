@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "skill": "remotion-style-library",
+  "version": "1.1.0",
+  "preparedAt": "2026-11-05T04:40:11.570241+00:00",
+  "projectBaselineSha256": "559f29e679a54177b8d700d179e9e63226a158704250a8bd486fe960301d0779",
+  "managerSha256": "8c39edccb2a6845cdf778376b552840d76c98732ad8549f39265fdb9d73a539c",
+  "editions": [
+    "portable-source-assets-native-bootstrap",
+    "windows-x64-full-offline"
+  ],
+  "tested": {
+    "windows-x64": {
+      "fullBaselineVideos": 10,
+      "secondsEach": 10,
+      "resolution": "1080x1920",
+      "fps": 25,
+      "technicalChecksPass": true,
+      "ABKeyframesReviewed": 80,
+      "freshProjectSwitchAndFrameRenderPass": true,
+      "finalPrivateRuntimeMinimalPathCheckPass": true
+    },
+    "ubuntu-22.04-wsl2-x64": {
+      "nativeLinuxBinaries": true,
+      "workflowTests": 9,
+      "workflowAndBaselinePass": true,
+      "hudAndThreeDOneSecondVideosPass": true,
+      "noGlFlagThreeDDefaultRenderPass": true,
+      "newPythonNpmLauncherPass": true,
+      "publicAssetHashesValidated": 19
+    }
+  },
+  "notTested": [
+    "macOS-x64",
+    "macOS-arm64",
+    "Linux-arm64",
+    "Claude Code client Skill loading and permissions",
+    "WorkBuddy client Skill loading and permissions"
+  ],
+  "agentInstallRouting": {
+    "format": "standard SKILL.md",
+    "pathTests": "13 mocked-home cases passed; real Claude/WorkBuddy profiles not modified",
+    "officialSources": "references/install-and-runtime.md"
+  },
+  "systemRequirements": {
+    "macOS": "15+ Intel/Apple Silicon; target-machine smoke required",
+    "Linux": "glibc2.35+ x64/arm64; Chrome shared libraries required; ARM64 not tested",
+    "WindowsOffline": "x64"
+  },
+  "reportFiles": [
+    {
+      "file": "references/validation/agent-install-paths.json",
+      "sha256": "dd94ce28858aa47f0ab5ffda4dc68e41e9b38f28379d4b9c66b1fcc73cf146ca"
+    },
+    {
+      "file": "references/validation/hud-B-linux-frame095.jpeg",
+      "sha256": "37da8709df13a6081c753fa93314ac91b41b4c8ec7da7721a2a7b41f642050fa"
+    },
+    {
+      "file": "references/validation/HUD-B-linux-short.mp4",
+      "sha256": "779b6598716c1d187d465af677b84b76adfba51ecc393d76a3d90d7cceb3c270"
+    },
+    {
+      "file": "references/validation/linux-smoke-contact.jpg",
+      "sha256": "4b76ec5bab193a8a4b9aa8d5bd59d6075b9f6a9e2b318e0313d23581c34b41b0"
+    },
+    {
+      "file": "references/validation/linux-wsl-validation.json",
+      "sha256": "0abf438765eef4499e85f62e7494f22ba63a90ddcaa65becdb4fdd8d3a48ad46"
+    },
+    {
+      "file": "references/validation/render-three-d-default-fixed-frame35.log.txt",
+      "sha256": "b118307fc4aaa36114878d3fd388319d5d33dbf7a4cca5d2a98957e157fda86d"
+    },
+    {
+      "file": "references/validation/render-three-d-short.log.txt",
+      "sha256": "1eb79e3a9f821ae440c2aeaad5d6f27ca106eda9eca8df7949199ea466565026"
+    },
+    {
+      "file": "references/validation/review-port.json",
+      "sha256": "1e40ebbeb2dd8bfcdf61a761327c93b4aec0425231b6b2aec5112393c35144bc"
+    },
+    {
+      "file": "references/validation/three-d-linux-default-frame35.jpeg",
+      "sha256": "a01f183d9a78d7db78c4ba93ac2d73edd43abc8ebe8e4f94411b25465f5324f6"
+    },
+    {
+      "file": "references/validation/ThreeD-linux-short.mp4",
+      "sha256": "3429969803e46f9f103a2c66fa177723e91c7ff1db9b6aa7008c8e9a1a142fa6"
+    },
+    {
+      "file": "references/validation/windows-final-runtime.json",
+      "sha256": "c0d20ff67709dda700cb976f5d23d93f0b30834d13d93b73654a296a12b4aefe"
+    },
+    {
+      "file": "references/validation/windows-forward-test.json",
+      "sha256": "8deed304f312208cf16ef2fbfe241da71473379421a9d073dd70a45472531e18"
+    },
+    {
+      "file": "references/validation/windows-platform-basic.json",
+      "sha256": "cbb49c6691e03bddd914504facb9e1666b878c5db54bd4519a2d68ead77cb18e"
+    }
+  ],
+  "limitations": [
+    "Only executed checks are reported as passed. macOS/ARM64 CI templates have not been run.",
+    "Linux tests use two 1-second clips and keyframes; ten complete baseline videos were rendered and checked on Windows.",
+    "Historical reports may contain original absolute audit paths. All runtime loading uses project-relative paths.",
+    "No model-independent guarantee of creative quality or cross-GPU bit-identical pixels."
+  ]
+}

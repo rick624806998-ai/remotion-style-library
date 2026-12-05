@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261105T042726Z-b1daf73a",
+  "startedAt": "2026-11-05T04:27:26+00:00",
+  "skillDirectory": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+  "manageEntrypoint": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+  "manageSha256AtStart": "6aef81444fb4a6b4345fed2becd8fed38dddc1b4fe6d3c3503a31aa8d56d358e",
+  "workingProject": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+  "reportFile": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.json",
+  "logDirectory": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs",
+  "host": {
+    "system": "Windows",
+    "family": "windows",
+    "machine": "AMD64",
+    "architecture": "x64",
+    "platformKey": "windows-x64",
+    "release": "11",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "macOSVersion": null,
+    "libc": null,
+    "isWSL": false,
+    "pythonVersion": "3.12.10",
+    "pythonExecutable": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe"
+  },
+  "requested": {
+    "install": false,
+    "render": false,
+    "expectedPlatform": "windows-x64"
+  },
+  "networkPolicy": "No dependency install requested; bootstrap runs without --install and npm/pip offline environment flags are set",
+  "validationLevel": "basic-without-render",
+  "stages": [
+    {
+      "name": "preflight",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:26+00:00",
+      "result": {
+        "projectOutsideSkill": true,
+        "projectNewOrEmpty": true,
+        "actualPlatform": "windows-x64"
+      },
+      "durationSeconds": 0.0
+    },
+    {
+      "name": "init",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:26+00:00",
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "init",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+        "--mode",
+        "baseline",
+        "--offline"
+      ],
+      "cwd": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105",
+      "stdoutLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\init.stdout.log",
+      "stderrLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\init.stderr.log",
+      "returnCode": 0,
+      "stdoutTail": "Copying complete offline Remotion dependencies...\nWorking project created: E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work\n",
+      "stderrTail": "",
+      "result": {
+        "returnCode": 0
+      },
+      "durationSeconds": 13.719
+    },
+    {
+      "name": "bootstrap",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:39+00:00",
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "bootstrap",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work"
+      ],
+      "cwd": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+      "stdoutLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\bootstrap.stdout.log",
+      "stderrLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\bootstrap.stderr.log",
+      "returnCode": 0,
+      "stdoutTail": "Runtime dependencies ready. Run doctor, then check or render.\n",
+      "stderrTail": "",
+      "result": {
+        "returnCode": 0
+      },
+      "durationSeconds": 0.375
+    },
+    {
+      "name": "doctor",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:40+00:00",
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "doctor",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work"
+      ],
+      "cwd": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+      "stdoutLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\doctor.stdout.log",
+      "stderrLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\doctor.stderr.log",
+      "returnCode": 0,
+      "stdoutTail": "ject\": \"E:\\\\AI Project\\\\自动剪辑\\\\制作输出\\\\platform-smoke-20261105\\\\windows-work\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"check\": \"Remotion Windows requirement\",\n      \"pass\": true,\n      \"result\": \"Windows amd64; this edition supports Windows x64\"\n    },\n    {\n      \"check\": \"Node\",\n      \"pass\": true,\n      \"result\": [\n        \"v24.14.0\"\n      ]\n    },\n    {\n      \"check\": \"Python scientific runtime (locked versions)\",\n      \"pass\": true,\n      \"result\": [\n        \"3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]\",\n        \"1.26.4 1.13.1 10.4.0 6.0.2\"\n      ]\n    },\n    {\n      \"check\": \"ffmpeg\",\n      \"pass\": true,\n      \"result\": [\n        \"ffmpeg version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers\",\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\n      ]\n    },\n    {\n      \"check\": \"ffprobe\",\n      \"pass\": true,\n      \"result\": [\n        \"ffprobe version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2024 the FFmpeg developers\",\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\n      ]\n    },\n    {\n      \"check\": \"FFmpeg filters needed by QA/preview\",\n      \"pass\": true,\n      \"missing\": []\n    },\n    {\n      \"check\": \"FFmpeg encoders needed by QA/preview\",\n      \"pass\": true,\n      \"missing\": []\n    },\n    {\n      \"check\": \"complete Remotion CLI and lock\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"Remotion CLI\",\n      \"pass\": true,\n      \"result\": [\n        \"@remotion/cli 4.0.540\",\n        \"© 2026 Remotion AG\",\n        \"\"\n      ]\n    },\n    {\n      \"check\": \"Remotion bundled browser\",\n      \"pass\": true,\n      \"result\": [\n        \"Chromium 158.0.8127.2\"\n      ]\n    },\n    {\n      \"check\": \"StyleSans\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleHand\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleSerif\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleMono\",\n      \"pass\": true\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "result": {
+        "returnCode": 0
+      },
+      "durationSeconds": 18.375
+    },
+    {
+      "name": "doctor-report",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:58+00:00",
+      "result": {
+        "file": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work\\docs\\environment-check.json",
+        "sha256": "ff79324de89f00cea5b319250160deac5792f01dfc84768d0b48969967a9c97f",
+        "all_pass": true,
+        "checks": [
+          {
+            "check": "Remotion Windows requirement",
+            "pass": true,
+            "result": "Windows amd64; this edition supports Windows x64"
+          },
+          {
+            "check": "Node",
+            "pass": true,
+            "result": [
+              "v24.14.0"
+            ]
+          },
+          {
+            "check": "Python scientific runtime (locked versions)",
+            "pass": true,
+            "result": [
+              "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+              "1.26.4 1.13.1 10.4.0 6.0.2"
+            ]
+          },
+          {
+            "check": "ffmpeg",
+            "pass": true,
+            "result": [
+              "ffmpeg version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+              "built with gcc 13.2.0 (Rev5, Built by MSYS2 project)",
+              "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband"
+            ]
+          },
+          {
+            "check": "ffprobe",
+            "pass": true,
+            "result": [
+              "ffprobe version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2024 the FFmpeg developers",
+              "built with gcc 13.2.0 (Rev5, Built by MSYS2 project)",
+              "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband"
+            ]
+          },
+          {
+            "check": "FFmpeg filters needed by QA/preview",
+            "pass": true,
+            "missing": []
+          },
+          {
+            "check": "FFmpeg encoders needed by QA/preview",
+            "pass": true,
+            "missing": []
+          },
+          {
+            "check": "complete Remotion CLI and lock",
+            "pass": true
+          },
+          {
+            "check": "Remotion CLI",
+            "pass": true,
+            "result": [
+              "@remotion/cli 4.0.540",
+              "© 2026 Remotion AG",
+              ""
+            ]
+          },
+          {
+            "check": "Remotion bundled browser",
+            "pass": true,
+            "result": [
+              "Chromium 158.0.8127.2"
+            ]
+          },
+          {
+            "check": "StyleSans",
+            "pass": true
+          },
+          {
+            "check": "StyleHand",
+            "pass": true
+          },
+          {
+            "check": "StyleSerif",
+            "pass": true
+          },
+          {
+            "check": "StyleMono",
+            "pass": true
+          }
+        ]
+      },
+      "durationSeconds": 0.0
+    },
+    {
+      "name": "check",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:27:58+00:00",
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "check",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work"
+      ],
+      "cwd": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+      "stdoutLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\check.stdout.log",
+      "stderrLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\check.stderr.log",
+      "returnCode": 0,
+      "stdoutTail": "✔ same content, style and version reproduce the same plan (4.1923ms)\n✔ all ten styles route to independent components and valid A/B timelines (16.8912ms)\n✔ Chinese mixed-case style names and composition aliases select the canonical plan (8.3035ms)\n✔ switching style rebuilds the storyboard and preserves content (1.0003ms)\n✔ variant B changes at least two planned scenes for every style (5.1983ms)\n✔ stale content and forged old storyboard cannot pass validation (1.5536ms)\n✔ unknown styles, unsupported duration and inherited storyboards are rejected (0.3722ms)\n✔ data values require provenance and valid numbers (0.4473ms)\n✔ new content cannot silently render with old hotpot bindings (0.3336ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 131.5666\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline.\n",
+      "stderrTail": "",
+      "result": {
+        "returnCode": 0
+      },
+      "durationSeconds": 8.078
+    },
+    {
+      "name": "switch",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:28:06+00:00",
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "switch",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+        "--from",
+        "doodle",
+        "--style",
+        "paper",
+        "--variant",
+        "B"
+      ],
+      "cwd": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work",
+      "stdoutLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\switch.stdout.log",
+      "stderrLog": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-basic.20261105T042726Z-b1daf73a.logs\\switch.stderr.log",
+      "returnCode": 0,
+      "stdoutTail": "doodle A -> plans\\doodle.json | 4 scenes | 0f87f03748e3\npaper B -> plans\\paper.B.json | 4 scenes | b6193ed95a4f\n",
+      "stderrTail": "",
+      "result": {
+        "returnCode": 0
+      },
+      "durationSeconds": 0.25
+    },
+    {
+      "name": "switch-plan",
+      "status": "pass",
+      "startedAt": "2026-11-05T04:28:06+00:00",
+      "result": {
+        "previousFile": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work\\plans\\doodle.json",
+        "targetFile": "E:\\AI Project\\自动剪辑\\制作输出\\platform-smoke-20261105\\windows-work\\plans\\paper.B.json",
+        "previousFingerprint": "0f87f03748e3c640e0092d7810349c0b34c3a493365138972325c171e0bcdb92",
+        "targetFingerprint": "b6193ed95a4f6154d6929813ec2d08689c8abc70424db2744a2178de0edd4ed6",
+        "contentPreserved": true,
+        "storyboardRebuilt": true
+      },
+      "durationSeconds": 0.0
+    }
+  ],
+  "render": {
+    "requested": false,
+    "status": "skipped",
+    "styles": [
+      "doodle",
+      "three-d"
+    ],
+    "frames": [
+      35
+    ],
+    "scale": 0.35,
+    "artifacts": []
+  },
+  "limitations": [
+    "A successful run describes this actual host and selected commands only.",
+    "A no-render run is not proof that rendering works.",
+    "The optional two-keyframe render is not a complete ten-style video/audio/visual acceptance test.",
+    "This script does not validate Codex, Claude Code or WorkBuddy client discovery or permissions.",
+    "A Windows/WSL success does not certify Linux ARM64 or either macOS architecture."
+  ],
+  "allSelectedChecksPass": true,
+  "usedBundledWindowsDependencies": true,
+  "completedAt": "2026-11-05T04:28:06+00:00",
+  "manageSha256AtEnd": "6aef81444fb4a6b4345fed2becd8fed38dddc1b4fe6d3c3503a31aa8d56d358e",
+  "status": "pass",
+  "platformConclusion": "Basic checks passed on this actual host; rendering was not executed."
+}

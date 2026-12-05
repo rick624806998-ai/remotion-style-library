@@ -1,0 +1,213 @@
+{
+  "skill_version": "1.3.0",
+  "all_pass": true,
+  "scope": "Current Windows x64 isolated baseline/new init, frozen-byte/recorded-policy integrity and entrypoint guards. No new render or full-video QA was performed. No macOS/Linux claim.",
+  "baseline_info": {
+    "skillVersion": "1.3.0",
+    "contentFile": "content/hotpot.json",
+    "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+    "treatmentId": "template-demo-v4",
+    "purpose": "template_demo",
+    "durationFrames": 212,
+    "fps": 25,
+    "width": 1080,
+    "height": 1920,
+    "sourceSha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "contentSha256": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57",
+    "policySha256": "2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e",
+    "lockSha256": "2ec5e8c45de478b96e20bb1219e7b771aa36ccf0a9049506dfe8bc808ef434ae",
+    "referenceVideos": [
+      {
+        "styleId": "typography",
+        "file": "references/current/01_文字动画.mp4",
+        "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88"
+      },
+      {
+        "styleId": "flat-mg",
+        "file": "references/current/02_扁平MG.mp4",
+        "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06"
+      },
+      {
+        "styleId": "hud",
+        "file": "references/current/03_科技HUD.mp4",
+        "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060"
+      },
+      {
+        "styleId": "minimal",
+        "file": "references/current/04_商务极简.mp4",
+        "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8"
+      },
+      {
+        "styleId": "data-viz",
+        "file": "references/current/05_数据可视化.mp4",
+        "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28"
+      },
+      {
+        "styleId": "doodle",
+        "file": "references/current/06_手绘涂鸦.mp4",
+        "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272"
+      },
+      {
+        "styleId": "paper",
+        "file": "references/current/07_拼贴剪纸.mp4",
+        "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3"
+      },
+      {
+        "styleId": "pixel",
+        "file": "references/current/08_复古像素.mp4",
+        "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee"
+      },
+      {
+        "styleId": "three-d",
+        "file": "references/current/09_3D动画.mp4",
+        "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598"
+      },
+      {
+        "styleId": "mixed-media",
+        "file": "references/current/10_影像混合.mp4",
+        "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877"
+      }
+    ],
+    "approvalScope": "Packaged A reference videos only; B plans/keyframes are not encoded-video approval. New renders require their own output QA.",
+    "referenceIndex": "references/current-baseline.json",
+    "galleryIndex": "assets/references/index.html"
+  },
+  "projects": {
+    "baseline": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-baseline",
+    "new": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-new"
+  },
+  "dependencies": "node_modules junction to canonical physical dependencies; not copied",
+  "checks": {
+    "baseline_frozen_bytes": {
+      "pass": true,
+      "differences": [],
+      "frozen_dependencies": 89,
+      "content_id": "digital-human-coffee-template-demo-v4-8480ms",
+      "policy_sha256": "2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e",
+      "lock_sha256": "2ec5e8c45de478b96e20bb1219e7b771aa36ccf0a9049506dfe8bc808ef434ae"
+    },
+    "A_current_policy": {
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "presentation-check",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-baseline",
+        "--phase",
+        "rendered",
+        "--style",
+        "all",
+        "--variant",
+        "A",
+        "--render-dir",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-baseline\\references\\current",
+        "--report",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\baseline-A-policy.json"
+      ],
+      "exit_code": 0,
+      "expected_success": true
+    },
+    "B_not_full_pass": {
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "presentation-check",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-baseline",
+        "--phase",
+        "rendered",
+        "--style",
+        "all",
+        "--variant",
+        "B",
+        "--report",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\baseline-B-policy.json"
+      ],
+      "exit_code": 1,
+      "expected_success": false
+    },
+    "new_identity": {
+      "pass": true,
+      "message": "New-content mode still has the shipped baseline binding (digital-human-coffee-template-demo-v4-8480ms). Adapt the actual user media, content identity and storyboards first; the bundled sample is not new input."
+    },
+    "real_guard_injection_idempotence": {
+      "pass": true,
+      "source_and_plan_files_checked": 61
+    },
+    "pending_manager_plan": {
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+        "plan",
+        "--project",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-new",
+        "--style",
+        "hud"
+      ],
+      "exit_code": 1,
+      "expected_success": false
+    },
+    "pending_direct_render": {
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-new\\scripts\\render.mjs",
+        "--style",
+        "hud",
+        "--frames",
+        "75",
+        "--out",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\must-not-render"
+      ],
+      "exit_code": 1,
+      "expected_success": false
+    },
+    "npm_help_no_render": {
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node_modules\\npm\\bin\\npm-cli.js",
+        "run",
+        "render",
+        "--",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_success": true
+    },
+    "direct_help_no_plan": {
+      "command": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-new\\scripts\\plan.mjs",
+        "--help"
+      ],
+      "exit_code": 0,
+      "expected_success": true
+    },
+    "verify_pending_before_imports": {
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-new\\scripts\\verify.py",
+        "--style",
+        "hud",
+        "--out",
+        "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\must-not-verify"
+      ],
+      "exit_code": 1,
+      "expected_success": false
+    },
+    "help_and_blocked_entries_no_writes": {
+      "pass": true
+    },
+    "manager_check": {
+      "pass": true,
+      "scope": "TypeScript noEmit + 8 Node tests + current baseline hashes, no render",
+      "log": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\baseline-check.log",
+      "sha256": "9972e21ebb297c0481d2c689e19c771b61ca23322f293638aa133397b5f5abb8"
+    }
+  },
+  "unit_tests": {
+    "count": 31,
+    "pass": true,
+    "log": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\manager-unit-tests.log",
+    "sha256": "032325a8bd33be30ae3129e1dacc2e92a2c06795c39cc7e465ad5f70a5f8692e"
+  }
+}

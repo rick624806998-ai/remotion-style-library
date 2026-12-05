@@ -1,0 +1,10 @@
+# Commit the portable source-and-assets edition, not target-OS dependency trees.
+/runtime/
+/assets/template/node_modules/
+.venv/
+__pycache__/
+*.log
+
+# Current validation index explicitly references these historical evidence logs.
+!/references/validation/current-1.3.0/unit-windows-v1.3.0-native-runtime-fix.log
+!/references/validation/current-1.3.0/unit-linux-wsl-v1.3.0-native-runtime-fix.log

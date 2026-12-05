@@ -1,0 +1,6 @@
+interface:
+  display_name: "Remotion 十风格视频制作库"
+  short_description: "使用新版十风格样片、独立主动画组件与本地字体，重分镜并验收口播成片"
+  default_prompt: "使用 $remotion-style-library，根据我的口播素材选择目标风格，重新分镜并完成渲染与验收。"
+policy:
+  allow_implicit_invocation: true

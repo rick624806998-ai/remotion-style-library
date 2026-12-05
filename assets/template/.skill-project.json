@@ -1,0 +1,14 @@
+{
+  "skill": "remotion-style-library",
+  "skillVersion": "1.2.0",
+  "mode": "new",
+  "baselineContentId": "hotpot-preferences-10s",
+  "sourcePackage": "remotion-style-library@1.2.0",
+  "presentationPolicyRequired": true,
+  "presentationPolicyVersion": 1,
+  "presentationPolicyStatus": "current-A-recorded-review-pass; B-plans-and-keyframes-only",
+  "purpose": "template_demo",
+  "treatmentId": "template-demo-v4",
+  "currentPresentationReport": "docs/qa/presentation-rendered-A.json",
+  "automaticVisualJudgement": false
+}

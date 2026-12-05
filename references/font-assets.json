@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "retrievedOn": "2026-11-05",
+  "sourceRepository": "https://github.com/google/fonts",
+  "sourceRevision": "bbda7253fc363238b05d97515ca71f8ae49c4fa9",
+  "fontFilesTotalBytes": 19683164,
+  "fontFilesTotalMiB": 18.7713,
+  "under25MB": true,
+  "fonts": [
+    {
+      "file": "assets/template/public/fonts/NotoSansSC-Variable.ttf",
+      "staticFilePath": "fonts/NotoSansSC-Variable.ttf",
+      "cssFamily": "StyleSans",
+      "originalFontFamilies": [
+        "Noto Sans SC"
+      ],
+      "postScriptNames": [
+        "NotoSansSC-Thin"
+      ],
+      "fontVersion": [
+        "Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603"
+      ],
+      "category": "sans",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "sourceRepository": "https://github.com/google/fonts",
+      "sourceRevision": "bbda7253fc363238b05d97515ca71f8ae49c4fa9",
+      "bytes": 17772300,
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "assets/template/public/fonts/NotoSansSC-OFL.txt",
+      "licenseSourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/notosanssc/OFL.txt",
+      "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "unchangedOfficialBinary": true,
+      "customSubsetApplied": false,
+      "unicodeCmapCount": 30890,
+      "cjkUnifiedIdeographsCovered": 27558,
+      "variableAxes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 100.0,
+          "max": 900.0
+        }
+      ],
+      "fontFaceWeightRange": "100 900",
+      "explicitLoadFontWeightsAlternative": [
+        "400",
+        "700",
+        "900"
+      ],
+      "recommendedCssStack": "\"StyleSans\"",
+      "sampleChineseCoverage": {
+        "testedUniqueCharacters": 132,
+        "covered": 132,
+        "missing": ""
+      },
+      "commonChineseSmokeTest": {
+        "testedCharacters": "汉字口播短视频字幕中华人民共和国浓得挂勺骨汤菌菇三倍辣花椒这条街最好吃不断学习问心无愧陌生姓名电商销量餐饮门店产品服务体验",
+        "missing": ""
+      }
+    },
+    {
+      "file": "assets/template/public/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "staticFilePath": "fonts/ZCOOLKuaiLe-Regular.ttf",
+      "cssFamily": "StyleHand",
+      "originalFontFamilies": [
+        "ZCOOL KuaiLe"
+      ],
+      "postScriptNames": [
+        "ZCOOLKuaiLe-Regular"
+      ],
+      "fontVersion": [
+        "Version 2.001"
+      ],
+      "category": "handwritten",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf",
+      "sourceRepository": "https://github.com/google/fonts",
+      "sourceRevision": "bbda7253fc363238b05d97515ca71f8ae49c4fa9",
+      "bytes": 1514968,
+      "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "assets/template/public/fonts/ZCOOLKuaiLe-OFL.txt",
+      "licenseSourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/zcoolkuaile/OFL.txt",
+      "licenseSha256": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+      "unchangedOfficialBinary": true,
+      "customSubsetApplied": false,
+      "unicodeCmapCount": 7053,
+      "cjkUnifiedIdeographsCovered": 6766,
+      "variableAxes": [],
+      "fontFaceWeightRange": "400",
+      "explicitLoadFontWeightsAlternative": [
+        "400"
+      ],
+      "recommendedCssStack": "\"StyleHand\", \"StyleSans\"",
+      "sampleChineseCoverage": {
+        "testedUniqueCharacters": 132,
+        "covered": 132,
+        "missing": ""
+      },
+      "commonChineseSmokeTest": {
+        "testedCharacters": "汉字口播短视频字幕中华人民共和国浓得挂勺骨汤菌菇三倍辣花椒这条街最好吃不断学习问心无愧陌生姓名电商销量餐饮门店产品服务体验",
+        "missing": ""
+      }
+    },
+    {
+      "file": "assets/template/public/fonts/Lora-Variable.ttf",
+      "staticFilePath": "fonts/Lora-Variable.ttf",
+      "cssFamily": "StyleSerif",
+      "originalFontFamilies": [
+        "Lora"
+      ],
+      "postScriptNames": [
+        "Lora-Regular"
+      ],
+      "fontVersion": [
+        "Version 3.008"
+      ],
+      "category": "serif",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/lora/Lora%5Bwght%5D.ttf",
+      "sourceRepository": "https://github.com/google/fonts",
+      "sourceRevision": "bbda7253fc363238b05d97515ca71f8ae49c4fa9",
+      "bytes": 212196,
+      "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "assets/template/public/fonts/Lora-OFL.txt",
+      "licenseSourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/lora/OFL.txt",
+      "licenseSha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "unchangedOfficialBinary": true,
+      "customSubsetApplied": false,
+      "unicodeCmapCount": 778,
+      "cjkUnifiedIdeographsCovered": 0,
+      "variableAxes": [
+        {
+          "tag": "wght",
+          "min": 400.0,
+          "default": 400.0,
+          "max": 700.0
+        }
+      ],
+      "fontFaceWeightRange": "400 700",
+      "explicitLoadFontWeightsAlternative": [
+        "400",
+        "700"
+      ],
+      "recommendedCssStack": "\"StyleSerif\", \"StyleSans\"",
+      "sampleChineseCoverage": {
+        "testedUniqueCharacters": 132,
+        "covered": 0,
+        "missing": "一三不个中也人位倍值偏像分刚加动劲勺占口另各合同味和喝四型多够好字实尊少就己已幕平底影很得心扁拍挂播效文料时有本材来案桌椒止段每汤没派浓涂混清温源火点爱爽片版独画的盖相碰示禁种秒立站笔答类给统置自至花菇菌蒙蘸行补表被要覆解记起辣还这连述通都里重锁锅长间随面音食骨鸦"
+      },
+      "commonChineseSmokeTest": {
+        "testedCharacters": "汉字口播短视频字幕中华人民共和国浓得挂勺骨汤菌菇三倍辣花椒这条街最好吃不断学习问心无愧陌生姓名电商销量餐饮门店产品服务体验",
+        "missing": "三不中习产人体倍共务勺华口吃名和品商国好姓字学幕店得心愧挂播断无最服条椒民汉汤浓生电短花菇菌街视辣这量销门问陌频餐饮验骨"
+      }
+    },
+    {
+      "file": "assets/template/public/fonts/RobotoMono-Variable.ttf",
+      "staticFilePath": "fonts/RobotoMono-Variable.ttf",
+      "cssFamily": "StyleMono",
+      "originalFontFamilies": [
+        "Roboto Mono"
+      ],
+      "postScriptNames": [
+        "RobotoMono-Regular"
+      ],
+      "fontVersion": [
+        "Version 3.001"
+      ],
+      "category": "monospace",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/robotomono/RobotoMono%5Bwght%5D.ttf",
+      "sourceRepository": "https://github.com/google/fonts",
+      "sourceRevision": "bbda7253fc363238b05d97515ca71f8ae49c4fa9",
+      "bytes": 183700,
+      "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "assets/template/public/fonts/RobotoMono-OFL.txt",
+      "licenseSourceUrl": "https://raw.githubusercontent.com/google/fonts/bbda7253fc363238b05d97515ca71f8ae49c4fa9/ofl/robotomono/OFL.txt",
+      "licenseSha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
+      "unchangedOfficialBinary": true,
+      "customSubsetApplied": false,
+      "unicodeCmapCount": 876,
+      "cjkUnifiedIdeographsCovered": 0,
+      "variableAxes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 700.0
+        }
+      ],
+      "fontFaceWeightRange": "100 700",
+      "explicitLoadFontWeightsAlternative": [
+        "400",
+        "700"
+      ],
+      "recommendedCssStack": "\"StyleMono\", \"StyleSans\"",
+      "sampleChineseCoverage": {
+        "testedUniqueCharacters": 132,
+        "covered": 0,
+        "missing": "一三不个中也人位倍值偏像分刚加动劲勺占口另各合同味和喝四型多够好字实尊少就己已幕平底影很得心扁拍挂播效文料时有本材来案桌椒止段每汤没派浓涂混清温源火点爱爽片版独画的盖相碰示禁种秒立站笔答类给统置自至花菇菌蒙蘸行补表被要覆解记起辣还这连述通都里重锁锅长间随面音食骨鸦"
+      },
+      "commonChineseSmokeTest": {
+        "testedCharacters": "汉字口播短视频字幕中华人民共和国浓得挂勺骨汤菌菇三倍辣花椒这条街最好吃不断学习问心无愧陌生姓名电商销量餐饮门店产品服务体验",
+        "missing": "三不中习产人体倍共务勺华口吃名和品商国好姓字学幕店得心愧挂播断无最服条椒民汉汤浓生电短花菇菌街视辣这量销门问陌频餐饮验骨"
+      }
+    }
+  ],
+  "coveragePolicy": {
+    "primaryChinese": "StyleSans is the complete official Noto Sans SC variable TTF, not a custom subtitle-only subset.",
+    "fallback": "Use StyleSans after StyleHand, StyleSerif and StyleMono; the latter Latin families intentionally contain no CJK glyphs.",
+    "verifiedCorpus": "Historical1.1hotpot corpus measurements retained below; binaries unchanged. Currentv4 mixed-script layout is bound by currentVisualReview, not by those historical character counts.",
+    "rareCharacters": "The bundle covers common Simplified Chinese. It does not claim to cover every CJK extension or rare personal-name character; preflight new text with the bundled cmap.",
+    "systemFonts": "No Microsoft fonts are bundled. Portable renderers must use these aliases rather than YaHei, KaiTi, Georgia, Arial or Consolas."
+  },
+  "integration": {
+    "loader": "@remotion/fonts.loadFont",
+    "urlResolution": "staticFile(font.staticFilePath)",
+    "weight": "Prefer FontFace weight ranges for variable fonts; explicit 400/700/900 registrations may reuse the same unchanged variable TTF.",
+    "fallbackWeights": "StyleHand is a real 400-only font. Request 400 for strict matching; synthetic bold is not another bundled face.",
+    "layoutValidation": "Replacement fonts have different glyph metrics from the original system fonts. Rerender the portable reference keyframes and validate wrapping, clipping and caption safe areas."
+  },
+  "redistribution": {
+    "license": "All four font binaries are distributed under their accompanying complete SIL OFL 1.1 licenses.",
+    "requirements": "Retain each font copyright and OFL text. Do not sell the font files alone. Do not rename modified fonts to a reserved font name.",
+    "fontModification": "No font binary modification or custom subsetting was performed."
+  },
+  "currentVisualReview": {
+    "file": "assets/template/docs/qa/style-visual-reviews.json",
+    "sha256": "3cc94dbf56d6d8e4a6ac8010632a8a971aeff5c2d203b4b9eb1af3635d5c7237",
+    "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+    "scope": "Actual current10A encoded-frame review plus explicit StyleSans fallback after Latin-only fonts; no new cmap corpus count claimed."
+  }
+}

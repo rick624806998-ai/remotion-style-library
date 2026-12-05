@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "skill": "remotion-style-library",
+  "skillVersion": "1.3.0",
+  "engineVersion": "4.0.0",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "fps": 25,
+  "durationMs": 8480,
+  "durationFrames": 212,
+  "width": 1080,
+  "height": 1920,
+  "sourcePath": "assets/template/public/source.mp4",
+  "sourceSha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "contentPath": "assets/template/content/hotpot.json",
+  "contentFileSha256": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57",
+  "policyPath": "assets/template/content/presentation-policy.json",
+  "policySHA": "2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e",
+  "lockPath": "assets/template/styles/baseline-lock.json",
+  "authority": "Read content,baseline lock,presentation validator and actual artifacts at runtime. This lightweight index is not a substitute for current hash checks.",
+  "routing": {
+    "root": "assets/template/src/Root.tsx",
+    "sharedDemo": "assets/template/src/shared/demo.tsx",
+    "selector": "useDemo(plan,variant).primary",
+    "primaryScene": "RenderPlan.showcase from target storyboard showcase.A/B",
+    "supportScene": "RenderPlan.scenes from target storyboard A/B",
+    "primaryCanvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    },
+    "audioAndCaptions": "Shared original-voice audio and CaptionLayer continue across primary/support routing."
+  },
+  "scope": {
+    "platformTested": "windows-x64",
+    "A": "10 complete current MP4s; technical checks, encoded sequence visual reviews and recorded rendered presentation gate passed.",
+    "B": "20 A/B plans plus B stills reviewed; no B complete-video proof or release approval.",
+    "primaryMinimumFrames": 71,
+    "minimumRule": "ceil(actual total frames / 3) per clip/style/variant; interval union only.",
+    "noHumanListeningClaim": true,
+    "automaticVisualJudgement": false
+  },
+  "captionSpanSeconds": [
+    0.92,
+    1.18,
+    1.02,
+    1.06,
+    1.26,
+    1.14,
+    0.86
+  ],
+  "captionDataSource": "assets/template/content/hotpot.json#captions; endMs-startMs, not time saved or consumer statistics.",
+  "referenceVideos": [
+    {
+      "id": "typography",
+      "name": "文字动画",
+      "variant": "A",
+      "file": "assets/template/references/current/01_文字动画.mp4",
+      "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+      "composition": "Typography",
+      "supportComponent": "assets/template/src/styles/Typography.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/TypographyPrimary.tsx",
+      "spec": "assets/template/styles/typography.md",
+      "storyboard": "assets/template/styles/typography.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/typography.json",
+        "B": "assets/template/plans/typography.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "23ca3c7428b1ed1d60fc48a6febb6202f633d9269e3a5682cc993ab64c951588",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#typography",
+      "proofFrames": "assets/template/docs/qa/proof/typography/"
+    },
+    {
+      "id": "flat-mg",
+      "name": "扁平MG",
+      "variant": "A",
+      "file": "assets/template/references/current/02_扁平MG.mp4",
+      "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+      "composition": "FlatMG",
+      "supportComponent": "assets/template/src/styles/FlatMG.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/FlatMGPrimary.tsx",
+      "spec": "assets/template/styles/flat-mg.md",
+      "storyboard": "assets/template/styles/flat-mg.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/flat-mg.json",
+        "B": "assets/template/plans/flat-mg.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "5b9d8673743ca3a548691a8ea921733f6585d0f895a4288b597442e5f1b7186b",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#flat-mg",
+      "proofFrames": "assets/template/docs/qa/proof/flat-mg/"
+    },
+    {
+      "id": "hud",
+      "name": "科技HUD",
+      "variant": "A",
+      "file": "assets/template/references/current/03_科技HUD.mp4",
+      "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+      "composition": "HUD",
+      "supportComponent": "assets/template/src/styles/HUD.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/HUDPrimary.tsx",
+      "spec": "assets/template/styles/hud.md",
+      "storyboard": "assets/template/styles/hud.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/hud.json",
+        "B": "assets/template/plans/hud.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "b04430108198ecd4fbf1a7fd188232a5c432568c6534943123b8bf812eb79d6c",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#hud",
+      "proofFrames": "assets/template/docs/qa/proof/hud/"
+    },
+    {
+      "id": "minimal",
+      "name": "商务极简",
+      "variant": "A",
+      "file": "assets/template/references/current/04_商务极简.mp4",
+      "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+      "composition": "Minimal",
+      "supportComponent": "assets/template/src/styles/Minimal.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/MinimalPrimary.tsx",
+      "spec": "assets/template/styles/minimal.md",
+      "storyboard": "assets/template/styles/minimal.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/minimal.json",
+        "B": "assets/template/plans/minimal.B.json"
+      },
+      "showcaseExample": {
+        "from": 125,
+        "duration": 87,
+        "toExclusive": 212,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "03f97d86a13e38e98edf54f6c62c8d300b64d37a1fb622ccad07774d37e347eb",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#minimal",
+      "proofFrames": "assets/template/docs/qa/proof/minimal/"
+    },
+    {
+      "id": "data-viz",
+      "name": "数据可视化",
+      "variant": "A",
+      "file": "assets/template/references/current/05_数据可视化.mp4",
+      "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+      "composition": "DataViz",
+      "supportComponent": "assets/template/src/styles/DataViz.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/DataVizPrimary.tsx",
+      "spec": "assets/template/styles/data-viz.md",
+      "storyboard": "assets/template/styles/data-viz.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/data-viz.json",
+        "B": "assets/template/plans/data-viz.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "a93a2bdca8cd1fd8b47d418ae4ed3c41970ca1cd0c8abc2e7b5b46bc6ce0ab69",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#data-viz",
+      "proofFrames": "assets/template/docs/qa/proof/data-viz/"
+    },
+    {
+      "id": "doodle",
+      "name": "手绘涂鸦",
+      "variant": "A",
+      "file": "assets/template/references/current/06_手绘涂鸦.mp4",
+      "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "composition": "Doodle",
+      "supportComponent": "assets/template/src/styles/Doodle.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/DoodlePrimary.tsx",
+      "spec": "assets/template/styles/doodle.md",
+      "storyboard": "assets/template/styles/doodle.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/doodle.json",
+        "B": "assets/template/plans/doodle.B.json"
+      },
+      "showcaseExample": {
+        "from": 125,
+        "duration": 87,
+        "toExclusive": 212,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#doodle",
+      "proofFrames": "assets/template/docs/qa/proof/doodle/"
+    },
+    {
+      "id": "paper",
+      "name": "拼贴剪纸",
+      "variant": "A",
+      "file": "assets/template/references/current/07_拼贴剪纸.mp4",
+      "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "composition": "Paper",
+      "supportComponent": "assets/template/src/styles/Paper.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/PaperPrimary.tsx",
+      "spec": "assets/template/styles/paper.md",
+      "storyboard": "assets/template/styles/paper.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/paper.json",
+        "B": "assets/template/plans/paper.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#paper",
+      "proofFrames": "assets/template/docs/qa/proof/paper/"
+    },
+    {
+      "id": "pixel",
+      "name": "复古像素",
+      "variant": "A",
+      "file": "assets/template/references/current/08_复古像素.mp4",
+      "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "composition": "Pixel",
+      "supportComponent": "assets/template/src/styles/Pixel.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/PixelPrimary.tsx",
+      "spec": "assets/template/styles/pixel.md",
+      "storyboard": "assets/template/styles/pixel.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/pixel.json",
+        "B": "assets/template/plans/pixel.B.json"
+      },
+      "showcaseExample": {
+        "from": 60,
+        "duration": 84,
+        "toExclusive": 144,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "2cba1d010048fd7536ea74737f6e38ee530584708e6e6cdb60e27090e95e5280",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#pixel",
+      "proofFrames": "assets/template/docs/qa/proof/pixel/"
+    },
+    {
+      "id": "three-d",
+      "name": "3D动画",
+      "variant": "A",
+      "file": "assets/template/references/current/09_3D动画.mp4",
+      "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "composition": "ThreeD",
+      "supportComponent": "assets/template/src/styles/ThreeD.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/ThreeDPrimary.tsx",
+      "spec": "assets/template/styles/three-d.md",
+      "storyboard": "assets/template/styles/three-d.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/three-d.json",
+        "B": "assets/template/plans/three-d.B.json"
+      },
+      "showcaseExample": {
+        "from": 125,
+        "duration": 87,
+        "toExclusive": 212,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "1405a1f236f504bad1792ee8538cc5b8eb04ace5d96cb51475e242978943561a",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#three-d",
+      "proofFrames": "assets/template/docs/qa/proof/three-d/"
+    },
+    {
+      "id": "mixed-media",
+      "name": "影像混合",
+      "variant": "A",
+      "file": "assets/template/references/current/10_影像混合.mp4",
+      "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+      "composition": "MixedMedia",
+      "supportComponent": "assets/template/src/styles/MixedMedia.tsx",
+      "primaryComponent": "assets/template/src/styles/primary/MixedMediaPrimary.tsx",
+      "spec": "assets/template/styles/mixed-media.md",
+      "storyboard": "assets/template/styles/mixed-media.storyboard.json",
+      "plans": {
+        "A": "assets/template/plans/mixed-media.json",
+        "B": "assets/template/plans/mixed-media.B.json"
+      },
+      "showcaseExample": {
+        "from": 125,
+        "duration": 87,
+        "toExclusive": 212,
+        "scope": "Current A and authored B sample; not a universal frame schedule."
+      },
+      "planningSHA": "fcf8c9399337dda8b6f3e6ec97c3682a53908bebf710e046805c36794bc332bf",
+      "status": "current-A-encoded-and-reviewed; B-plans-and-stills-only",
+      "visualReview": "assets/template/docs/qa/style-visual-reviews.json#mixed-media",
+      "proofFrames": "assets/template/docs/qa/proof/mixed-media/"
+    }
+  ],
+  "qa": [
+    {
+      "path": "assets/template/docs/qa/style-visual-reviews.json",
+      "sha256": "3cc94dbf56d6d8e4a6ac8010632a8a971aeff5c2d203b4b9eb1af3635d5c7237",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/docs/qa/presentation-rendered-A.json",
+      "sha256": "de7bc252c38d593e9481d16bbb79a761113322d3020127ed3eaf77e40d7c908f",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/docs/qa/planning-fingerprint-normalization.json",
+      "sha256": "a77b189dd50f77ab83feb8bd5e48c41cbf9a9ebbe88455a20240ad1ae1bfa5a4",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/docs/qa/cross-style-review.json",
+      "sha256": "12344fac36c2eb51dede0943e1e9271030887f97ac24edcd6863899fe6f14cdb",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/docs/qa/tech-six-encoded-review.json",
+      "sha256": "1572e860dd1ec06b58bfc61e04a5124c2438bf7b20fa0b59cf8414138b5dc485",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/docs/qa/art-four-encoded-review.json",
+      "sha256": "ba0c1ceb8813a5e7b2495e7212b4479b50a1d976746e9f6543902b8302eaf50b",
+      "scope": "Current Windows A encoded evidence; inspect report-specific bounds."
+    },
+    {
+      "path": "assets/template/references/current/qa/technical-summary.json",
+      "sha256": "327c72af811d5a359b3fcc5396d91f0a2456719e4e20895a8cf3a12e23c3bb01",
+      "scope": "Final Windows A technical QA; full10 summary plus final2 font-safe rechecks, not B complete-video approval."
+    },
+    {
+      "path": "assets/template/references/current/qa/technical-validation.json",
+      "sha256": "86dc62b3f6925b31f40bf3515c1f016dd32af2b7de9d9a5cee242f3721b746f8",
+      "scope": "Final Windows A technical QA; full10 summary plus final2 font-safe rechecks, not B complete-video approval."
+    },
+    {
+      "path": "assets/template/references/current/qa/technical-validation-data-viz-A.json",
+      "sha256": "31889da12a0de4be4dc5a4f660ddb0d1880db7578d5eddac78b1fc053f56f83f",
+      "scope": "Final Windows A technical QA; full10 summary plus final2 font-safe rechecks, not B complete-video approval."
+    },
+    {
+      "path": "assets/template/references/current/qa/technical-validation-mixed-media-A.json",
+      "sha256": "3cb82c8530fb66e8e953e336f2b61c440741dc93febf17df1ca0cd630f8010a7",
+      "scope": "Final Windows A technical QA; full10 summary plus final2 font-safe rechecks, not B complete-video approval."
+    }
+  ],
+  "history": "Older hotpot1.1 engine and evidence remain in the previously published1.2 packages, not an active engine in this Skill.",
+  "newContent": "Current showcase frame numbers and source-derived portrait/detail are examples only. Analyze new user inputs, declare final_video/template_demo and rebind components/plans/evidence; final_video has no automatic demo quota.",
+  "lockSHA": "2ec5e8c45de478b96e20bb1219e7b771aa36ccf0a9049506dfe8bc808ef434ae",
+  "engineLockRecordedSkillVersion": "1.2.0",
+  "lockIdentityNote": "Frozen engine4.0.0 lock retains its original creation metadata; packaged Skill1.3.0 documentation/runtime routing is a separate version identity.",
+  "gallery": {
+    "html": "assets/references/index.html",
+    "metadata": "assets/references/index.json",
+    "metadataSHA": "a21407204ca12fcf99089fa0cb40ddc39038ada1ab0dbb4490b5cbf56ec05891"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "hud-hidden",
+      "duration": 28,
+      "layout": "a-glyph-left-path-right",
+      "motion": "voice-route-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "hud-script",
+      "duration": 33,
+      "layout": "a-glyph-left-path-right",
+      "motion": "voice-route-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "hud-avatar",
+      "duration": 64,
+      "layout": "a-glyph-left-path-right",
+      "motion": "voice-route-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "hud-coffee",
+      "duration": 87,
+      "layout": "a-glyph-left-path-right",
+      "motion": "voice-route-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "B": [
+    {
+      "id": "hud-hidden",
+      "duration": 28,
+      "layout": "b-path-left-glyph-right",
+      "motion": "voice-route-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "hud-script",
+      "duration": 33,
+      "layout": "b-path-left-glyph-right",
+      "motion": "voice-route-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "hud-avatar",
+      "duration": 64,
+      "layout": "b-path-left-glyph-right",
+      "motion": "voice-route-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "hud-coffee",
+      "duration": 87,
+      "layout": "b-path-left-glyph-right",
+      "motion": "voice-route-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 60,
+      "duration": 84,
+      "layout": "a-fullscreen-central-wireframe-target-waveform",
+      "motion": "rotating reticle, wireframe scan, active waveform and route markers",
+      "transition": "opaque-semantic-cut-in-and-return-to-presenter",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 60,
+      "duration": 84,
+      "layout": "b-fullscreen-left-wireframe-right-route-panel",
+      "motion": "rotating reticle, wireframe scan, active waveform and route markers",
+      "transition": "opaque-semantic-cut-in-and-return-to-presenter",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

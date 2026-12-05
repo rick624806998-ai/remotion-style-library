@@ -1,0 +1,1381 @@
+{
+  "treatment_id": "template-demo-v4",
+  "createdLocal": "2026-11-05T19:23:32.595449+08:00",
+  "status": "pass_stills",
+  "styleStatus": {
+    "doodle": "pass_stills",
+    "paper": "pass_stills",
+    "pixel": "pass_stills",
+    "three-d": "pass_stills"
+  },
+  "scope": {
+    "styles": [
+      "doodle",
+      "paper",
+      "pixel",
+      "three-d"
+    ],
+    "variants": [
+      "A",
+      "B"
+    ],
+    "framesA": [
+      35,
+      60,
+      75,
+      100,
+      125,
+      143,
+      144,
+      160,
+      175,
+      200,
+      211
+    ],
+    "framesB": [
+      35,
+      75,
+      100,
+      160,
+      175,
+      200
+    ],
+    "frameCount": 69,
+    "method": "Actually viewed full-frame time-ordered contact sheets for every listed frame, with original-size Pixel B035 inspection. Doodle source-revision mismatch in initial cache was independently recognized, then the replacementA/B sheets were actually reviewed.",
+    "limits": "Still-frame review only; actual encodedMP4 motion/audio review and final policy evidence remain separate. No full encodedB claim. B125 was additionally reviewed for Pixel; other initial sixBsets do not contain a primary-start125 snapshot.",
+    "additionalBFrames": {
+      "pixel": [
+        125
+      ]
+    },
+    "replacementRecheck": "Actually viewed latest Pixel A125/A143/B125 and latest Doodle A175/B175 at original648×1152 size. Pixel A/B replacement input hashes recorded; the remaining current sheets were reviewed in the initial pass."
+  },
+  "findings": {
+    "doodle": {
+      "status": "pass_stills",
+      "notes": [
+        "A125 has an already visible large clock face/hands and the complete primary stage.",
+        "144 remains time-only;160 begins coffee-semantic handoff;175/200/211 retain the primary illustration rather than dropping to an empty scene.",
+        "Latest rerender removes the obsolete time header in coffee state. Coffee heading, cup body and settled small clock are readable; A/B genuinely exchange clock/cup/text placement.",
+        "No primary text or drawing overlaps the1630..1770 caption zone."
+      ]
+    },
+    "paper": {
+      "status": "pass_stills",
+      "notes": [
+        "A060 opens with a complete large paperpuppet/workbench, not an empty fade.",
+        "A/B075/100 have distinct puppet/paper-chain arrangements and readable paper labels.",
+        "A125/143 fold the clock wheel into a separate lower position; no clock covers the message text.",
+        "A144 returns to presenter/support as planned. Full-stage paper composition is distinct from the other three media."
+      ]
+    },
+    "pixel": {
+      "status": "pass_stills",
+      "notes": [
+        "A060 and A/B075/100 show an actual low-resolution game world with a large sprite, route and readable speech panel.",
+        "Latest A125/B125 show a separate small robot at the bottom and clock rows above; A143 completes the clock without robot-eye overlap. Title, grid and normal caption remain intact.",
+        "A143 settled scene, A144 presenter return, and A/B coffee support have no observed static clipping.",
+        "B035 support text is intentionally partly revealed at cue age5 of a6-frame localclip. This transient was examined at original size and is not a settled-frame cutoff."
+      ]
+    },
+    "three-d": {
+      "status": "pass_stills",
+      "notes": [
+        "A125 primary start contains a large true3D clock, physical stage, ground and lighting.",
+        "A143/144 remain clock/time;160 begins the spoken coffee handoff while the clock remains visible.",
+        "A/B175/200 and A211 show a complete dimensional coffee cup with lid highlights, face, steam, cast/contact shadows and a small rear clock.",
+        "Camera direction and clock/cup placement differ between A/B. Models and captions remain separate."
+      ]
+    }
+  },
+  "issues": [
+    {
+      "id": "doodle-old-bundle-cache",
+      "status": "resolved-rerender-reviewed",
+      "finding": "Initial files were produced before19:11:27 layout refinement. A175 initial mtime19:11:06 proved a stale source generation.",
+      "resolution": "Root rerendered A/B; current A175 mtime19:14:30 and B17519:14:35; the new sheets were visually confirmed."
+    },
+    {
+      "id": "pixel-clock-avatar-overlap125",
+      "status": "closed-rerender-reviewed",
+      "finding": "At125 the initial newclock rows overlap the still-large robot eyes.",
+      "fix": "PixelPrimary.tsx changes small=time&&phase>.48 to small=time; this quantizes the old avatar into the lower small position immediately at the time-state boundary, leaving the clock construction separate.",
+      "sourceSha256": "78998c1fabcc824f20431b7dcca5534436f9cbaf9afcbfbaf5fea4797d0154f7",
+      "requestedFrames": [
+        "pixel A125",
+        "pixel A143",
+        "pixel B125"
+      ],
+      "resolution": "Root produced new Pixel A11/B7 includingB125. Actual A125/A143/B125 checks confirm the clock/avatar separation and no new text or caption collision.",
+      "requestedFramesStatus": "completed and reviewed"
+    }
+  ],
+  "sourceChangesRequired": false,
+  "currentSourceHashes": [
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\src\\styles\\primary\\DoodlePrimary.tsx",
+      "sha256": "257495e1ae0275013e6aea4b56596cf5eb697a2201013cc16ca4e136b7fe8028",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\doodle.md",
+      "sha256": "543e38a96de297ce89d1391e18ce669ca8ca56dcf68379ac4cf108e07fdb3a57",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\doodle.storyboard.json",
+      "sha256": "43b91311f8ddfb661272b812aa1315a0ae94533d194fd448666da243762573da",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\src\\styles\\primary\\PaperPrimary.tsx",
+      "sha256": "38d1bf7cb5c57d194dbae13cdde5a31ccc658d6f7f7bc158162097aa564205b2",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\paper.md",
+      "sha256": "5e2779977886c7c693219d2b471c935692eac8ca9ba9a000ec4ae3dcf4e21538",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\paper.storyboard.json",
+      "sha256": "c662bfa710527cc6571309be3267fae67603d67e6ef9f6207c7ede7dde27d752",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\src\\styles\\primary\\PixelPrimary.tsx",
+      "sha256": "78998c1fabcc824f20431b7dcca5534436f9cbaf9afcbfbaf5fea4797d0154f7",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\pixel.md",
+      "sha256": "46affde51afb4202717ac8b8e37117a6df109bfec59096adf9188e8f677f6afd",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\pixel.storyboard.json",
+      "sha256": "1907342bd53315dbf5d9084c62487e01c22f42443caa7637c1df496f519baa51",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\src\\styles\\primary\\ThreeDPrimary.tsx",
+      "sha256": "906a311ba0132b9cf22ed9559d07d44002a75e1c201f9d1349fc6915b6f7d806",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\three-d.md",
+      "sha256": "90fb35c9b25fde4f141e71e7044daf0d9e4c38a5d5e26768fc4e296843de585f",
+      "status": "current-reviewed"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\styles\\three-d.storyboard.json",
+      "sha256": "e0f6e482693fa73b7562396aad045ddd8f8f49e165bb2c328ca320be5ccc70e8",
+      "status": "current-reviewed"
+    }
+  ],
+  "reviewedInputs": [
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "75d9d2bfd563a8decbf915110e00c37d81513be11d80eb1ba04df0cc7fc8fd72",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 60,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-060.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "70958c0dcd29bd3fe42d60e1562c443a341d942558f9deb591c49b172944939e",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0f76461d253e5a53438f3256cc824f8cf240868a320f435e06f255ee551f2897",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "c1100cc082fd40369a037b47e31da5e8f9c0c9836c2764a032dc81bef261aa85",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "c72fc569aaaa87b3df6a4d7c71710592e2b52776ef6ddd9eeff36ca3955d5e7b",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 143,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-143.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "3c6f0c7343573b444f05dbebfbb575b60c4e51200e51d03cb235ef3b87b7e06f",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 144,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-144.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "de6ec6af2931e22a6b3581eae85edaf756421240cb3b02b211d61e5836d69dcf",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ca921c49bfdac491e5bc613a392c2ced1bda2ff8fd47bf7731c8339e67118633",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "589a9006d515eba588745a6f8c23d7f60c69b36b44fe857d51c810834ab61bad",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "489ee6e6ac75d771ef9fee2ee622d61337efb03a29610f868517df2a49bf6d35",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "A",
+      "frame": 211,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle\\element-211.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "b5f901c2d042efa49235bb5420daa4b68ee57173c872d4be9319c167425e9d12",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "5cfd931fbd2ecff816f12fbea6914a28ec9cbee821059196282dde60084f632a",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "5608987f4f8662c53155a89d46745ada4b102b0dd02d7a072b5194204e576cdb",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "3e96b38629ee1dff2692bf7352258d6e39a0198dda14d4eb717a360d201d6da6",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "2933361005506f747ae62cb7bc41cdf94e640e355b7cec515574441a6851f394",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "03fa20e308ed37842b2557f9e4d2d6c59591d520a15bb212ab208c1a5cb573aa",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "doodle",
+      "variant": "B",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\doodle-B\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "9c6e5cfde88df2aa167bdad492d81e84cbee43acd08b3830686ba884cdf05dd3",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "aec1cd2bbc406f6345efe95d679e122bca17456b8914c46bc6f20e8cdb93f603",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 60,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-060.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "2e8cbd1c2e9a9e049a59978845701a5451f318e0cb449f021b62250e8baea7da",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "362b1e7d34dd3d01a68360767f2178915b38fccbe40287cde292d3937a3af156",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "f44a4fbd5a5b4ccb43ba1c26fe9d9c78a78cef79f24da8c4ab71f8580a498a4d",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "81025956c0e4a261534b66de3c14cbbca3c9a97a9dc880a76f4d7f730ccdd732",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 143,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-143.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "a25e792c706b91224d08504fcd8fc7e6ee2b70eb724674b91c0dc9f51e78bfcd",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 144,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-144.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "310bb708e26934dd539225c254ce5df4785f98e3b46b635862e1cba169041e0e",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "206c56b4057b204b9a1b766f408a2b3bf0bf1fb2bac14420837685e1aa80f5f7",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "c81b5458792cd2c0442c6ec6448f94589ea72c8cb732882e2eb2d5c66bf5b4bf",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "4022e76539af21ac488c67f5927278b839d12eeb82193b202827d21713198ba5",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "A",
+      "frame": 211,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper\\element-211.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "3cb2d8b77086da9a2c12842030d8562f9f3eae011c3d7dc0fd5e447fbf686a7c",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "e2bc9d3d09340f4ae57cb713f7fe17342b8f19458c457290edf50e0f45e53448",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "bca95b892801e7dbdf4055b0838153c01ee9f1f49110324e2288ed03302abd18",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "1d0914e5cd8de349839f2c004de6acecccb4d6d688c4cba94799bab3535dc4f2",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "87e4deb4d5af85fa6e3993ea05b2642642dcc4038b2f1caefe8b9499c0658db4",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "5c5ea85b2ff55ebbae6343a34810dac3583e7c2f6d01a12874a65d154ca5afee",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "paper",
+      "variant": "B",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\paper-B\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "965c1ed8415427b490ad84aa77a67915464a1645626a7e85670ddbaa9ae870d4",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ece03480eedbc4f25d53315b0673b8daa721f2f8948bc9b9f296c872c37cb543",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 60,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-060.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "617742cc5ecbb440939048aab34a084670ea3e40d82a4ba377ae2cf1890b2307",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "dcf895ed0d9c654eba17ad6f5e6d0e0cc04bb2300aefb53f71383d51867cc67b",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0ce48ae84ce43f298ebf900ffd5d5026cd09428fcea10a09a98d21ab7fb01351",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "28a9c7552385ed5896d56c369bf5a2b920e52d68779ea0f1360ea5a44d0dca5d",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 143,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-143.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "75de8fad88f7ca48200ed1c5153b0ee3a8c1855b56786d3bc6ddc86ffd6efec7",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 144,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-144.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ad9f16b0efe184ce9133a14ecd9b0fbbe72b0cbbb4a6b5eefae8e26f6a037519",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "d753a200637996f220f1a80e7903fd621df35aa1b20164b5a6f3e6e1524f6e08",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "f4e5d4a911754a6ad2e27d3b16c69b78d383ac62e2c6e44fa4022c6189ae830c",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ad6b0c38add9cdb8aae6e4c9301d7fd6136cdd7458d4eec771e1e06d4d7f486f",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 211,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-211.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0bb2a0d76cc1d9252cc9a95298b92dfcccd7199410d2ca809dec9d9571915406",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "feef19d900e09d1dc76794a3ff7e26d73649ce1e4410c3d2bd7d3ad33555face",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0cfd385cb6cdd47f4848a32b825d0f24e70a37bab1620764c9f9807de53f7ff0",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "793cfe661ed9a6bdc87ddaf9adec048b050af99e4848ef7aa4318f9bc67cec93",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "d0fe049e94cc9afc45c22996f990675463277179274cc109a48d61f493e9f81a",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "3f070fd8de592fcb1b0a971589e06b7a9f7277e9bed1b883a83696f9fac78037",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "84935c9da68c0ce1714d5feb1f3be6f33b9bfd91aba92f31495e8d67032ede4c",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "1b2b4278a03b5f70ad52813cdf519a0b48e821ff1498033e7aff518f749b4c5f",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "pixel-layer-fix"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "cd8f727bedbfc27ec234ff8faff03010a3041d38daf3fc521b1120715c72bd00",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 60,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-060.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "b26e7141d65d8ea03c12c126fda1abde7f2c350a6a867b09b412f021f63e532b",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "a072ae2359789ce840dda1961a706e3af3b25fee1206e77ec6f1c34edc4515c1",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "dd9ae3a91418ef8cbcae6f4618d6d61c0837696121227e2072cd637a8639de7b",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "4bf459c6ebcdd148dabb01c4959120b7258616ac2a0ee31eb024f606c35daae0",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 143,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-143.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "727d79e19ff4e9f996f3a19d77ff24cf15e346f25fa04d91e41ae8f0e0141563",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 144,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-144.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "4e1d9b925764e4f21a81c8283e046c0ce1b32190565cc9f9ae7f25ddb926f79a",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "6b6b79a2c4c22888302f59bfc7bfa9add3f6e687f4cae29618a0abe50b96d364",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ce100970251ae8047e14fe9671b84ba7c4479186eea361f011a63a5a2a185ce0",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "9cd6dbe8028fa8158f5a632b3dd3548682fce82110ec9069f5e810b4e4c8f409",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "A",
+      "frame": 211,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d\\element-211.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "e949e5e875d5e1b18fa2b334d18417e42dc156742fdcf1ece837761fa7349f63",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "45f92a4b41243277a2047dda3f37aaa388cbeeb8d45744d5fd4d5563caeec7d2",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "6424b3d034d640c2bb9b1b3c9b796af81c308bfc961463f7b6707d64d3a3476a",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "70424ac5782504efa599490a4dfa79f004bd353ea462bc796c62e980fc783503",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "6645a02a89a8753e2087923cd982f85b5e1538484783b16f46406886dd8e825f",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "e98975d5ef61cd1d5b82df18e8e751a6a946ebd7c6bc1d8de3c6acc600413a34",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    },
+    {
+      "style": "three-d",
+      "variant": "B",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\three-d-B\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "e1e2f6c0df4be0f3436bf30e245a80fbe0a8328a995e24b945a81b360ddabf3a",
+      "reviewed": true,
+      "status": "pass",
+      "revision": "current-v4"
+    }
+  ],
+  "contacts": [
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\doodle.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\doodle-B.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\paper.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\paper-B.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\pixel.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\pixel-B.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\three-d.jpg",
+    "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\docs\\qa\\art-contacts\\three-d-B.jpg"
+  ],
+  "supersededPixelInputs": [
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ece03480eedbc4f25d53315b0673b8daa721f2f8948bc9b9f296c872c37cb543",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 60,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-060.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "617742cc5ecbb440939048aab34a084670ea3e40d82a4ba377ae2cf1890b2307",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "dcf895ed0d9c654eba17ad6f5e6d0e0cc04bb2300aefb53f71383d51867cc67b",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0ce48ae84ce43f298ebf900ffd5d5026cd09428fcea10a09a98d21ab7fb01351",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 125,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-125.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "28a9c7552385ed5896d56c369bf5a2b920e52d68779ea0f1360ea5a44d0dca5d",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 143,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-143.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "75de8fad88f7ca48200ed1c5153b0ee3a8c1855b56786d3bc6ddc86ffd6efec7",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 144,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-144.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ad9f16b0efe184ce9133a14ecd9b0fbbe72b0cbbb4a6b5eefae8e26f6a037519",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "d753a200637996f220f1a80e7903fd621df35aa1b20164b5a6f3e6e1524f6e08",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "f4e5d4a911754a6ad2e27d3b16c69b78d383ac62e2c6e44fa4022c6189ae830c",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "ad6b0c38add9cdb8aae6e4c9301d7fd6136cdd7458d4eec771e1e06d4d7f486f",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "A",
+      "frame": 211,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel\\element-211.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0bb2a0d76cc1d9252cc9a95298b92dfcccd7199410d2ca809dec9d9571915406",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 35,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-035.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "feef19d900e09d1dc76794a3ff7e26d73649ce1e4410c3d2bd7d3ad33555face",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 75,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-075.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "0cfd385cb6cdd47f4848a32b825d0f24e70a37bab1620764c9f9807de53f7ff0",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 100,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-100.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "793cfe661ed9a6bdc87ddaf9adec048b050af99e4848ef7aa4318f9bc67cec93",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 160,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-160.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "3f070fd8de592fcb1b0a971589e06b7a9f7277e9bed1b883a83696f9fac78037",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 175,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-175.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "84935c9da68c0ce1714d5feb1f3be6f33b9bfd91aba92f31495e8d67032ede4c",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    },
+    {
+      "style": "pixel",
+      "variant": "B",
+      "frame": 200,
+      "path": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\pixel-B\\element-200.jpeg",
+      "size": [
+        648,
+        1152
+      ],
+      "sha256": "1b2b4278a03b5f70ad52813cdf519a0b48e821ff1498033e7aff518f749b4c5f",
+      "reviewed": true,
+      "status": "pending-pixel-replacement"
+    }
+  ],
+  "finalizedLocal": "2026-11-05T19:26:10.132801+08:00",
+  "readyForFullAEncoding": true,
+  "blockingIssues": [],
+  "motionReviewStatus": "pending_actual_encoded_A_files"
+}

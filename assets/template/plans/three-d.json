@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 4,
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "showcase": {
+    "from": 125,
+    "duration": 87,
+    "layout": "a-perspective-mint-stage-left-clock-to-front-right-cup",
+    "motion": "perspective-camera-dolly-true-mesh-depth-exchange-steam-wave-and-cast-shadow",
+    "transition": "semantic-cut-to-visible-primary-stage",
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "presentationTimeline": [
+    {
+      "id": "three-d-presenter-intro",
+      "from": 0,
+      "duration": 125,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "three-d-primary-animation",
+      "from": 125,
+      "duration": 87,
+      "lead": "style_animation",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  ],
+  "presenterVisibleIntervals": [
+    {
+      "from": 0,
+      "end": 125
+    }
+  ],
+  "primary": {
+    "from": 0,
+    "duration": 212,
+    "fullFrame": true,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%",
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "styleId": "three-d",
+  "styleVersion": "4.0.0",
+  "composition": "ThreeD",
+  "componentModule": "src/styles/ThreeD.tsx",
+  "variant": "A",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reuseTranscript": true,
+  "reusePreviousStoryboard": false,
+  "signature": {
+    "composition": "full-primary-three-d-showcase-v4",
+    "medium": "real-lit-mesh-and-texture",
+    "motion": "camera-orbit-and-depth",
+    "transition": "spatial-object-exchange",
+    "sound": "rounded-spatial-pop"
+  },
+  "scenes": [
+    {
+      "id": "three-d-hidden",
+      "duration": 28,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "three-d-script",
+      "duration": 33,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "three-d-avatar",
+      "duration": 64,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "three-d-coffee",
+      "duration": 87,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "fingerprint": "15412177eca27ca03b84b32840e6339755ef0028748fa6ec28786c016e28d645"
+}

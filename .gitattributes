@@ -1,0 +1,8 @@
+# Frozen source, media and evidence hashes require byte-preserving checkout.
+* -text
+*.mp4 binary
+*.wav binary
+*.ttf binary
+*.jpeg binary
+*.jpg binary
+*.png binary

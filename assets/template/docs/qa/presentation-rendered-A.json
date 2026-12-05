@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "phase": "rendered",
+  "status": "recorded_review_pass",
+  "planning": {
+    "pass": true,
+    "errors": []
+  },
+  "actual_qa_pass": true,
+  "new_policy_compliant": true,
+  "all_pass": true,
+  "automatic_visual_judgement": false,
+  "evidence_scope": "File/hash integrity and explicitly recorded visual/motion reviews only; no automatic judgement of primary visual role,subject completeness,or style quality.",
+  "selected_clip_count": 10,
+  "expected_clips": [
+    [
+      "typography",
+      "A"
+    ],
+    [
+      "flat-mg",
+      "A"
+    ],
+    [
+      "hud",
+      "A"
+    ],
+    [
+      "minimal",
+      "A"
+    ],
+    [
+      "data-viz",
+      "A"
+    ],
+    [
+      "doodle",
+      "A"
+    ],
+    [
+      "paper",
+      "A"
+    ],
+    [
+      "pixel",
+      "A"
+    ],
+    [
+      "three-d",
+      "A"
+    ],
+    [
+      "mixed-media",
+      "A"
+    ]
+  ],
+  "missing_clips": [],
+  "clips": [
+    {
+      "clip_id": "digital-human-template-demo-v4-typography-A",
+      "style_id": "typography",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "23ca3c7428b1ed1d60fc48a6febb6202f633d9269e3a5682cc993ab64c951588",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "typography-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-flat-mg-A",
+      "style_id": "flat-mg",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "5b9d8673743ca3a548691a8ea921733f6585d0f895a4288b597442e5f1b7186b",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "flat-mg-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-hud-A",
+      "style_id": "hud",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "b04430108198ecd4fbf1a7fd188232a5c432568c6534943123b8bf812eb79d6c",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "hud-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-minimal-A",
+      "style_id": "minimal",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "03f97d86a13e38e98edf54f6c62c8d300b64d37a1fb622ccad07774d37e347eb",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 87,
+        "union_intervals": [
+          [
+            125,
+            212
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "minimal-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-data-viz-A",
+      "style_id": "data-viz",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "a93a2bdca8cd1fd8b47d418ae4ed3c41970ca1cd0c8abc2e7b5b46bc6ce0ab69",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "data-viz-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-doodle-A",
+      "style_id": "doodle",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 87,
+        "union_intervals": [
+          [
+            125,
+            212
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "doodle-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-paper-A",
+      "style_id": "paper",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "paper-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-pixel-A",
+      "style_id": "pixel",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "2cba1d010048fd7536ea74737f6e38ee530584708e6e6cdb60e27090e95e5280",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 84,
+        "union_intervals": [
+          [
+            60,
+            144
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "pixel-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-three-d-A",
+      "style_id": "three-d",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "1405a1f236f504bad1792ee8538cc5b8eb04ace5d96cb51475e242978943561a",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 87,
+        "union_intervals": [
+          [
+            125,
+            212
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "three-d-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "new_policy_compliant": true,
+      "all_pass": true
+    },
+    {
+      "clip_id": "digital-human-template-demo-v4-mixed-media-A",
+      "style_id": "mixed-media",
+      "variant": "A",
+      "purpose": "template_demo",
+      "status": "recorded_review_pass",
+      "planning_sha256": "fcf8c9399337dda8b6f3e6ec97c3682a53908bebf710e046805c36794bc332bf",
+      "planning": {
+        "pass": true,
+        "errors": []
+      },
+      "actual_qa": {
+        "status": "recorded_review_pass",
+        "pass": true,
+        "issues": []
+      },
+      "animation": {
+        "required_frames": 71,
+        "declared_unique_primary_frames": 87,
+        "union_intervals": [
+          [
+            125,
+            212
+          ]
+        ],
+        "required_seconds": 2.84,
+        "qualifying_segment_ids": [
+          "mixed-media-primary-animation"
+        ]
+      },
+      "customer_asset_exposure": {},
+      "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+      "new_policy_compliant": true,
+      "all_pass": true
+    }
+  ],
+  "policy_file": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\content\\presentation-policy.json",
+  "policy_sha256": "2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e",
+  "render_directory": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4",
+  "render_sha_missing_from_output": []
+}

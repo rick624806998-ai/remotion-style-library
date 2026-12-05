@@ -1,0 +1,185 @@
+{
+  "plan": {
+    "schemaVersion": 4,
+    "presentationMode": "presenter-and-primary-animation-showcase",
+    "treatmentId": "template-demo-v4",
+    "purpose": "template_demo",
+    "showcase": {
+      "from": 60,
+      "duration": 84,
+      "layout": "b-top-down-pixel-route-and-clock-popup",
+      "motion": "integer-grid-stepped-avatar-speech-build-route-tiles-and-clock-row-reveal-reordered",
+      "transition": "semantic-cut-to-visible-primary-stage",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "presentationTimeline": [
+      {
+        "id": "pixel-presenter-intro",
+        "from": 0,
+        "duration": 60,
+        "lead": "presenter",
+        "layout": "full_screen",
+        "asset_ids": [],
+        "primary_stage": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        }
+      },
+      {
+        "id": "pixel-primary-animation",
+        "from": 60,
+        "duration": 84,
+        "lead": "style_animation",
+        "layout": "full_screen",
+        "asset_ids": [],
+        "primary_stage": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        }
+      },
+      {
+        "id": "pixel-presenter-outro",
+        "from": 144,
+        "duration": 68,
+        "lead": "presenter",
+        "layout": "full_screen",
+        "asset_ids": [],
+        "primary_stage": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    ],
+    "presenterVisibleIntervals": [
+      {
+        "from": 0,
+        "end": 60
+      },
+      {
+        "from": 144,
+        "end": 212
+      }
+    ],
+    "primary": {
+      "from": 0,
+      "duration": 212,
+      "fullFrame": true,
+      "objectFit": "cover",
+      "objectPosition": "50% 50%",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "styleId": "pixel",
+    "styleVersion": "4.0.0",
+    "composition": "Pixel",
+    "componentModule": "src/styles/Pixel.tsx",
+    "variant": "B",
+    "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+    "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+    "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "durationInFrames": 212,
+    "fps": 25,
+    "width": 1080,
+    "height": 1920,
+    "reuseTranscript": true,
+    "reusePreviousStoryboard": false,
+    "signature": {
+      "composition": "full-primary-pixel-showcase-v4",
+      "medium": "low-resolution-grid",
+      "motion": "quantized-step-motion",
+      "transition": "tile-wipe",
+      "sound": "eight-bit-bleep"
+    },
+    "scenes": [
+      {
+        "id": "pixel-hidden",
+        "from": 0,
+        "duration": 28,
+        "layout": "b-demo-camera-sprite-status-track-art-right",
+        "motion": "stepped-camera-cells-progress-reveal-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 2,
+        "cueDuration": 24
+      },
+      {
+        "id": "pixel-script",
+        "from": 28,
+        "duration": 33,
+        "layout": "b-demo-script-sprite-status-track-art-right",
+        "motion": "stepped-script-cells-status-reveal-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 30,
+        "cueDuration": 28
+      },
+      {
+        "id": "pixel-avatar",
+        "from": 61,
+        "duration": 64,
+        "layout": "b-demo-avatar-sprite-status-track-art-right",
+        "motion": "stepped-avatar-node-track-progress-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 64,
+        "cueDuration": 53
+      },
+      {
+        "id": "pixel-coffee",
+        "from": 125,
+        "duration": 87,
+        "layout": "b-demo-time-sprite-to-coffee-break-art-right",
+        "motion": "clock-to-cup-sprite-stepped-progress-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 132,
+        "cueDuration": 70
+      }
+    ],
+    "fingerprint": "f5eed12d51b4b99a8b2ec697718d07832859077ec56b962f98dc4103fd215a1f"
+  },
+  "variant": "B"
+}

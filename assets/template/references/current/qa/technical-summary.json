@@ -1,0 +1,301 @@
+{
+  "treatment_id": "template-demo-v4",
+  "scope": "current_10_encoded_A_technical_and_current_recorded_presentation",
+  "technical_all_pass": true,
+  "release_all_pass": true,
+  "variant": "A",
+  "source_sha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "total_video_frames": 2120,
+  "presenter_pixel_frames_checked": 1268,
+  "planned_primary_frames_not_face_compared": 852,
+  "caption_boundary_count": 7,
+  "caption_boundaries_pass": true,
+  "videos": [
+    {
+      "id": "typography",
+      "file": "01_文字动画.mp4",
+      "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.59,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004589246120303869,
+        "min_face_correlation": 0.9997619306938983,
+        "max_face_patch_mae": 0.007429540157318115
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.004223201288706356
+    },
+    {
+      "id": "flat-mg",
+      "file": "02_扁平MG.mp4",
+      "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.59,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004429825581610203,
+        "min_face_correlation": 0.9997905157647407,
+        "max_face_patch_mae": 0.007174253463745117
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.001601634717229802
+    },
+    {
+      "id": "hud",
+      "file": "03_科技HUD.mp4",
+      "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.53,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004438256379216909,
+        "min_face_correlation": 0.999788249713802,
+        "max_face_patch_mae": 0.007429525256156921
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.0065929797533243895
+    },
+    {
+      "id": "minimal",
+      "file": "04_商务极简.mp4",
+      "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.59,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 125,
+      "planned_primary_frames": 87,
+      "face": {
+        "max_face_mae": 0.004536642227321863,
+        "min_face_correlation": 0.9997782500694229,
+        "max_face_patch_mae": 0.006944447755813599
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.0009858931113685095
+    },
+    {
+      "id": "data-viz",
+      "file": "05_数据可视化.mp4",
+      "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.58,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004426352679729462,
+        "min_face_correlation": 0.9997886311173184,
+        "max_face_patch_mae": 0.007475420832633972
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.0005680983916484745
+    },
+    {
+      "id": "doodle",
+      "file": "06_手绘涂鸦.mp4",
+      "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.6,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 125,
+      "planned_primary_frames": 87,
+      "face": {
+        "max_face_mae": 0.004540652502328157,
+        "min_face_correlation": 0.9997791111736483,
+        "max_face_patch_mae": 0.00701083242893219
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.0038943931912239754
+    },
+    {
+      "id": "paper",
+      "file": "07_拼贴剪纸.mp4",
+      "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.59,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004454327747225761,
+        "min_face_correlation": 0.9997873329512127,
+        "max_face_patch_mae": 0.007404029369354248
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.0031119872428460975
+    },
+    {
+      "id": "pixel",
+      "file": "08_复古像素.mp4",
+      "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.58,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 128,
+      "planned_primary_frames": 84,
+      "face": {
+        "max_face_mae": 0.004444318823516369,
+        "min_face_correlation": 0.999789784863677,
+        "max_face_patch_mae": 0.007056787610054016
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.006871546026440384
+    },
+    {
+      "id": "three-d",
+      "file": "09_3D动画.mp4",
+      "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.57,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 125,
+      "planned_primary_frames": 87,
+      "face": {
+        "max_face_mae": 0.004481102805584669,
+        "min_face_correlation": 0.999779845443598,
+        "max_face_patch_mae": 0.0075111985206604
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.003884417046247092
+    },
+    {
+      "id": "mixed-media",
+      "file": "10_影像混合.mp4",
+      "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+      "pass": true,
+      "frames": 212,
+      "video_duration_s": 8.48,
+      "audio_duration_s": 8.491,
+      "LUFS": -16.1,
+      "dBTP": -2.59,
+      "all_mix_voice_source_windows_zero_lag": true,
+      "closing_question_pass": true,
+      "presenter_frames_checked": 125,
+      "planned_primary_frames": 87,
+      "face": {
+        "max_face_mae": 0.0044164699502289295,
+        "min_face_correlation": 0.9997815630314005,
+        "max_face_patch_mae": 0.007118105888366699
+      },
+      "black_intervals": [],
+      "mean_primary_adjacent_motion_mae_observation": 0.011941463154741904
+    }
+  ],
+  "B_scope": "A/Bplans/keyframes only; no B full movie approval",
+  "automatic_visual_judgement": false,
+  "human_listening_claimed": false,
+  "recheck_history": [
+    {
+      "at_utc": "2026-11-05T11:42:45.109461+00:00",
+      "reason": "Portable local-CJK fallback correction only; selected two styles independently rerendered and reverified",
+      "previous_batch_report_sha256": "d5ab5ef4de2d1f57760a475165b44eb0a589ecc5bf45e24665a22308d26d8d07",
+      "replacements": [
+        {
+          "id": "data-viz",
+          "previous_video_sha256": "a1d4effa1b9bd3c38f1440a1bcae1b7f92263f4b63cd0ae7667ccdff05412792",
+          "replacement_video_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "independent_recheck_report": "technical-validation-data-viz-A.json",
+          "recheck_report_sha256": "31889da12a0de4be4dc5a4f660ddb0d1880db7578d5eddac78b1fc053f56f83f"
+        },
+        {
+          "id": "mixed-media",
+          "previous_video_sha256": "f80dca96022dc0d49b07abc8097efd4402664ca6626e3476ceb1f3d5c9762183",
+          "replacement_video_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "independent_recheck_report": "technical-validation-mixed-media-A.json",
+          "recheck_report_sha256": "3cb82c8530fb66e8e953e336f2b61c440741dc93febf17df1ca0cd630f8010a7"
+        }
+      ],
+      "unchanged_ids": [
+        "typography",
+        "flat-mg",
+        "hud",
+        "minimal",
+        "doodle",
+        "paper",
+        "pixel",
+        "three-d"
+      ],
+      "unchanged_clips_redecoded": false
+    }
+  ],
+  "source_snapshot_scope": "Per-video dependency snapshots, retaining the initial full snapshot for audit. Unchanged styles preserve their original technical records and video SHAs.",
+  "all_pass": true,
+  "presentation_status": "recorded_review_pass",
+  "finalized_at_utc": "2026-11-05T11:58:10.084677+00:00",
+  "technical_report_sha256": "86dc62b3f6925b31f40bf3515c1f016dd32af2b7de9d9a5cee242f3721b746f8",
+  "canonical_planning_sha256": {
+    "typography": "23ca3c7428b1ed1d60fc48a6febb6202f633d9269e3a5682cc993ab64c951588",
+    "flat-mg": "5b9d8673743ca3a548691a8ea921733f6585d0f895a4288b597442e5f1b7186b",
+    "hud": "b04430108198ecd4fbf1a7fd188232a5c432568c6534943123b8bf812eb79d6c",
+    "minimal": "03f97d86a13e38e98edf54f6c62c8d300b64d37a1fb622ccad07774d37e347eb",
+    "data-viz": "a93a2bdca8cd1fd8b47d418ae4ed3c41970ca1cd0c8abc2e7b5b46bc6ce0ab69",
+    "doodle": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+    "paper": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+    "pixel": "2cba1d010048fd7536ea74737f6e38ee530584708e6e6cdb60e27090e95e5280",
+    "three-d": "1405a1f236f504bad1792ee8538cc5b8eb04ace5d96cb51475e242978943561a",
+    "mixed-media": "fcf8c9399337dda8b6f3e6ec97c3682a53908bebf710e046805c36794bc332bf"
+  },
+  "render_proof_matches_each_style_video": {
+    "typography": true,
+    "flat-mg": true,
+    "hud": true,
+    "minimal": true,
+    "data-viz": true,
+    "doodle": true,
+    "paper": true,
+    "pixel": true,
+    "three-d": true,
+    "mixed-media": true
+  }
+}

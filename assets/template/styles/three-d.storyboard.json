@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "three-d-hidden",
+      "duration": 28,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "three-d-script",
+      "duration": 33,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "three-d-avatar",
+      "duration": 64,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "three-d-coffee",
+      "duration": 87,
+      "layout": "a-model-left-copy-right",
+      "motion": "lit-alpha-clay-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "B": [
+    {
+      "id": "three-d-hidden",
+      "duration": 28,
+      "layout": "b-copy-left-model-right",
+      "motion": "lit-alpha-clay-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "three-d-script",
+      "duration": 33,
+      "layout": "b-copy-left-model-right",
+      "motion": "lit-alpha-clay-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "three-d-avatar",
+      "duration": 64,
+      "layout": "b-copy-left-model-right",
+      "motion": "lit-alpha-clay-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "three-d-coffee",
+      "duration": 87,
+      "layout": "b-copy-left-model-right",
+      "motion": "lit-alpha-clay-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 125,
+      "duration": 87,
+      "layout": "a-perspective-mint-stage-left-clock-to-front-right-cup",
+      "motion": "perspective-camera-dolly-true-mesh-depth-exchange-steam-wave-and-cast-shadow",
+      "transition": "semantic-cut-to-visible-primary-stage",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 125,
+      "duration": 87,
+      "layout": "b-counter-orbit-right-clock-to-front-left-cup",
+      "motion": "perspective-camera-dolly-true-mesh-depth-exchange-steam-wave-and-cast-shadow-reordered",
+      "transition": "semantic-cut-to-visible-primary-stage",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

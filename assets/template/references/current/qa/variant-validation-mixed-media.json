@@ -1,0 +1,374 @@
+{
+  "treatment_id": "template-demo-v4",
+  "content": {
+    "content_id": "digital-human-coffee-template-demo-v4-8480ms",
+    "treatment_id": "template-demo-v4",
+    "content_file": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\content\\hotpot.json",
+    "content_file_sha256": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57",
+    "duration_s": 8.48,
+    "fps": 25.0,
+    "frames": 212,
+    "width": 1080,
+    "height": 1920,
+    "keyframes": [
+      14,
+      44,
+      60,
+      90,
+      125,
+      143,
+      144,
+      160,
+      174,
+      202,
+      211
+    ],
+    "poster_frame": 90,
+    "alignment_windows": [
+      [
+        0.2,
+        0.95
+      ],
+      [
+        2.8,
+        4.7
+      ],
+      [
+        6.0,
+        8.2
+      ]
+    ],
+    "source_file": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\public\\source.mp4",
+    "expected_source_sha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "actual_source_sha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "source_identity_pass": true
+  },
+  "all_pass": true,
+  "scope": "current_A_B_plans_and_keyframes_only; B_full_video_not_verified",
+  "sample_frames": [
+    35,
+    75,
+    100,
+    160,
+    175,
+    200
+  ],
+  "styles": [
+    {
+      "id": "mixed-media",
+      "pass": true,
+      "errors": [],
+      "actual_plans": {
+        "A": {
+          "pass": true,
+          "errors": [],
+          "file": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\plans\\mixed-media.A.props.json",
+          "sha256": "0593e22bd9f2761a8dcd549588d4c741ec3540b9e866361cf29ec82918e55a9e",
+          "fingerprint": "70fd0d5df606256511db01a77d6bddd5ec811b84fb234ed896cb9c3c8f140541",
+          "showcase": {
+            "from": 125,
+            "duration": 87,
+            "layout": "a-fullscreen-diagonal-horizontal-film-montage",
+            "motion": "continuously playing original video in moving split masks, film sprockets and semantic coffee reveal",
+            "transition": "opaque-film-cut-through-end",
+            "stage": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            }
+          },
+          "presenter_visible_intervals": [
+            {
+              "from": 0,
+              "end": 125
+            }
+          ],
+          "presenter_frames": 125,
+          "animation_primary_frames": 87,
+          "minimum_animation_primary_frames": 71,
+          "planning_only": true
+        },
+        "B": {
+          "pass": true,
+          "errors": [],
+          "file": "E:\\AI Project\\自动剪辑\\digital-human-template-demo-v4\\plans\\mixed-media.B.props.json",
+          "sha256": "a72e76d91f2d74f0052a3faa6dbf54e8b55ac9f40018762da34d21b9a546fceb",
+          "fingerprint": "8b853db91437307b22ace50e101cb797fa16d468738f349ee445a2fc015d4562",
+          "showcase": {
+            "from": 125,
+            "duration": 87,
+            "layout": "b-fullscreen-offset-vertical-active-film-split",
+            "motion": "continuously playing original video in moving split masks, film sprockets and semantic coffee reveal",
+            "transition": "opaque-film-cut-through-end",
+            "stage": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            }
+          },
+          "presenter_visible_intervals": [
+            {
+              "from": 0,
+              "end": 125
+            }
+          ],
+          "presenter_frames": 125,
+          "animation_primary_frames": 87,
+          "minimum_animation_primary_frames": 71,
+          "planning_only": true
+        }
+      },
+      "support_changed_scenes": 4,
+      "required_changed_scenes": 2,
+      "showcase_layout_changed": true,
+      "layout_declarations": [
+        {
+          "index": 0,
+          "A": "a-demo-camera-film-wave-viewfinder-art-left",
+          "B": "b-demo-camera-film-wave-viewfinder-art-right",
+          "changed": true
+        },
+        {
+          "index": 1,
+          "A": "a-demo-script-film-wave-viewfinder-art-left",
+          "B": "b-demo-script-film-wave-viewfinder-art-right",
+          "changed": true
+        },
+        {
+          "index": 2,
+          "A": "a-demo-avatar-film-wave-viewfinder-art-left",
+          "B": "b-demo-avatar-film-wave-viewfinder-art-right",
+          "changed": true
+        },
+        {
+          "index": 3,
+          "A": "a-demo-time-slate-to-double-coffee-film-art-left",
+          "B": "b-demo-time-slate-to-double-coffee-film-art-right",
+          "changed": true
+        }
+      ],
+      "frames": [
+        {
+          "frame": 35,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-035.jpeg",
+              "sha256": "998ddaeab57ac43a2445fccd29d13371c90a4891a2462b71567c8b473a18f061",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010560133494436741,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.9993256859065908,
+                "worst_patch_mae_0_to_1": 0.016074351966381073,
+                "pass": true
+              }
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-035.jpeg",
+              "sha256": "56082b07a89a2d9540ecd4b89171b5de4ba40a25af417e5249a7a2b8261c7352",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010560133494436741,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.9993256859065908,
+                "worst_patch_mae_0_to_1": 0.016074351966381073,
+                "pass": true
+              }
+            }
+          },
+          "rgb_layout_difference_observation": 0.06939616109948592,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        },
+        {
+          "frame": 75,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-075.jpeg",
+              "sha256": "149c403e45a0b4718fba3fc2d4a1898c506232a451a899a9078614d7b5ef5172",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010419721715152264,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.999335821580407,
+                "worst_patch_mae_0_to_1": 0.015563637018203735,
+                "pass": true
+              }
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-075.jpeg",
+              "sha256": "05161173f0411927133c7f94591b9b731946b37b40348c78c8a9dbd8e5579434",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010419721715152264,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.999335821580407,
+                "worst_patch_mae_0_to_1": 0.015563637018203735,
+                "pass": true
+              }
+            }
+          },
+          "rgb_layout_difference_observation": 0.11056198816812628,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        },
+        {
+          "frame": 100,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-100.jpeg",
+              "sha256": "1f367aca0c113c8437bc71307c775e855e58ce7f3616bbf6ea6310743c22b7fe",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010492280125617981,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.9993056918880112,
+                "worst_patch_mae_0_to_1": 0.01596704125404358,
+                "pass": true
+              }
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-100.jpeg",
+              "sha256": "821663fcfa9197d424c0872ff4a51372eb4ace714b67f1da0a9232c5a991c9f0",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": false,
+              "pass": true,
+              "presenter_protected_face": {
+                "rgb_mae_0_to_1": 0.010492280125617981,
+                "rgb_max_channel_error_over_0_12_fraction": 0.0,
+                "gray_correlation": 0.9993056918880112,
+                "worst_patch_mae_0_to_1": 0.01596704125404358,
+                "pass": true
+              }
+            }
+          },
+          "rgb_layout_difference_observation": 0.11406065772817692,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        },
+        {
+          "frame": 160,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-160.jpeg",
+              "sha256": "795877d05af3a58d11812b2c3d5c0709fb90a281d66b708de0db16e88da46852",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-160.jpeg",
+              "sha256": "91804484f05a1f90a4e5180072febb5bf7814dfa6e206b4e5e12a33ab36b3e25",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            }
+          },
+          "rgb_layout_difference_observation": 0.28957626482691845,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        },
+        {
+          "frame": 175,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-175.jpeg",
+              "sha256": "0a85af9dbfa0fd7e1383c95e3a743d97a58837d89e209066fa32f2399f8f4e5e",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-175.jpeg",
+              "sha256": "65e70e05fcba80ff6986c7e3852d23e37d98468dc4b4f0793ab25d1fce5ce80c",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            }
+          },
+          "rgb_layout_difference_observation": 0.29325013313967563,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        },
+        {
+          "frame": 200,
+          "evidence": {
+            "A": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-200.jpeg",
+              "sha256": "ab4ab160f1f3043e788465ed15a79ed37c62031f2200a3feeb653f164be4dccc",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            },
+            "B": {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-200.jpeg",
+              "sha256": "10bcf9c745365725761d1f256b920dac7d13f66a6c22b480d19b729a3bac5208",
+              "size": [
+                648,
+                1152
+              ],
+              "primary_animation_active": true,
+              "pass": true,
+              "face_check": "Not applied: authored opaque animation-primary segment; presenter intentionally hidden."
+            }
+          },
+          "rgb_layout_difference_observation": 0.29965309852336,
+          "pixel_difference_is_a_hard_gate": false,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "automatic_visual_hierarchy_approval": false,
+  "method": "Fresh A/B SHA-bound images, actual plan boundary/component identity and at least2support layout changes plus a different primary composition declaration. Same-source face checks only apply outside each planned primary-animation interval. Grayscale/RGB differences are observations, not aesthetic or hierarchy approval."
+}

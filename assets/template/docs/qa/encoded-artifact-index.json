@@ -1,0 +1,976 @@
+{
+  "treatment_id": "template-demo-v4",
+  "artifacts": [
+    {
+      "style_id": "typography",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/01_文字动画.mp4",
+        "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\01_文字动画.mp4",
+      "outputBytes": 5741450,
+      "planning_sha256": "23ca3c7428b1ed1d60fc48a6febb6202f633d9269e3a5682cc993ab64c951588",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/typography/encoded-f059.jpg",
+          "sha256": "614c7900f39a541be808c531f006b69dfc3f6535c12f1c48f270331448bef4a3",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f060.jpg",
+          "sha256": "2ffa39d4dd9c28e77cf9399ab64847b9d41dd0b4c04849e1c6aaee3ec3eee367",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f064.jpg",
+          "sha256": "f6e0b37b3ae736a51c41fa8ff590f40a708440b4860652f41536c60e95585208",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f075.jpg",
+          "sha256": "a3ccd9c671621a648b66326ed830c41979b50274e2ce7135bf41e238a0ca8216",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f085.jpg",
+          "sha256": "e797931c9841d69dd25b02f8b5d92e4c144e053f16be6c0ac61407f3c49bbe83",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f100.jpg",
+          "sha256": "4c5bfa17e9fdbba6f6b2852c241279092677412ccc6a089dace860e9be8cfc80",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f124.jpg",
+          "sha256": "ab4bfbd22723683d086b4f217172afe1761f8dbe21911d19339bf98fffac2980",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f125.jpg",
+          "sha256": "e50d588007126e7ae4ccc907e48c884b8c6892cb6186e67a1f19aa16190d5ee2",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f136.jpg",
+          "sha256": "b9ff41f74ba42bf5eb6322cfabeb95d9c82b5314685e8c2b848fbb0fc7fe063a",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f143.jpg",
+          "sha256": "34b9e61d0858b6916eff211844c6061e8182a50ca8da9c4ea16c028b9ffd1022",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/typography/encoded-f144.jpg",
+          "sha256": "f755b1b739049ff9088012a620fe7881ca594fd7d477cd6a87358cb592c8181a",
+          "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/typography/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "2c39b61dd9c4a4e41c74dc7ac6bba64c66b1c951ce8ad8c6e3af011a49f9acea"
+    },
+    {
+      "style_id": "flat-mg",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/02_扁平MG.mp4",
+        "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\02_扁平MG.mp4",
+      "outputBytes": 6165580,
+      "planning_sha256": "5b9d8673743ca3a548691a8ea921733f6585d0f895a4288b597442e5f1b7186b",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f059.jpg",
+          "sha256": "44e4f23d094e5f890b9203540d3d349b9d73a1ad4ffe4c0fc8c66ff031c2128f",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f060.jpg",
+          "sha256": "f1c5998e8051be562096a8c134514dc4ed9bc4104aeea7f9d60fb437647869d9",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f064.jpg",
+          "sha256": "73ab6f6f669b28b920458c032435ca54a72d552ff3a014db11b81dbbbeb9be55",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f075.jpg",
+          "sha256": "f61fe4927f632c4e13d5b9309499e553c671ef38b7df0d97493eb10d5746806c",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f085.jpg",
+          "sha256": "8e0feec7230c314abeea2f232fd6aab4597f57ecda5a73139a9e74424c6174fe",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f100.jpg",
+          "sha256": "5df3b1052a6e0888ac9e7d935829e72602dc33472511c087bf45c823f2b3a6cb",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f124.jpg",
+          "sha256": "cd91729cf69f29519c60ccb61e066b6cd6bc58e97a21fd4409057a7ce13a0d91",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f125.jpg",
+          "sha256": "bdec90e1959437556facf494db863dac8011d9be1c7631e5d68d41bddd4077ec",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f136.jpg",
+          "sha256": "c4d01bb0e2e3e31f43244fa1d82caf45e30941e76db7b246fc02f0261fd45410",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f143.jpg",
+          "sha256": "2199edf5e5bb36549cf183e6d4da40db89d43bb55de651f2930344579491893b",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/flat-mg/encoded-f144.jpg",
+          "sha256": "debf98fd40cd929a5a946ca0f4e79020e2ee4c3521ca25d0d5f40676bff6d56c",
+          "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/flat-mg/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "b651cb77ab7800f511d1c157fd9b645c84dffb40ea8dd5481afb3bbc323e7b5a"
+    },
+    {
+      "style_id": "hud",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/03_科技HUD.mp4",
+        "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\03_科技HUD.mp4",
+      "outputBytes": 6378635,
+      "planning_sha256": "b04430108198ecd4fbf1a7fd188232a5c432568c6534943123b8bf812eb79d6c",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/hud/encoded-f059.jpg",
+          "sha256": "dbb76924cf187a15e56c952dcf3f39e4dd9843e4eb1ca49bbcde03a5bd4a6ec6",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f060.jpg",
+          "sha256": "0fd7a805c70d10661323a63f925e7004deb8574ee79fba9c84856f6c8caf29f6",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f064.jpg",
+          "sha256": "f5ef445ddc1f9d23abd7cb32af952d7345266e0fb70fcda6ff02fcfdb0dc7ada",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f075.jpg",
+          "sha256": "c728efe6388dd86eb79957acc8db4588bffa52f9db3d7bb2395a3c579966fac0",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f085.jpg",
+          "sha256": "09e6961aa2daa02857b43386e2ed21914cb520f122d2c6514f158cc1b06a9932",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f100.jpg",
+          "sha256": "0ccc7088f531da510d783b508066df10adc2ea69f883869cb9f785d0ab9da404",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f124.jpg",
+          "sha256": "45bec5fc409a9e84bc05dc08942b6e378df1063f015e9b202a2e75b526ae00ec",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f125.jpg",
+          "sha256": "a13cb27be18c7de95138a0a6f8d415a637bbe5d370ffe23ed871415b25ab0d7d",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f136.jpg",
+          "sha256": "4da5f04d9cd3ab8bc831304c827ed92d26efe7919386d21c23be93d45ae7e070",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f143.jpg",
+          "sha256": "d1936e216b4e8763f68e559b79c1bb1fb2258c63e2df55dd7889ee6dfa3a8015",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/hud/encoded-f144.jpg",
+          "sha256": "3c8fa1abbef220f664e630a51a858dd65942ec8baa6922e3e4520b5d5904f578",
+          "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/hud/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "eef5ecc0af66221795cc676fe80e4aea71ed2fe8b65f61d6dbd4f44331afdb49"
+    },
+    {
+      "style_id": "minimal",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/04_商务极简.mp4",
+        "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\04_商务极简.mp4",
+      "outputBytes": 5850132,
+      "planning_sha256": "03f97d86a13e38e98edf54f6c62c8d300b64d37a1fb622ccad07774d37e347eb",
+      "primaryInterval": [
+        125,
+        212
+      ],
+      "primaryFramesPlanned": 87,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/minimal/encoded-f124.jpg",
+          "sha256": "c73dc011daeec38005af75e31c2488484560c4a067adeb0d11e748e3c8e03f85",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f125.jpg",
+          "sha256": "6f8f68d6c34ebcb8e2b4a464ece458383fecdbd176717431e4d1225f85888fb6",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f132.jpg",
+          "sha256": "44966ca6d6a8fc2ec8b1b30a5d5b042673668d21a33d7d9e0b6fc6d5527b3347",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f144.jpg",
+          "sha256": "dcb044f84111b7cc69e7ac71c2c63bc3825121d5363aad98e70dc71fc6a222b4",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f159.jpg",
+          "sha256": "91f117407e97180cb859b31b6d7d7452c50a05a37e6565e4d180fd8e52a6d980",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f160.jpg",
+          "sha256": "9eb4cab1145fc5ac36b6a8a29798ebfec5de6fb590667187c6b563a80e6f9927",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f166.jpg",
+          "sha256": "fdc403b5ce21ebf5c3966141b44e85de0e632aa80b12eb3a558857cf35c32079",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f175.jpg",
+          "sha256": "019c9970a4c27dcc4f2c10fce128656fe9f44aa3648bfc3e2237334526d7054d",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f191.jpg",
+          "sha256": "d060512594b949b57b46359c03472ccc9211447d2ca35112671291e93dff273d",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f200.jpg",
+          "sha256": "3a84cd997bab941b82911f14608077f91ddce3e5c9c351483fb53a315f834f5c",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/minimal/encoded-f211.jpg",
+          "sha256": "238665d69e4fc50c76bc4085ebcb6f95d66600e5069c5119f7da899dbfd5fdb8",
+          "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/minimal/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "a5507f65025f31e4356d3f383c3e27d5b2b078da663d94581cbaa0656776a2d4"
+    },
+    {
+      "style_id": "data-viz",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/05_数据可视化.mp4",
+        "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\05_数据可视化.mp4",
+      "outputBytes": 5254560,
+      "planning_sha256": "a93a2bdca8cd1fd8b47d418ae4ed3c41970ca1cd0c8abc2e7b5b46bc6ce0ab69",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f059.jpg",
+          "sha256": "1c953c4909121f46a0172dbad295fc8c5c81253b7d131f1a208a8aaaf624409d",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f060.jpg",
+          "sha256": "2a24f8f6fd02a4256f02808a57378fa328f28f7762365b8fbbf9516df0f554d1",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f064.jpg",
+          "sha256": "ef12693a9d228ff050b194258e5a9f7b7f1bfa63322a9a9a0f24bf1ad7796c02",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f075.jpg",
+          "sha256": "d945f3299f4c03e469ed54a3616f7b1d1438ce289297f86e2204d861ec2814fe",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f085.jpg",
+          "sha256": "54b712c29ae23cac5156fa2127993ac9a032eff44d5852b92d8b02aacf28ed72",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f100.jpg",
+          "sha256": "3d0cf38f6e33b8ec9d4bcc0bfc87a3ba33d2ec70241d7d8d2eac1c8e894450e9",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f124.jpg",
+          "sha256": "13dced3e879870435ceda38f476812b8cd421ea551d30f9c5d1ef4d1f8c181ca",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f125.jpg",
+          "sha256": "6915d5bb5df176f80a340e4e87a21d32a7e69f7bff8fbe047c848ed927d31382",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f136.jpg",
+          "sha256": "295665a188132628634b706e02a52f6139599c3d55059e80f2e97f1ebd532249",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f143.jpg",
+          "sha256": "7373b8198e363970487fc1a568b476bb9d9e193d7987f633b8dbf1fe22adc1ee",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/data-viz/encoded-f144.jpg",
+          "sha256": "cc37fbb15524dd1b90e5ad1fe2085aae7c1ca816f04df6e10ac1946fe57349f5",
+          "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/data-viz/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "4335e3e893904fb626d2cbf4e80ad5e6a692cb0d11a8ae502d5ad84d91b6f54f"
+    },
+    {
+      "style_id": "doodle",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/06_手绘涂鸦.mp4",
+        "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\06_手绘涂鸦.mp4",
+      "outputBytes": 6614962,
+      "planning_sha256": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+      "primaryInterval": [
+        125,
+        212
+      ],
+      "primaryFramesPlanned": 87,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/doodle/encoded-f124.jpg",
+          "sha256": "f86ba54917a35559752ca173ec1e504d0557c716a9f109357899c669ed0132d3",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f125.jpg",
+          "sha256": "be78d9c7a1385af5e647bd65d8cdc59f1dba901c35b960884659cdb727d1ce22",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f132.jpg",
+          "sha256": "0a6a2f411ec7d9e5d608660b57e03a43b309c38c84eb217525e1522fae0be01b",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f144.jpg",
+          "sha256": "d6d7d983bfab42605175b01c73aead6ab7b4633df26c3c99808b22d003c9d0c8",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f159.jpg",
+          "sha256": "3e26d771fa0b230a8d18c43ead092542ce1126ffc01ea50cb799106654a06921",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f160.jpg",
+          "sha256": "ce0f67b13bed5513e5234815e9b7abddd9f5c1529b7fc5d72e443c9faba964f0",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f166.jpg",
+          "sha256": "b6e7220ecf6354667c65c5c5598504d0bc3f74d28a6fcc6f4b1c904b6655df8b",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f175.jpg",
+          "sha256": "8f326f36ee635c3dfbd54c57c494cc5e776820cca65c6ea98f9c426ed496f4b9",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f191.jpg",
+          "sha256": "e4a7ea4e16447059e31d158f6c606941baf46945a5f696e8fe9edc67b21908de",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f200.jpg",
+          "sha256": "4540f61ead1e754bf071b07e0e0ee7790bf245af81ec0c7218dd961781a36b74",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/doodle/encoded-f211.jpg",
+          "sha256": "085c79910523ec92c21473169d69f2adde75dd83c933f7c2099656373193bd72",
+          "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/doodle/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "f52c2a3c9bcdf56eb3d12edd6d883fecb93b8863a7984fccdd8498bd705f1f1a"
+    },
+    {
+      "style_id": "paper",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/07_拼贴剪纸.mp4",
+        "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\07_拼贴剪纸.mp4",
+      "outputBytes": 6186662,
+      "planning_sha256": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/paper/encoded-f059.jpg",
+          "sha256": "18123a68af6dd41a4deddf4b58835cc99f652b0a490ec0d770787ca7b3f07f0f",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f060.jpg",
+          "sha256": "446c99a1812c2dee891caac171c1e30626796f4fc6c3e462df543ec955b2c198",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f064.jpg",
+          "sha256": "45d77c9cf1b9dc4c1595fd5081c09574e86ab32b2a209d9ff014d9a356ec9a25",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f075.jpg",
+          "sha256": "5a9d5a824fac576f5c0dfa263bee2fb5e64044aeefd613fa6b684dea2c8fc6ec",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f085.jpg",
+          "sha256": "63b7107ec5aab33fae9e3fa336593b4f059ba4649aff8354bd08b8ad02c4f258",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f100.jpg",
+          "sha256": "979815c3810a4d492ad9ac85d3fccb335fd1f6430a56ddd9219d170e141c8585",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f124.jpg",
+          "sha256": "ccddfcc036ad1457b68afbced5b2451a72ea143c26ec9f2aa5176927680959d1",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f125.jpg",
+          "sha256": "eea6fc21b3097e3dd611638b946ee54a4af50115d7d13d11f10f1c498ac83891",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f136.jpg",
+          "sha256": "2a7eee76f5b6106563f95996b263eaf563430766df3ef5475c74836dac0f4e53",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f143.jpg",
+          "sha256": "b3406f053cc701db5d6a75be3766115ff521f69a1a637d79bff7917fe954d93c",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/paper/encoded-f144.jpg",
+          "sha256": "32ca7b39b611c414ce449220910898cca1b291d220bfc61951d79930c97a3906",
+          "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/paper/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "b6bb28f6499e37119c1463e89df4df519cd845f44c7fbd6558f233769a065ee6"
+    },
+    {
+      "style_id": "pixel",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/08_复古像素.mp4",
+        "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\08_复古像素.mp4",
+      "outputBytes": 5478461,
+      "planning_sha256": "2cba1d010048fd7536ea74737f6e38ee530584708e6e6cdb60e27090e95e5280",
+      "primaryInterval": [
+        60,
+        144
+      ],
+      "primaryFramesPlanned": 84,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/pixel/encoded-f059.jpg",
+          "sha256": "f389d0e3b63f1f125691e1c650ef3d382ae0f7423ff2d20c942ea9ea852892dc",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 59
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f060.jpg",
+          "sha256": "3efaafbbe7d646b513ac282c581343dbde082e4211506023904a6922bdf54875",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 60
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f064.jpg",
+          "sha256": "2eab48e96d1fe249920d2c21f45b3432d47416c86e3bafb503399778d6aa74aa",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 64
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f075.jpg",
+          "sha256": "09011f1977d9171810dc0bf3761c6da0e7e44c24370d6115c0d30969fcb60564",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 75
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f085.jpg",
+          "sha256": "9fa2de69aab41ff9043705dc71bcc10eb2f0bda0d22a79442309a00d23a026b3",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 85
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f100.jpg",
+          "sha256": "148cdb1d839390dd3f0be3f5348e3bd6c0c342b0be7617433ebb006aabbc437a",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 100
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f124.jpg",
+          "sha256": "485980eb9ee60d26c3d90c3ba62bdb239ca2118569727b792d2e801b1fabb089",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f125.jpg",
+          "sha256": "ad3eb0799b0ca4ca5ab6e53f203d7535e77d14c77b29ca9421556a032e515ab4",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f136.jpg",
+          "sha256": "15262b3b937f527683dd3c3c5e729d45d415058decdd2cf3440199e79c484348",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 136
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f143.jpg",
+          "sha256": "afb98dd65dfc45d436598689aa5f98fee14271a6372c4cebf36b7c2aa89acf67",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 143
+        },
+        {
+          "path": "docs/qa/proof/pixel/encoded-f144.jpg",
+          "sha256": "77b6e8e8cbb0dc66d390271d1b7bc67b1be620927ebbbff67ef8fd038b57996a",
+          "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+          "frame": 144
+        }
+      ],
+      "contact": "docs/qa/proof/pixel/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "7f30045ddbc064abafed42b212006d26114219a3b4d968cd16dc91b193b3c5b3"
+    },
+    {
+      "style_id": "three-d",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/09_3D动画.mp4",
+        "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\09_3D动画.mp4",
+      "outputBytes": 6497012,
+      "planning_sha256": "1405a1f236f504bad1792ee8538cc5b8eb04ace5d96cb51475e242978943561a",
+      "primaryInterval": [
+        125,
+        212
+      ],
+      "primaryFramesPlanned": 87,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/three-d/encoded-f124.jpg",
+          "sha256": "6d62f90362cd31c7632f3ab5e9848f66abc092a2e6348f8fe1c44db710d41b2a",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f125.jpg",
+          "sha256": "b5aefd94b064e6815bfa9d00b5a7df6477059c7575f624cb1ce7f47a21473415",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f132.jpg",
+          "sha256": "5503475e0456aaf1d6d5590ee2a848e0f65e38d8b15f462c595127785fa2dbd8",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f144.jpg",
+          "sha256": "3de7f3e011ff9cbc91264570786e7312859740a0fd1231263b14361318c8ce29",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f159.jpg",
+          "sha256": "4ebafb724a49eeac2512209aaddfb19f6fd4e731c28b85f5e5a00d7fe00747f7",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f160.jpg",
+          "sha256": "a7f72287133c8a351d39b1d2c8621435f25fa5247efe82fd9362beb4265c9bd0",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f166.jpg",
+          "sha256": "8c5806bc19a7ac2cf6efcb600767a502aaeab1c944fa9c2e7b4143f67f7a1427",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f175.jpg",
+          "sha256": "e72f5f04b5e1cbe71119cd31ff58daa07d26262b0bffb3e170dd973f82e59bd9",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f191.jpg",
+          "sha256": "709feedfcebffcdf954de08028a54c2f51cded0649ea0b014a9fb0ab3e3df68b",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f200.jpg",
+          "sha256": "9b48f71b5ad81b6def6d49e315a0fa6c2687a280dda34fdd0476adf8baa9b539",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/three-d/encoded-f211.jpg",
+          "sha256": "de7e710cb16b9f492eeff845a77b2b5b64de6b168072218df254d4503f6136ba",
+          "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/three-d/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "a55a4ffc252cad1687cb745f41cd4d7f37f4ca6771da7b915ded399cbe9399f3"
+    },
+    {
+      "style_id": "mixed-media",
+      "variant": "A",
+      "purpose": "template_demo",
+      "treatment_id": "template-demo-v4",
+      "render": {
+        "path": "references/current/10_影像混合.mp4",
+        "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877"
+      },
+      "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\10_影像混合.mp4",
+      "outputBytes": 8530813,
+      "planning_sha256": "fcf8c9399337dda8b6f3e6ec97c3682a53908bebf710e046805c36794bc332bf",
+      "primaryInterval": [
+        125,
+        212
+      ],
+      "primaryFramesPlanned": 87,
+      "fps": 25,
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1",
+        "duration": "8.480000",
+        "nb_frames": "212"
+      },
+      "encodedFrames": [
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f124.jpg",
+          "sha256": "4db9239d7448035a224189221897d6bdf5fba5ee90d21da6545133b690deede0",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 124
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f125.jpg",
+          "sha256": "fc1e39747c94f100ec39837a70d9527a967f75b48047e02e15876e09f990f9ba",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 125
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f132.jpg",
+          "sha256": "8b366d86b96a1c90e4bff0c9c2b4b587a5b0a94072b73ed916d507eb380473e6",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 132
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f144.jpg",
+          "sha256": "a5d3cfc96ce78e19d439a14af339d1c7d322d60e07cb4b2c42b3b96610dc80dc",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 144
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f159.jpg",
+          "sha256": "c0fdc577c9d175706e19e837a18191eeb9139483c5144b7f12bc144949e06abf",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 159
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f160.jpg",
+          "sha256": "4a83b037c044c404c762fdd01f4289a8110599130b1b7614c86f620e44703144",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 160
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f166.jpg",
+          "sha256": "36a36af95ddab03f82300261fec6ed4755d9f65efa922429f74f1ada674eda7a",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 166
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f175.jpg",
+          "sha256": "49e2c39e58295d94dc04737f615ce0992f0c8865d5e4d1e8060781cabcf28607",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 175
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f191.jpg",
+          "sha256": "31acde32bcaeaa6f1eaf38bb696d4ce7a3b0532d3d7f22c75be8ce4619c47442",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 191
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f200.jpg",
+          "sha256": "a25b0ef91b34679ba4f9ee4bc2b777b65bc1280a8add2690eb8ad0f00d576f9b",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 200
+        },
+        {
+          "path": "docs/qa/proof/mixed-media/encoded-f211.jpg",
+          "sha256": "30d84f73d4c4ccb7886df819b2a083c49e53cefe9cc32ad45a835cc096027ab3",
+          "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+          "frame": 211
+        }
+      ],
+      "contact": "docs/qa/proof/mixed-media/encoded-contact.jpg",
+      "approval": "unreviewed artifacts only; no automatic visual approval",
+      "planning_raw_clip_sha256": "a3440d44bdfdd20ee301c8c3c5008c23244d113e4d6bc7c6e8db5cf630897310"
+    }
+  ],
+  "approval": "prepared, not visually approved"
+}

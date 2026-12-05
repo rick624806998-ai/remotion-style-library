@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 4,
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "showcase": {
+    "from": 60,
+    "duration": 84,
+    "layout": "b-diagonal-folded-board-right-puppet-message-chain",
+    "motion": "three-frame-stop-motion-puppet-paper-layer-occlusion-message-relay-and-clock-wheel-reordered",
+    "transition": "semantic-cut-to-visible-primary-stage",
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "presentationTimeline": [
+    {
+      "id": "paper-presenter-intro",
+      "from": 0,
+      "duration": 60,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "paper-primary-animation",
+      "from": 60,
+      "duration": 84,
+      "lead": "style_animation",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "paper-presenter-outro",
+      "from": 144,
+      "duration": 68,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  ],
+  "presenterVisibleIntervals": [
+    {
+      "from": 0,
+      "end": 60
+    },
+    {
+      "from": 144,
+      "end": 212
+    }
+  ],
+  "primary": {
+    "from": 0,
+    "duration": 212,
+    "fullFrame": true,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%",
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "styleId": "paper",
+  "styleVersion": "4.0.0",
+  "composition": "Paper",
+  "componentModule": "src/styles/Paper.tsx",
+  "variant": "B",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reuseTranscript": true,
+  "reusePreviousStoryboard": false,
+  "signature": {
+    "composition": "full-primary-paper-showcase-v4",
+    "medium": "torn-paper-and-tape",
+    "motion": "layer-drop-and-occlude",
+    "transition": "paper-tear-swipe",
+    "sound": "paper-rustle"
+  },
+  "scenes": [
+    {
+      "id": "paper-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "b-demo-three-paper-expression-notes-art-right",
+      "motion": "stagger-three-papers-tape-stop-motion-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "paper-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "b-demo-three-paper-script-notes-art-right",
+      "motion": "stagger-three-papers-underline-stop-motion-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "paper-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "b-demo-three-paper-avatar-notes-art-right",
+      "motion": "stagger-avatar-notes-dashed-route-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "paper-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "b-demo-time-notes-to-coffee-tear-collage-art-right",
+      "motion": "completion-notes-to-photo-and-two-paper-labels-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "detail",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "fingerprint": "3abc75fe52b882cbd3ba0f2e5ed75ba88364e8a5780942289969c5d2370cf8cd"
+}

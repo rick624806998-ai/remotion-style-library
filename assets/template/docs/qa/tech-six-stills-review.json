@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "treatment_id": "template-demo-v4",
+  "createdAt": "2026-11-05T11:22:48.884641+00:00",
+  "stage": "keyframes_only",
+  "all_pass": false,
+  "fullVideoPassClaimed": false,
+  "actualUniqueKeyframesViewed": 102,
+  "styles": [
+    {
+      "id": "typography",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "A full-screen rows/B vertical main word and right secondary word are clear, with true reassembly.",
+        "60/125 short phase reveals are intentional;75/100/143 settled text complete. Presenter/support returns144; caption clear."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/typography-A.jpg",
+          "contactSHA256": "7162b344ae3a6331ab0660ac0cc652bedbe5389435f17cf54c052a886e7e20f9",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-035.jpeg",
+              "sha256": "f2b7869ef594c906ccde10df667f343837d94e89d86e0a4f2ef2721b2e05b283"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-060.jpeg",
+              "sha256": "55f46e2ac3ec707f36b3d6e20a6240085eae14bbcb612f2d6a2f776da3bd32fd"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-075.jpeg",
+              "sha256": "e1ed82cd6eeb4e2622cff173bd34613581c9876df19e4fd999b95b6d3df5cb81"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-100.jpeg",
+              "sha256": "4f4ad511227a08b4606b249ef2d5008954001476eb4a1b87334a5c92527aa8d6"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-125.jpeg",
+              "sha256": "f65de430cfe3c0c0fc605b1c16a8abc1e8904fa6a9a21ed06bb75d589c257aae"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-143.jpeg",
+              "sha256": "aac63ec0486572111f3a369e432a26419d766adb643b0d16f925560194ed675b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-144.jpeg",
+              "sha256": "798f75280880a90cefe00a24185faaac1901c5ac3faf62658222667b57a5424e"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-160.jpeg",
+              "sha256": "2ac7117128aec186ddd274b57fe8313e5034b1449e8d6be154c52d978a4a666a"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-175.jpeg",
+              "sha256": "9382c421a0cdfeb2d04da5f08456eb42114f2ebf4a947243d60e3ff6eedb907f"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-200.jpeg",
+              "sha256": "a347e8e1d9147da1066f5cc7b8693501ac927f4946c0f1443072163ee08b5074"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography\\element-211.jpeg",
+              "sha256": "1c3f53b6a6ed03b7d1bf6062285d27d486e82ac91082f79bd4ed809701af390e"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/typography-B.jpg",
+          "contactSHA256": "44d9ca26be9a4e98bf07e45ae0fa1d56e420e0e53c320c96536695d2b20121cc",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-035.jpeg",
+              "sha256": "231743ce778bf59d805baa73d9e734fcc792332b0372e64ee4f6416e2e15e7d3"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-075.jpeg",
+              "sha256": "37c954fef26b9486479e0703f6f105ae2a2623b304c3584c5a61fe4a6c7066b8"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-100.jpeg",
+              "sha256": "d38fac7d44b5e7349737c3cd0c8c011de3683ce4cf380eaa1fd891fadc991493"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-160.jpeg",
+              "sha256": "a184d78ad10b18e0e4a7716b1ee95210f3d147287aa48b14e9e70cda05adcaa4"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-175.jpeg",
+              "sha256": "7f02626b4b1d66abae092243deb419d30d607b966dbc7572a3ff7cdb4753e0d7"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\typography-B\\element-200.jpeg",
+              "sha256": "76b002aedfb5adff51e084eb27b48609e643406fb52673578aed667a0cdcc378"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 84
+    },
+    {
+      "id": "minimal",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "Opaque clock/cup whitespace stage125..212 replaces presenter. Time before160,coffee after160,question200/211.",
+        "A title above clock;B clock upper-left/title lower-right; native175 linework readable."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/minimal-A.jpg",
+          "contactSHA256": "901fc9a4b4bdffc973e135e3777c61be5957d9338e8b9af1ac7bb4d3a1cd8018",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-035.jpeg",
+              "sha256": "a526558a2f0c7a0a4351630aafcdc18d51890e2d7d8de1334a658349ee1f4db8"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-060.jpeg",
+              "sha256": "48a7918c5b94cca6b7b16230beddd72eccc01c3433e73e231babea9b42b86686"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-075.jpeg",
+              "sha256": "61eff7e01e9c101d2e0cea11e86e4639589bd131574065b781918be9800b4812"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-100.jpeg",
+              "sha256": "42db59571db4182c14550ea6e094b655e457f581659f5b70021f70bfef00f5a6"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-125.jpeg",
+              "sha256": "d9641e592cb5ea498e4dcef8aa41196c0f0d779c5a3296125cbba11690e19331"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-143.jpeg",
+              "sha256": "24587565fc0e986135be4a9d46eb2b95b730094e3d3ade6331c28333a66fbe1b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-144.jpeg",
+              "sha256": "a62d153ebe340062b2fd13d9c9502629a93109c6ad0de89c0b50185cac8eceae"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-160.jpeg",
+              "sha256": "e09d712cb9cb219b02ee2f151349ebf609b20d85fc1ae3390d8ea383c488a2f4"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-175.jpeg",
+              "sha256": "a454245155795b44ec9ece5de64ce4c84e56734f8f51b85dba935c6bbb6df6e5"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-200.jpeg",
+              "sha256": "572621374f373a45f8a537b6ad616c9c69543b7dbabae55d9f476919dfcb7500"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal\\element-211.jpeg",
+              "sha256": "0f1fb027a8f09c410961a4c0c8caf1ae4be824733137efcafa0d670934b8d017"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/minimal-B.jpg",
+          "contactSHA256": "3e7c54bb7ca028a37f47da3d6141f1a892b64f0265e3738db25aa8ce58dd78e0",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-035.jpeg",
+              "sha256": "573cae6614d41e0f9294af0e7aaa6ff7dbb80a22b9b48c7a05b3053b285f317b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-075.jpeg",
+              "sha256": "2960d88c59db95eb8ee744a35cef94a952adc94e3803d79678d385c677ba9b5e"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-100.jpeg",
+              "sha256": "75f1dd215e0e09393163817035ed82a51af73093456b9e13ceef58999549cffb"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-160.jpeg",
+              "sha256": "45a49bd74554523e677725dad0b12d7dde86b43d52678de83eb0e99849e32e83"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-175.jpeg",
+              "sha256": "27f394f5b3e0462db6e63f99cbc11ed4ee70b2b630b4d676ef840e71ea6c5cc6"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\minimal-B\\element-200.jpeg",
+              "sha256": "6d5f46f8372a578076dace7e406f8d4078b90168f88f0c43c74737558061cd32"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 87
+    },
+    {
+      "id": "data-viz",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "A horizontal duration bars/bottom axis;B vertical columns/top axis, source values and captions readable.",
+        "Seven spans equal actual Caption durations; footer disclaims efficiency/savings. Presenter/support returns144."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/data-viz-A.jpg",
+          "contactSHA256": "8ba55cb12e8d3300628eee6e9f9428b22e549ee4c4db1c49454e7eac2ba33eb0",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-035.jpeg",
+              "sha256": "a6f962d3628e9acccb45d3309ab39962c4dc2ab79355a87ca58f7a6e96307711"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-060.jpeg",
+              "sha256": "8d2cf7ac6730b2c5bbd6ee76b93102ec1af78a9e4025e236aeddd2371cbc0d1b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-075.jpeg",
+              "sha256": "d043c04b673acdd58cf3744f6020874695ad0b2771769d94aff778d7f9b1fc7d"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-100.jpeg",
+              "sha256": "8806bc2eb0307707fcf351a9a17b5e8c13def1833d538e75c2136e7348ef2a70"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-125.jpeg",
+              "sha256": "3bfaef1c447bb270ffe85b3b555762219351152de72a60f799b2a9a48815d06d"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-143.jpeg",
+              "sha256": "1f07913b99bab9f5f3033abb516b73db6407d16f54eeb2b45a2b04da8f2721ee"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-144.jpeg",
+              "sha256": "3e5cd69fcfd6740c26b449192d4324f7cba6dbfa1f3474aa7a153c87b393d3f7"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-160.jpeg",
+              "sha256": "41d034c16cb958dc78c89e9022843f44ff1cbdc609870d0efe8c83559314e65a"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-175.jpeg",
+              "sha256": "760457890b704c331d676d5166cb0650f8945e240b60acf8f558bceac75900e5"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-200.jpeg",
+              "sha256": "8276b52008ae575bd0567c1dc90e58168a9e1a1ae976b162af5fa4781bc6aa22"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz\\element-211.jpeg",
+              "sha256": "a8df59d06c7e9941b8dd42169e714bf2989ed64380dc83c14f9ba61701e6e69c"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/data-viz-B.jpg",
+          "contactSHA256": "474257a8e2cc2e361d70c00500b097c51eab73ae90f4aa50657ca0d2a95799be",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-035.jpeg",
+              "sha256": "8160693fa2177af2e6466d6727298868334db93f8c5b819beb1c373da69e6bfc"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-075.jpeg",
+              "sha256": "320c2c8ffac3a431c996903056eec71d19140b852a99246b65c0c572dee1c710"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-100.jpeg",
+              "sha256": "59dc0223874f552123836b4d37cea0cedead0e8ae5d71279388f199d8e53220c"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-160.jpeg",
+              "sha256": "14a4809af9476bdc2561c87a4ff636f24d2d46a7a594672b3dfe743788864847"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-175.jpeg",
+              "sha256": "b2061c6140adc077faeac5b23ed31ef941c42ab38d7476e3c0185aab6835ee14"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\data-viz-B\\element-200.jpeg",
+              "sha256": "e9ba920659b63b6481fab7233f9c6b029c6df2c26d7cd5efd4675b74aea501e7"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 84
+    },
+    {
+      "id": "flat-mg",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "Initial full-canvas geometric avatar/time composition and B rearrangement are clear, captions separate.",
+        "Owner later refined B title/arrow/star spacing; fresh recheck pending, initial SHA not final approval.",
+        "Owner readability correction rechecked in actual fresh A/B100/175: header/footer contrast and title/shape spacing now clear; no persistent crop or caption collision."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/flat-mg-A.jpg",
+          "contactSHA256": "ee2bc0e356cbf093a0036da98329235371007a47a4f35a606279545f327b61cf",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-035.jpeg",
+              "sha256": "7350c14989c83663159de1633f37aaf5af54f3914d743b879192c4cbd1fd9669"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-060.jpeg",
+              "sha256": "c28c3d6b95ca39ad323f10a93fd70fdbbbccb4d2abd0a2920d5744d2e26372e8"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-075.jpeg",
+              "sha256": "5e04dc21da87053b9665ea9409a1b1feb7e3ac1b8a7a805c821c30bfe3a20325"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-100.jpeg",
+              "sha256": "81c4acdb83f09d90e183c51a4596895e2e90fd4ce61efbe695e4d444ca5dfd6f"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-125.jpeg",
+              "sha256": "60e1b5a34cb88268051aa93f9c018bb2d91ba67516a8dad8f153dedd8f28b7b1"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-143.jpeg",
+              "sha256": "46b8d02cde8b94d0e006a37a0a408e0cd3450bb03abafd651b75ea8af283c020"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-144.jpeg",
+              "sha256": "4fafbb6cb42a1c4cebb140539fd54601fa8e3b6d220550e78da0aa0108f63c8e"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-160.jpeg",
+              "sha256": "a41fc3fbe57a30b58ab06e6e04d4fab68f608336d7001f55d0bc7814c09a5f84"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-175.jpeg",
+              "sha256": "fb15dfbeb476c4b9ad7f42dbd9e7e6b5a7bacb085fe15aa39e6b02fceb1a7229"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-200.jpeg",
+              "sha256": "6a41872750a4f34bbc8fbc9202eb40ec9c3527ce0a75518e7b52a3278f19cc22"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg\\element-211.jpeg",
+              "sha256": "0b657517aac993ece41a009ae29146795641b73233363bb7aeba6ca19bc6b4d4"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/flat-mg-B.jpg",
+          "contactSHA256": "f7f8bfac0271975f0a4188781357276d861a7058a165c33c1dd0a725a0582e4b",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-035.jpeg",
+              "sha256": "e09324e9131a6a4e5ac05d95c595cb4fac72209a8a82819b5de7e62b91db2bb2"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-075.jpeg",
+              "sha256": "e4a8778ebbb241a77e541934f7fc788ffed04c40c241ee9ada39c85d8ceb002b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-100.jpeg",
+              "sha256": "0d8f7d816a930f82e1647031515d85d1e08c3967a1c94ac37008a6353af963b0"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-160.jpeg",
+              "sha256": "c101c14b624cdebd54a1080a15fab89e4848b08751e96d0ff2a24587c09eef5c"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-175.jpeg",
+              "sha256": "908bc6d172818d36cb13f195f2c6052b92b4cd12c27a6887adc6214bf51f0d5b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\flat-mg-B\\element-200.jpeg",
+              "sha256": "88a2030f5c00d307a6078e866663b132a6a803af20f82372b4f96072ce14473a"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 84,
+      "targetedFreshRecheck": {
+        "variants": [
+          "A",
+          "B"
+        ],
+        "frames": [
+          100,
+          175
+        ],
+        "contact": "docs/qa/still-contacts/flat-mg-final-targets.jpg",
+        "sha256": "783b5b5fc7db42f2df1611683a5e1b70b526f65104273bc014c82ff1211ee8e3"
+      }
+    },
+    {
+      "id": "hud",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "Opaque abstract-face/scan/wave main stage clearly dominates; waveform marked visual illustration, no fake confidence.",
+        "B side-route panel/circle/wave repositioned; normal presenter/caption clear outside showcase."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/hud-A.jpg",
+          "contactSHA256": "2c95a66064eb5b66ccc3438cb1a2d521e0d7325975015919f08efa3748f271d3",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-035.jpeg",
+              "sha256": "97d813dc55a2d8a8b5dfc3016949c1b5dc0e39aba85aca3f0b409090cbfb4fda"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-060.jpeg",
+              "sha256": "16ffb845a18dfca0747b84c13b0dd25e6748c57625656d8a85dc81845b806e45"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-075.jpeg",
+              "sha256": "72e25aeb56e1f0db2763297c1bbb81ead780f1824bc9c916a6bbc9b51d5d51a8"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-100.jpeg",
+              "sha256": "f57b090c2e31be62efb4cebb1a08efb89f69da18c46edbf369706c2dead5d2b9"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-125.jpeg",
+              "sha256": "80e6812d0f99b7e35a71471fda8561d1483edee161fdfa84851a3a24b8706498"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-143.jpeg",
+              "sha256": "decbc1ced313887c7f2c11b71579dfb318011e25dee14ad19dc1832c5e9b0d00"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-144.jpeg",
+              "sha256": "0f18fe39ebb1ec50987483f8097a8bcde23e02eedd07622e23f8423aa7a38931"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-160.jpeg",
+              "sha256": "e7ae608dde4cb65195e2872c68474a2990e75106f13bc86e666f6bf7c0b3c27b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-175.jpeg",
+              "sha256": "96edb95819402c4875e0f737b10c2cad1980b5bcb94a40be0819bd897aba859d"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-200.jpeg",
+              "sha256": "d34c7110c166851e73e095e94f6ee24bdfb10484ebb4e1067a7d87f768342be2"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud\\element-211.jpeg",
+              "sha256": "fd2a3d818bab6eccc8cadb13a22f3a9e8eb196ea89ac0e0cc85cad757fdc8f19"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/hud-B.jpg",
+          "contactSHA256": "17d058c0bb8809813e70a24fd8cbc3b52d6261f9c8f09d8965dd474a2cbc4cd4",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-035.jpeg",
+              "sha256": "8b1960b453e0bc59131363bb73f9c6f54f1aa3571513b0fcbe4488c6d82e7fda"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-075.jpeg",
+              "sha256": "155be8ee569cc1543260f0d905e960299d21f94e0165ad430538c486ca317d4a"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-100.jpeg",
+              "sha256": "f7622753dc4d03f7edb9fe25418089b70ac850dd12aa41122807274323ecbbdb"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-160.jpeg",
+              "sha256": "ac9ece644f1eac93d2ee21973e9d4e6c30cf9b437caa17721d7ba81b23f6be14"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-175.jpeg",
+              "sha256": "e9453581f171843cc7d9686b35a91c99d4c5748bd9cc0b0cac420a548d2d6a9f"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\hud-B\\element-200.jpeg",
+              "sha256": "6313344243e688f641b0ea978d33a666c2d4401cd65aded898bec608e1cb0cce"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 84
+    },
+    {
+      "id": "mixed-media",
+      "status": "pass_stills",
+      "render_sha256": null,
+      "notes": [
+        "Initial A horizontal film strips/B vertical dual film create distinct full-screen moving-image composition. NativeA/B175 mouth/caption readable.",
+        "Owner later refined A header/footer contrast and B title spacing; fresh recheck pending.",
+        "Owner readability correction rechecked in actual fresh A/B100/175: header/footer contrast and title/shape spacing now clear; no persistent crop or caption collision."
+      ],
+      "variants": [
+        {
+          "variant": "A",
+          "frames": [
+            35,
+            60,
+            75,
+            100,
+            125,
+            143,
+            144,
+            160,
+            175,
+            200,
+            211
+          ],
+          "count": 11,
+          "viewedContact": "docs/qa/still-contacts/mixed-media-A.jpg",
+          "contactSHA256": "d51bd8e2c934080fe61ef6e2a924c41c262ff2a1242b22b11ad7253217ed9408",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-035.jpeg",
+              "sha256": "998ddaeab57ac43a2445fccd29d13371c90a4891a2462b71567c8b473a18f061"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-060.jpeg",
+              "sha256": "6e97a59515c2c67ce2210a3a6247de41349c0926220424b2a1a9b8bd1968a50c"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-075.jpeg",
+              "sha256": "149c403e45a0b4718fba3fc2d4a1898c506232a451a899a9078614d7b5ef5172"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-100.jpeg",
+              "sha256": "1f367aca0c113c8437bc71307c775e855e58ce7f3616bbf6ea6310743c22b7fe"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-125.jpeg",
+              "sha256": "9de0fec09774c9ea37b453cd2d2e1e19ca67106a5040e9fd9d20d66fe54c0d2c"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-143.jpeg",
+              "sha256": "a3c0f460dddd0b7e1d73e71527849f8f5263831ff4002ac0384a9fde3b82848f"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-144.jpeg",
+              "sha256": "0bb6b114fef0b4232be58fbb259c70f4f81313c848bbf83f06ee239d660f21b4"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-160.jpeg",
+              "sha256": "f063588b4aac4040339f0bedc86fd5f396e44227dd3d32d5940d5a10e5f20142"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-175.jpeg",
+              "sha256": "98fe99ca0a014a44bcaa1b08841a16e6eb525c016011c4324ecc562c615bd506"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-200.jpeg",
+              "sha256": "ab90ad719e75ad92d98448c815347de7fcd81232ccde8b0ecef06de4fa837739"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media\\element-211.jpeg",
+              "sha256": "d49f7f2ec563debe93022c3655faa84eb20c65400aa49583153232c93154ebb3"
+            }
+          ]
+        },
+        {
+          "variant": "B",
+          "frames": [
+            35,
+            75,
+            100,
+            160,
+            175,
+            200
+          ],
+          "count": 6,
+          "viewedContact": "docs/qa/still-contacts/mixed-media-B.jpg",
+          "contactSHA256": "ef705033a2f4d7b35905a01328d13161cbaedff0a0c5d9ea736e5d27b4d5e369",
+          "frameEvidence": [
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-035.jpeg",
+              "sha256": "56082b07a89a2d9540ecd4b89171b5de4ba40a25af417e5249a7a2b8261c7352"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-075.jpeg",
+              "sha256": "05161173f0411927133c7f94591b9b731946b37b40348c78c8a9dbd8e5579434"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-100.jpeg",
+              "sha256": "821663fcfa9197d424c0872ff4a51372eb4ace714b67f1da0a9232c5a991c9f0"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-160.jpeg",
+              "sha256": "bd97ac0450936a9b26cbc3ada5e7cabafa10aa91c9aa44294a7c9118a9514b61"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-175.jpeg",
+              "sha256": "3429e233bfe9d46032adda50217dfdbf6eb449e273b3980e364a5057e80d097b"
+            },
+            {
+              "file": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\frames\\mixed-media-B\\element-200.jpeg",
+              "sha256": "35c441b7d563fd8c0fa4030fccd4ab0e6976a7cf36b8e3ec8e8eb89dd3e7051f"
+            }
+          ]
+        }
+      ],
+      "fullMP4Reviewed": false,
+      "planningPrimaryFrames": 87,
+      "targetedFreshRecheck": {
+        "variants": [
+          "A",
+          "B"
+        ],
+        "frames": [
+          100,
+          175
+        ],
+        "contact": "docs/qa/still-contacts/mixed-media-final-targets.jpg",
+        "sha256": "ae37a8629f14a76e61a3374955967bf17208affe8491381b193493bcc7305de1"
+      }
+    }
+  ],
+  "limits": [
+    "No final MP4SHA or rendered-policy approval is asserted in this static-only report.",
+    "Motion-primary eligibility will be reviewed on actual encoded sequences.",
+    "B evidence is keyframes only."
+  ],
+  "all_stills_pass": true,
+  "currentStage": "all-six-static-inspections-complete-awaiting-final-MP4",
+  "targetedFreshFramesRechecked": 8,
+  "updatedAt": "2026-11-05T11:25:09.738625+00:00"
+}

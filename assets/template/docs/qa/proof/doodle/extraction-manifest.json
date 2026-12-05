@@ -1,0 +1,97 @@
+{
+  "style_id": "doodle",
+  "variant": "A",
+  "purpose": "template_demo",
+  "treatment_id": "template-demo-v4",
+  "render": {
+    "path": "references/current/06_手绘涂鸦.mp4",
+    "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272"
+  },
+  "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\06_手绘涂鸦.mp4",
+  "outputBytes": 6614962,
+  "planning_sha256": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+  "primaryInterval": [
+    125,
+    212
+  ],
+  "primaryFramesPlanned": 87,
+  "fps": 25,
+  "probe": {
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "25/1",
+    "duration": "8.480000",
+    "nb_frames": "212"
+  },
+  "encodedFrames": [
+    {
+      "path": "docs/qa/proof/doodle/encoded-f124.jpg",
+      "sha256": "f86ba54917a35559752ca173ec1e504d0557c716a9f109357899c669ed0132d3",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 124
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f125.jpg",
+      "sha256": "be78d9c7a1385af5e647bd65d8cdc59f1dba901c35b960884659cdb727d1ce22",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 125
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f132.jpg",
+      "sha256": "0a6a2f411ec7d9e5d608660b57e03a43b309c38c84eb217525e1522fae0be01b",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 132
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f144.jpg",
+      "sha256": "d6d7d983bfab42605175b01c73aead6ab7b4633df26c3c99808b22d003c9d0c8",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 144
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f159.jpg",
+      "sha256": "3e26d771fa0b230a8d18c43ead092542ce1126ffc01ea50cb799106654a06921",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 159
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f160.jpg",
+      "sha256": "ce0f67b13bed5513e5234815e9b7abddd9f5c1529b7fc5d72e443c9faba964f0",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 160
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f166.jpg",
+      "sha256": "b6e7220ecf6354667c65c5c5598504d0bc3f74d28a6fcc6f4b1c904b6655df8b",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 166
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f175.jpg",
+      "sha256": "8f326f36ee635c3dfbd54c57c494cc5e776820cca65c6ea98f9c426ed496f4b9",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 175
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f191.jpg",
+      "sha256": "e4a7ea4e16447059e31d158f6c606941baf46945a5f696e8fe9edc67b21908de",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 191
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f200.jpg",
+      "sha256": "4540f61ead1e754bf071b07e0e0ee7790bf245af81ec0c7218dd961781a36b74",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 200
+    },
+    {
+      "path": "docs/qa/proof/doodle/encoded-f211.jpg",
+      "sha256": "085c79910523ec92c21473169d69f2adde75dd83c933f7c2099656373193bd72",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "frame": 211
+    }
+  ],
+  "contact": "docs/qa/proof/doodle/encoded-contact.jpg",
+  "approval": "unreviewed artifacts only; no automatic visual approval",
+  "planning_raw_clip_sha256": "f52c2a3c9bcdf56eb3d12edd6d883fecb93b8863a7984fccdd8498bd705f1f1a"
+}

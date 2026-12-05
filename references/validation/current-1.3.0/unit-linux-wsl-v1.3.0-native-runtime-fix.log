@@ -1,0 +1,54 @@
+wsl: Processing /etc/fstab with mount -a failed.
+test_actual_catalog_all_does_not_accept_a_single_clip (test_presentation_policy.InitIntegrationTests) ... skipped 'Node unavailable'
+test_baseline_info_is_derived_from_active_files (test_presentation_policy.InitIntegrationTests) ... ok
+test_baseline_preserves_current_policy_proof_and_frozen_bytes (test_presentation_policy.InitIntegrationTests) ... ok
+test_guard_injection_is_byte_idempotent (test_presentation_policy.InitIntegrationTests) ... ok
+test_help_exits_before_custom_plan_render_or_freeze_can_execute (test_presentation_policy.InitIntegrationTests) ... skipped 'Node unavailable'
+test_new_guard_uses_current_marker_identity_not_hotpot_constant (test_presentation_policy.InitIntegrationTests) ... ok
+test_new_init_pending_and_direct_entries_block_before_execution (test_presentation_policy.InitIntegrationTests) ... skipped 'Node unavailable for entrypoint integration'
+test_node_platform_probe_must_match_actual_host (test_presentation_policy.InitIntegrationTests) ... ok
+test_npm_cannot_bypass_pending_guard (test_presentation_policy.InitIntegrationTests) ... skipped 'Host-native Node/npm unavailable; foreign Windows wrappers in Unix PATH are not usable npm'
+test_npm_cannot_use_windows_path_without_native_node (test_presentation_policy.InitIntegrationTests) ... ok
+test_parser_defaults_to_new_final_video (test_presentation_policy.InitIntegrationTests) ... ok
+test_pre_guarded_template_and_old_double_prefix_repair (test_presentation_policy.InitIntegrationTests) ... ok
+test_unix_rejects_windows_node_without_executing_it (test_presentation_policy.InitIntegrationTests) ... ok
+test_absent_legacy_policy_does_not_become_new_compliant (test_presentation_policy.PolicyTests) ... ok
+test_ceil_is_per_frame_not_seconds_or_area (test_presentation_policy.PolicyTests) ... ok
+test_changed_plan_invalidates_recorded_visual_review (test_presentation_policy.PolicyTests) ... ok
+test_conflicting_primary_overlap_is_rejected (test_presentation_policy.PolicyTests) ... ok
+test_copying_whole_plan_under_other_style_ids_is_rejected (test_presentation_policy.PolicyTests) ... ok
+test_customer_exception_must_cite_explicit_user_instruction (test_presentation_policy.PolicyTests) ... ok
+test_customer_photo_needs_its_own_fullscreen_primary (test_presentation_policy.PolicyTests) ... ok
+test_each_clip_uses_its_own_total_duration (test_presentation_policy.PolicyTests) ... ok
+test_final_video_has_no_demo_quota (test_presentation_policy.PolicyTests) ... ok
+test_historical_is_explicitly_legacy_not_current_pass (test_presentation_policy.PolicyTests) ... ok
+test_invalid_input_fails_cleanly (test_presentation_policy.PolicyTests) ... ok
+test_missing_actual_evidence_is_pending_not_pass (test_presentation_policy.PolicyTests) ... ok
+test_new_project_cannot_silently_switch_to_legacy_purpose (test_presentation_policy.PolicyTests) ... ok
+test_nonportable_or_missing_source_evidence_is_not_passed (test_presentation_policy.PolicyTests) ... ok
+test_overlap_union_does_not_double_count (test_presentation_policy.PolicyTests) ... ok
+test_recorded_review_is_hash_bound_and_not_optical_approval (test_presentation_policy.PolicyTests) ... ok
+test_rendered_proof_must_match_this_output_directory (test_presentation_policy.PolicyTests) ... ok
+test_same_motion_frame_or_shared_render_cannot_certify_many_clips (test_presentation_policy.PolicyTests) ... ok
+test_supporting_caption_transition_static_do_not_count (test_presentation_policy.PolicyTests) ... ok
+test_ten_clips_one_pass_never_batch_passes (test_presentation_policy.PolicyTests) ... ok
+test_variant_requires_its_own_clip_policy (test_presentation_policy.PolicyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.523s
+
+Working project created: /tmp/Skill-入口-1ib6kmdx/工作项目-baseline
+Current baseline copied byte-for-byte: fixture-digital-human-v4. Shipped A policy/proof covers packaged reference files; B has no full-video approval. Rerendered outputs need current QA.
+Working project created: /tmp/Skill-入口-8ahm17ke/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+Working project created: /tmp/Skill-入口-5y5zigzd/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+Working project created: /tmp/Skill-入口-id2_rv1d/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+Working project created: /tmp/Skill-入口-9dx673dl/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+Working project created: /tmp/Skill-入口-fmwc0nv6/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+Working project created: /tmp/Skill-入口-i0rs_l5o/工作项目-new
+New-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.
+OK (skipped=4)

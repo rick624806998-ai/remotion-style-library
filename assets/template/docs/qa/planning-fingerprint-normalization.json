@@ -1,0 +1,79 @@
+{
+  "treatment_id": "template-demo-v4",
+  "createdAt": "2026-11-05T11:56:16.105352+00:00",
+  "scope": "Proof identity normalization only; no video/source/timing/layout changes.",
+  "mapping": [
+    {
+      "style_id": "typography",
+      "variant": "A",
+      "raw_clip_planning_sha256": "2c39b61dd9c4a4e41c74dc7ac6bba64c66b1c951ce8ad8c6e3af011a49f9acea",
+      "canonical_planning_sha256": "23ca3c7428b1ed1d60fc48a6febb6202f633d9269e3a5682cc993ab64c951588",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "flat-mg",
+      "variant": "A",
+      "raw_clip_planning_sha256": "b651cb77ab7800f511d1c157fd9b645c84dffb40ea8dd5481afb3bbc323e7b5a",
+      "canonical_planning_sha256": "5b9d8673743ca3a548691a8ea921733f6585d0f895a4288b597442e5f1b7186b",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "hud",
+      "variant": "A",
+      "raw_clip_planning_sha256": "eef5ecc0af66221795cc676fe80e4aea71ed2fe8b65f61d6dbd4f44331afdb49",
+      "canonical_planning_sha256": "b04430108198ecd4fbf1a7fd188232a5c432568c6534943123b8bf812eb79d6c",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "minimal",
+      "variant": "A",
+      "raw_clip_planning_sha256": "a5507f65025f31e4356d3f383c3e27d5b2b078da663d94581cbaa0656776a2d4",
+      "canonical_planning_sha256": "03f97d86a13e38e98edf54f6c62c8d300b64d37a1fb622ccad07774d37e347eb",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "data-viz",
+      "variant": "A",
+      "raw_clip_planning_sha256": "4335e3e893904fb626d2cbf4e80ad5e6a692cb0d11a8ae502d5ad84d91b6f54f",
+      "canonical_planning_sha256": "a93a2bdca8cd1fd8b47d418ae4ed3c41970ca1cd0c8abc2e7b5b46bc6ce0ab69",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "doodle",
+      "variant": "A",
+      "raw_clip_planning_sha256": "f52c2a3c9bcdf56eb3d12edd6d883fecb93b8863a7984fccdd8498bd705f1f1a",
+      "canonical_planning_sha256": "35f23e395cfc00ca70c0eb4bd3f61365690b67aa0d57de3a455607f11eae46cf",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "paper",
+      "variant": "A",
+      "raw_clip_planning_sha256": "b6bb28f6499e37119c1463e89df4df519cd845f44c7fbd6558f233769a065ee6",
+      "canonical_planning_sha256": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "pixel",
+      "variant": "A",
+      "raw_clip_planning_sha256": "7f30045ddbc064abafed42b212006d26114219a3b4d968cd16dc91b193b3c5b3",
+      "canonical_planning_sha256": "2cba1d010048fd7536ea74737f6e38ee530584708e6e6cdb60e27090e95e5280",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "three-d",
+      "variant": "A",
+      "raw_clip_planning_sha256": "a55a4ffc252cad1687cb745f41cd4d7f37f4ca6771da7b915ded399cbe9399f3",
+      "canonical_planning_sha256": "1405a1f236f504bad1792ee8538cc5b8eb04ace5d96cb51475e242978943561a",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    },
+    {
+      "style_id": "mixed-media",
+      "variant": "A",
+      "raw_clip_planning_sha256": "a3440d44bdfdd20ee301c8c3c5008c23244d113e4d6bc7c6e8db5cf630897310",
+      "canonical_planning_sha256": "fcf8c9399337dda8b6f3e6ec97c3682a53908bebf710e046805c36794bc332bf",
+      "normalization": "Inherited top-level purpose=template_demo before fingerprinting; identical actual plan, source and MP4."
+    }
+  ],
+  "raw20ClipFingerprintsUnchanged": true,
+  "BProofsRemainEmpty": true
+}

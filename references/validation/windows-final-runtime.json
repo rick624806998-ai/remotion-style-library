@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-11-05T04:37:19.957092+00:00",
+  "scope": "Final Windows x64 bundled-runtime validation with PATH restricted to Windows System32; this check itself does not render video",
+  "managerSha256": "8c39edccb2a6845cdf778376b552840d76c98732ad8549f39265fdb9d73a539c",
+  "allPass": true,
+  "results": {
+    "doctor": {
+      "skillVersion": "1.1.0",
+      "platform": "Windows-11-10.0.22631-SP0",
+      "offlineWindowsRuntime": true,
+      "project": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\assets\\template",
+      "all_pass": true,
+      "checks": [
+        {
+          "check": "Remotion Windows requirement",
+          "pass": true,
+          "result": "Windows amd64; this edition supports Windows x64"
+        },
+        {
+          "check": "Node",
+          "pass": true,
+          "result": [
+            "v24.14.0"
+          ]
+        },
+        {
+          "check": "Python scientific runtime (locked versions)",
+          "pass": true,
+          "result": [
+            "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+            "1.26.4 1.13.1 10.4.0 6.0.2"
+          ]
+        },
+        {
+          "check": "ffmpeg",
+          "pass": true,
+          "result": [
+            "ffmpeg version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+            "built with gcc 13.2.0 (Rev5, Built by MSYS2 project)",
+            "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband"
+          ]
+        },
+        {
+          "check": "ffprobe",
+          "pass": true,
+          "result": [
+            "ffprobe version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2024 the FFmpeg developers",
+            "built with gcc 13.2.0 (Rev5, Built by MSYS2 project)",
+            "configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband"
+          ]
+        },
+        {
+          "check": "FFmpeg filters needed by QA/preview",
+          "pass": true,
+          "missing": []
+        },
+        {
+          "check": "FFmpeg encoders needed by QA/preview",
+          "pass": true,
+          "missing": []
+        },
+        {
+          "check": "complete Remotion CLI and lock",
+          "pass": true
+        },
+        {
+          "check": "Remotion CLI",
+          "pass": true,
+          "result": [
+            "@remotion/cli 4.0.540",
+            "© 2026 Remotion AG",
+            ""
+          ]
+        },
+        {
+          "check": "Remotion bundled browser",
+          "pass": true,
+          "result": [
+            "Chromium 158.0.8127.2"
+          ]
+        },
+        {
+          "check": "StyleSans",
+          "pass": true
+        },
+        {
+          "check": "StyleHand",
+          "pass": true
+        },
+        {
+          "check": "StyleSerif",
+          "pass": true
+        },
+        {
+          "check": "StyleMono",
+          "pass": true
+        }
+      ]
+    },
+    "check": {
+      "passed": true,
+      "output": "✔ same content, style and version reproduce the same plan (3.3796ms)\n✔ all ten styles route to independent components and valid A/B timelines (2.8015ms)\n✔ Chinese mixed-case style names and composition aliases select the canonical plan (5.9826ms)\n✔ switching style rebuilds the storyboard and preserves content (0.8197ms)\n✔ variant B changes at least two planned scenes for every style (3.3662ms)\n✔ stale content and forged old storyboard cannot pass validation (1.649ms)\n✔ unknown styles, unsupported duration and inherited storyboards are rejected (0.2754ms)\n✔ data values require provenance and valid numbers (0.3702ms)\n✔ new content cannot silently render with old hotpot bindings (0.2524ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 90.2054\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline."
+    }
+  }
+}

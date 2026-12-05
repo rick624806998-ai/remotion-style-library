@@ -1,0 +1,283 @@
+{
+  "status": "pass",
+  "helperSha256Tested": "6aef81444fb4a6b4345fed2becd8fed38dddc1b4fe6d3c3503a31aa8d56d358e",
+  "method": "Execute actual install() with Path.home and environment mocked; shutil.copytree stub records destination without copying any payload. Only temporary home directories and preservation sentinels are written. No 1.5GB copies; no real Claude/WorkBuddy/Codex profile directories touched.",
+  "cases": [
+    {
+      "case": "codex-clean",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "codex-legacy",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "codex-custom-existing",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "codex-custom-absent",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "claude-code-default",
+      "agent": "claude-code",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "workbuddy-default",
+      "agent": "workbuddy",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library\nAgent: workbuddy. Invoke Use the remotion-style-library skill. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "codex-project-destination",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination",
+      "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills",
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "claude-code-project-destination",
+      "agent": "claude-code",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination",
+      "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills",
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "workbuddy-project-destination",
+      "agent": "workbuddy",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination",
+      "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills",
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: workbuddy. Invoke Use the remotion-style-library skill. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "claude-tilde-destination",
+      "agent": "claude-code",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination",
+      "destinationArgument": "~\\.claude\\custom skills",
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [
+        {
+          "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+          "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library",
+          "kwargs": [
+            "ignore"
+          ]
+        }
+      ],
+      "error": null,
+      "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+    },
+    {
+      "case": "existing-target-preserved",
+      "agent": "workbuddy",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved",
+      "destinationArgument": null,
+      "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved\\.codebuddy\\skills\\remotion-style-library",
+      "status": "pass",
+      "copyCalls": [],
+      "error": "Existing skill preserved: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved\\.codebuddy\\skills\\remotion-style-library. Choose a different destination or explicitly replace it after review.",
+      "stdout": ""
+    },
+    {
+      "case": "source-self-skip",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\source-self-skip",
+      "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages",
+      "expected": null,
+      "status": "pass",
+      "copyCalls": [],
+      "error": null,
+      "stdout": "Already installed: E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\n"
+    },
+    {
+      "case": "source-recursive-child-block",
+      "agent": "codex",
+      "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\source-recursive-child-block",
+      "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\nested",
+      "expected": null,
+      "status": "pass",
+      "copyCalls": [],
+      "error": "Install destination would recursively copy the Skill into itself. Choose a separate skills directory.",
+      "stdout": ""
+    }
+  ],
+  "wrapperAudit": [
+    {
+      "file": "安装到Codex.cmd",
+      "expectedAgent": "codex(default)",
+      "status": "pass",
+      "executed": false
+    },
+    {
+      "file": "安装到ClaudeCode.cmd",
+      "expectedAgent": "claude-code",
+      "status": "pass",
+      "executed": false
+    },
+    {
+      "file": "安装到WorkBuddy.cmd",
+      "expectedAgent": "workbuddy",
+      "status": "pass",
+      "executed": false
+    },
+    {
+      "file": "install.sh",
+      "expectedAgent": "codex(default)",
+      "status": "pass",
+      "executed": false
+    },
+    {
+      "file": "install-claude-code.sh",
+      "expectedAgent": "claude-code",
+      "status": "pass",
+      "executed": false
+    },
+    {
+      "file": "install-workbuddy.sh",
+      "expectedAgent": "workbuddy",
+      "status": "pass",
+      "executed": false
+    }
+  ],
+  "documentationConsistency": {
+    ".claude/skills": true,
+    ".codebuddy/skills": true,
+    ".agents/skills": true,
+    "allExplicitAgentCommands": true,
+    "projectDestination": true,
+    "claudeInvocation": true,
+    "codexInvocation": true
+  },
+  "platformScope": "Path logic executed on Windows; POSIX wrappers statically inspected, not native macOS/Linux installations. Agent discovery itself was not exercised in real Claude Code or WorkBuddy.",
+  "liveDocumentationLinksPending": [],
+  "localDocumentationLinks": {
+    "checked": 9,
+    "missing": []
+  }
+}

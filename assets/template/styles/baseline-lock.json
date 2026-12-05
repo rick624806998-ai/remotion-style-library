@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 5,
+  "version": "4.0.0",
+  "skillVersion": "1.2.0",
+  "purpose": "template_demo",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "treatmentId": "template-demo-v4",
+  "durationInFrames": 212,
+  "contentFileSha256": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57",
+  "styles": [
+    {
+      "id": "typography",
+      "name": "文字动画",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/Typography.tsx": "cd73931f469a750bc1556705a3c5649d3c9b85ff8aee5822e7b8c4f280a73af6",
+        "src/styles/primary/TypographyPrimary.tsx": "cea859f0509c94fb5ef609225ce41483cba0df06433f64688cfe8ce55fad121c",
+        "styles/typography.md": "cada8ec3440a812028a451a65d45b7bf44ae995bb00fdec6e236f4ad11628905",
+        "styles/typography.storyboard.json": "b3ca6eece447845b08c4ef68c6db087b09f317f63a3e9a5887f15bae9330606e"
+      },
+      "reference": {
+        "file": "references/current/01_文字动画.mp4",
+        "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "flat-mg",
+      "name": "扁平MG",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/FlatMG.tsx": "dc599a7f34755ab4e033088840858972a4db45a67196c5ef93e1ec42c66cb9df",
+        "src/styles/primary/FlatMGPrimary.tsx": "b8c04459f0963ecfb01038a5614b61da18ff127e3af8797726efc121e313e0f3",
+        "styles/flat-mg.md": "233e41eef283e98b5fcabca05ff1071dd8c7df58f18f90ce5e9e9a53e1916870",
+        "styles/flat-mg.storyboard.json": "fc2e9b9a461acc406ed24535d651eb942215e864c12b4024409426397fb9d056"
+      },
+      "reference": {
+        "file": "references/current/02_扁平MG.mp4",
+        "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "hud",
+      "name": "科技HUD",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/HUD.tsx": "57a1cf25f0ae8e470f8111da82c17459cbc8139636311b858b5a6105a5146e95",
+        "src/styles/primary/HUDPrimary.tsx": "17c4fb2019c8f246680826934f8c192509eff9a09ca6a93f02a14355b6205db8",
+        "styles/hud.md": "d237f8109c05de8d6b06f51dbfa7b7fd7a46483f30e1e64009ac234b544343a5",
+        "styles/hud.storyboard.json": "d3a5407d5f71607b80bcb3c70b2f56ef2cb95722eb573549c07626ff5a941866"
+      },
+      "reference": {
+        "file": "references/current/03_科技HUD.mp4",
+        "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "minimal",
+      "name": "商务极简",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/Minimal.tsx": "ff4f8e98a317b3c5bd8aad7d09250bee9e741f9d56734bfd56e352211e268c4c",
+        "src/styles/primary/MinimalPrimary.tsx": "bc2ad744d31211a95db312a0034dfe296cbdde74408fa0b581c9026d91466ead",
+        "styles/minimal.md": "f1a265b832c5312ac560d8a3298cb91ec7c59e6d9599a0ece83ea91a02d4963d",
+        "styles/minimal.storyboard.json": "2e614e3fcf4775e216fc0ad9ae166e04f07b298fc1732e3cf7a6e2423d1ae74e"
+      },
+      "reference": {
+        "file": "references/current/04_商务极简.mp4",
+        "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "data-viz",
+      "name": "数据可视化",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/DataViz.tsx": "de80923f62cf6d02bbcaee85c7f17e8c42ab6d4732a35fb7e13f83b64e857cd1",
+        "src/styles/primary/DataVizPrimary.tsx": "8ca39ee515d643087fa5b42d0ecac12b5e390148a2739208461453c885bb7b23",
+        "styles/data-viz.md": "bc912e2fb0b6716aaa6728ba1cc0a149b58aa11244cb9110800e9b6d1940cfd5",
+        "styles/data-viz.storyboard.json": "6b660215c986d61a7adfe5faed42be73ec5757eada6e04f5f0390d20be938064"
+      },
+      "reference": {
+        "file": "references/current/05_数据可视化.mp4",
+        "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "doodle",
+      "name": "手绘涂鸦",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/Doodle.tsx": "41cfa689f68ef7401c94c4feb991add0063ef20038c969212d67c371e768e4fc",
+        "src/styles/primary/DoodlePrimary.tsx": "257495e1ae0275013e6aea4b56596cf5eb697a2201013cc16ca4e136b7fe8028",
+        "styles/doodle.md": "543e38a96de297ce89d1391e18ce669ca8ca56dcf68379ac4cf108e07fdb3a57",
+        "styles/doodle.storyboard.json": "43b91311f8ddfb661272b812aa1315a0ae94533d194fd448666da243762573da"
+      },
+      "reference": {
+        "file": "references/current/06_手绘涂鸦.mp4",
+        "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "paper",
+      "name": "拼贴剪纸",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/Paper.tsx": "e8cf11067257aaab7145b4d6ff416e99a9d44e067bd49dbbe85a821ba0d6c502",
+        "src/styles/primary/PaperPrimary.tsx": "38d1bf7cb5c57d194dbae13cdde5a31ccc658d6f7f7bc158162097aa564205b2",
+        "styles/paper.md": "5e2779977886c7c693219d2b471c935692eac8ca9ba9a000ec4ae3dcf4e21538",
+        "styles/paper.storyboard.json": "c662bfa710527cc6571309be3267fae67603d67e6ef9f6207c7ede7dde27d752"
+      },
+      "reference": {
+        "file": "references/current/07_拼贴剪纸.mp4",
+        "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "pixel",
+      "name": "复古像素",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/Pixel.tsx": "77dd74ba801ed2d8b1ab69129a132a0823d139c3dbb86c17308dabe596e33424",
+        "src/styles/primary/PixelPrimary.tsx": "78998c1fabcc824f20431b7dcca5534436f9cbaf9afcbfbaf5fea4797d0154f7",
+        "styles/pixel.md": "46affde51afb4202717ac8b8e37117a6df109bfec59096adf9188e8f677f6afd",
+        "styles/pixel.storyboard.json": "1907342bd53315dbf5d9084c62487e01c22f42443caa7637c1df496f519baa51"
+      },
+      "reference": {
+        "file": "references/current/08_复古像素.mp4",
+        "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "three-d",
+      "name": "3D动画",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/ThreeD.tsx": "0e444f3d8994861be280974c715556e0ee0511643e8a667fa56dc39c44c3861e",
+        "src/styles/primary/ThreeDPrimary.tsx": "906a311ba0132b9cf22ed9559d07d44002a75e1c201f9d1349fc6915b6f7d806",
+        "styles/three-d.md": "90fb35c9b25fde4f141e71e7044daf0d9e4c38a5d5e26768fc4e296843de585f",
+        "styles/three-d.storyboard.json": "e0f6e482693fa73b7562396aad045ddd8f8f49e165bb2c328ca320be5ccc70e8"
+      },
+      "reference": {
+        "file": "references/current/09_3D动画.mp4",
+        "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "mixed-media",
+      "name": "影像混合",
+      "version": "4.0.0",
+      "sourceHashes": {
+        "src/styles/MixedMedia.tsx": "518d19d7520501786d1891b302cde114ce39b0805235d670515cc921dedd0a6b",
+        "src/styles/primary/MixedMediaPrimary.tsx": "94a787aecc289fa9a7ca27e839fd443b80e531fb301e23861591083e7d3dea65",
+        "styles/mixed-media.md": "5bd0a697c7bf6dd81ce7a48a3ba9afa9f77d1927fe6ec7ac4ad9dce69d9ed40a",
+        "styles/mixed-media.storyboard.json": "492af7c4cc2dede46d3e25311ec2015d4882d832d78d74aad7aa6b3ffabca8f7"
+      },
+      "reference": {
+        "file": "references/current/10_影像混合.mp4",
+        "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877"
+      },
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    }
+  ],
+  "sharedHashes": {
+    "src/index.ts": "9a2f0b9cc3e0d182bd7a50aad11426067985bfa133383384c8a8c4c5c4f42122",
+    "src/Root.tsx": "04707f43ac667c41df0f5f0f8286ad7478953f2fe16f3ae6d3352c2d94423d68",
+    "src/styles/ClayModels.tsx": "a48073aef41d0be30c98144a9a326abf9add29ce851a6b308dc8a4a9ed0497d6",
+    "src/shared/content.tsx": "c3361e8e685e07e36b9eac3555bc1dfc981fd3d465403ccce92fe97591cb218b",
+    "src/shared/demo.tsx": "d441230f3388c4fce0300dbe3f530c5e49c46384b2b6692e4f0c3ce0c0f05dff",
+    "src/shared/fonts.ts": "69f19100a9d16c4dab4d36c8b49622976a98ed75ff504b7739e716f365ac8003",
+    "content/hotpot.json": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57",
+    "content/presentation-policy.json": "2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e",
+    "public/fonts/google-fonts-revision.txt": "ea911b74b5565cc1f89f0e96262b8eb4bf11003126c3a8265092e9b777589b60",
+    "public/fonts/Lora-OFL.txt": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+    "public/fonts/Lora-Variable.ttf": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+    "public/fonts/NotoSansSC-OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "public/fonts/NotoSansSC-Variable.ttf": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "public/fonts/README.md": "55ddb8427a2413094a531f345b6556ef2c572f1062cff7a130fdb238372ba5ab",
+    "public/fonts/RobotoMono-OFL.txt": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
+    "public/fonts/RobotoMono-Variable.ttf": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+    "public/fonts/ZCOOLKuaiLe-OFL.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+    "public/fonts/ZCOOLKuaiLe-Regular.ttf": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+    "public/audio/data-viz.wav": "5b168c2c13b1c7ff2731865927def920289ec8f2cdc5a2e03233be8adf11f3be",
+    "public/audio/doodle.wav": "aaf93ea635a0432bf05d2b7a86e96a160ef60f67c9c50fe5c4c1a27fc4fab23b",
+    "public/audio/flat-mg.wav": "a9ec193572132c4cbfa4660b82bdc5ce280e9d2e3d95398c467ae5934237d72f",
+    "public/audio/hud.wav": "0f41b0284dd52660b5cd7cb50e40024a3a67cdb2da9d08d73f047d0eae98c212",
+    "public/audio/minimal.wav": "ee99c45233955379e535758fddac593775f144f6a6c6146c2a6fccff76a24dee",
+    "public/audio/mixed-media.wav": "493c7dc440fbcc6b55eafb1a3107c8faf4c6e55ba49aeb053b71c40be2d5a7c6",
+    "public/audio/paper.wav": "5981b6d19e4e24be57412755f1903e0445576bed9033971c9d8e27d705a9174f",
+    "public/audio/pixel.wav": "05103517271a1bb272b691c4a31d56653992bf17ea19538483ca1043e25e1332",
+    "public/audio/three-d.wav": "e1eb61b8040071327ca7011786aae0d7dbd8460076e5f81baec56990f6823761",
+    "public/audio/typography.wav": "31b4fcf65944011e06fb48402b3f6bbc2e5ee3bcc10e949604d8e4f65e1deed5",
+    "public/source.mp4": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "public/portrait.jpg": "36f0569d243a6dfb2ece3d6e4ae702a983d6a6349c8d3e804cb3a6fe65c02b54",
+    "public/detail.jpg": "18665a00fddc8a2d38358eba1fb4dbd432e162814506f006ee4653aeee560dd6",
+    "public/voice.wav": "f98013faa965e2effebc316e2d02d58e09e56023d64c06a1c121cfc085737052",
+    "package.json": "5437997519592eadb68037edaffc24a0af69760a07acb2bde42f551b89cea260",
+    "package-lock.json": "989d4cf8433a699b1eeceb8fb6733f785ae4949fea98b2f5743fb3f62f033a9c",
+    "tsconfig.json": "a6fbcf514dbfd3d116c3f7f78b72949c8c2ff45bdbe17aeff4c97e16bc1327fa",
+    "remotion.config.ts": "a0c27795d6acf6f39ed9e9480a0acfdde1e6d58cd62ef96a23f3c9c40f80ab39",
+    "requirements-runtime.txt": "4cb9b3c42c5625c58f06c720200a16a86a895d06700ff5fc558858a23ac57b62",
+    "scripts/catalog.mjs": "4b62fb6ddbafbb1e02ec4b52ccb7056419bba43e45cf3b1c3b1d8c42b966ee00",
+    "scripts/planner.mjs": "ad8df5b42ea49a922f2f83d36d24b3abdb073d35c4abc64d17534bedb227be49",
+    "scripts/plan.mjs": "2e8c858cc7b8a9b418233c5423145491bbc80364e2fa62ee7146f4b11e638e08",
+    "scripts/render.mjs": "6446f79da54c3fcfa22ca7f0fe335328e3761afab8d486bfeffd98c53e61c3fb",
+    "scripts/verify.py": "be3eecd25b08700a13a60034f5f4c7de64162e76a01b62f0c6a1727ba90e12f5",
+    "scripts/qa_profile.py": "4ebebcec947d3b6ff78b83441e84e404508dd35a9c003682c6da59b98a03eb4a",
+    "scripts/showcase_qa.py": "87d6b0992cda37e6629d946ea168e3bcf213d55af0c7167df411a1ac24fd4706",
+    "scripts/merge_rechecks.py": "af35e09393395c15d26023875e3f01cd42a5cda4588c3575e53289beac7130b5",
+    "scripts/verify_variants.py": "fed710318c23fffc62da4a66de55bf59fdd9a110bbd7ab75bcd41b116c3cef7f",
+    "scripts/presentation_guard.mjs": "689e1d1b116887731b5387fe86bf30ee586ab9f49c22bf5a541004470a77666a",
+    "scripts/presentation_policy.py": "f479837bb88d88e4fceb8454c90d458ce7e0f427c04d51178aaddf73ffb900e4",
+    "tests/showcase.test.mjs": "07497a76b37ecef75845c6cd883b0f4e0acc3e793f39eae3e394ace699c068a8"
+  },
+  "checks": {
+    "typeScript": "executed-success",
+    "nodeTests": "8-executed-success",
+    "technical": "10-current-A-pass",
+    "presentation": "10current-A-recorded-review-pass; automatic_visual_judgement=false",
+    "motion": "current-encoded-A-samples-reviewed"
+  },
+  "platformTested": "win32",
+  "notes": "Each A demo independently has84or87primary-animation frames of212, exceeding71. B has plans and keyframes only. Original voice and captions retained; no invented efficiency statistics. No user aesthetic approval or human listening claimed."
+}

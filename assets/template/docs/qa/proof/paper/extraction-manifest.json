@@ -1,0 +1,97 @@
+{
+  "style_id": "paper",
+  "variant": "A",
+  "purpose": "template_demo",
+  "treatment_id": "template-demo-v4",
+  "render": {
+    "path": "references/current/07_拼贴剪纸.mp4",
+    "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3"
+  },
+  "outputFile": "E:\\AI Project\\自动剪辑\\制作输出\\digital-human-template-demo-v4\\07_拼贴剪纸.mp4",
+  "outputBytes": 6186662,
+  "planning_sha256": "70abaeb68603873213e33881c8971bbeec4c8f96f612196ab57decad27bfc088",
+  "primaryInterval": [
+    60,
+    144
+  ],
+  "primaryFramesPlanned": 84,
+  "fps": 25,
+  "probe": {
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "25/1",
+    "duration": "8.480000",
+    "nb_frames": "212"
+  },
+  "encodedFrames": [
+    {
+      "path": "docs/qa/proof/paper/encoded-f059.jpg",
+      "sha256": "18123a68af6dd41a4deddf4b58835cc99f652b0a490ec0d770787ca7b3f07f0f",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 59
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f060.jpg",
+      "sha256": "446c99a1812c2dee891caac171c1e30626796f4fc6c3e462df543ec955b2c198",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 60
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f064.jpg",
+      "sha256": "45d77c9cf1b9dc4c1595fd5081c09574e86ab32b2a209d9ff014d9a356ec9a25",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 64
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f075.jpg",
+      "sha256": "5a9d5a824fac576f5c0dfa263bee2fb5e64044aeefd613fa6b684dea2c8fc6ec",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 75
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f085.jpg",
+      "sha256": "63b7107ec5aab33fae9e3fa336593b4f059ba4649aff8354bd08b8ad02c4f258",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 85
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f100.jpg",
+      "sha256": "979815c3810a4d492ad9ac85d3fccb335fd1f6430a56ddd9219d170e141c8585",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 100
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f124.jpg",
+      "sha256": "ccddfcc036ad1457b68afbced5b2451a72ea143c26ec9f2aa5176927680959d1",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 124
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f125.jpg",
+      "sha256": "eea6fc21b3097e3dd611638b946ee54a4af50115d7d13d11f10f1c498ac83891",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 125
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f136.jpg",
+      "sha256": "2a7eee76f5b6106563f95996b263eaf563430766df3ef5475c74836dac0f4e53",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 136
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f143.jpg",
+      "sha256": "b3406f053cc701db5d6a75be3766115ff521f69a1a637d79bff7917fe954d93c",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 143
+    },
+    {
+      "path": "docs/qa/proof/paper/encoded-f144.jpg",
+      "sha256": "32ca7b39b611c414ce449220910898cca1b291d220bfc61951d79930c97a3906",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "frame": 144
+    }
+  ],
+  "contact": "docs/qa/proof/paper/encoded-contact.jpg",
+  "approval": "unreviewed artifacts only; no automatic visual approval",
+  "planning_raw_clip_sha256": "b6bb28f6499e37119c1463e89df4df519cd845f44c7fbd6558f233769a065ee6"
+}

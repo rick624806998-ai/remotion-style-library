@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "doodle-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "a-demo-draw-camera-circle-arrow-art-left",
+      "motion": "camera-growth-cross-circle-arrow-stars",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "doodle-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "a-demo-draw-script-circle-arrow-art-left",
+      "motion": "script-lines-strike-circle-arrow-stars",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "doodle-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "a-demo-draw-avatar-speaking-circle-art-left",
+      "motion": "avatar-lines-growing-message-circle-stars",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "doodle-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "a-demo-draw-clock-to-coffee-steam-art-left",
+      "motion": "clock-check-to-cup-redraw-and-steam",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "B": [
+    {
+      "id": "doodle-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "b-demo-draw-camera-circle-arrow-art-right",
+      "motion": "camera-growth-cross-circle-arrow-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "doodle-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "b-demo-draw-script-circle-arrow-art-right",
+      "motion": "script-lines-strike-circle-arrow-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "doodle-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "b-demo-draw-avatar-speaking-circle-art-right",
+      "motion": "avatar-lines-growing-message-circle-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "doodle-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "b-demo-draw-clock-to-coffee-steam-art-right",
+      "motion": "clock-check-to-cup-redraw-and-steam-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 125,
+      "duration": 87,
+      "layout": "a-ink-clock-left-to-cup-right-freehand-route",
+      "motion": "draw-clock-ring-and-hands-then-cup-steam-heart-freehand-route",
+      "transition": "semantic-cut-to-visible-primary-stage",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 125,
+      "duration": 87,
+      "layout": "b-ink-clock-right-to-cup-left-stacked-handwriting",
+      "motion": "draw-clock-ring-and-hands-then-cup-steam-heart-freehand-route-reordered",
+      "transition": "semantic-cut-to-visible-primary-stage",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

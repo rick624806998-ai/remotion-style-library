@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.0",
+  "skillRulesVersion": "1.3.0",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "treatment_id": "template-demo-v4",
+  "purpose": "template_demo",
+  "durationSeconds": 8.48,
+  "totalFrames": 212,
+  "fps": 25,
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "sourceBundle": {
+    "file": "数字人_十风格Remotion工程_v4.zip",
+    "sha256": "4ddc855a3a8b734184ba7d7ae481c2eb1e7d8f179ac3fa85eb79041725ea0e0b",
+    "files": 711
+  },
+  "reviewScope": "Ten current actual A MP4s with encoded-frame agent reviews; B has plans/keyframes only.",
+  "styles": [
+    {
+      "id": "typography",
+      "name": "文字动画",
+      "version": "4.0.0",
+      "file": "01_文字动画.mp4",
+      "sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+      "bytes": 5741450,
+      "poster": "posters/typography.jpg",
+      "poster_sha256": "4c5bfa17e9fdbba6f6b2852c241279092677412ccc6a089dace860e9be8cfc80",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "flat-mg",
+      "name": "扁平MG",
+      "version": "4.0.0",
+      "file": "02_扁平MG.mp4",
+      "sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+      "bytes": 6165580,
+      "poster": "posters/flat-mg.jpg",
+      "poster_sha256": "5df3b1052a6e0888ac9e7d935829e72602dc33472511c087bf45c823f2b3a6cb",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "hud",
+      "name": "科技HUD",
+      "version": "4.0.0",
+      "file": "03_科技HUD.mp4",
+      "sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+      "bytes": 6378635,
+      "poster": "posters/hud.jpg",
+      "poster_sha256": "0ccc7088f531da510d783b508066df10adc2ea69f883869cb9f785d0ab9da404",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "minimal",
+      "name": "商务极简",
+      "version": "4.0.0",
+      "file": "04_商务极简.mp4",
+      "sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+      "bytes": 5850132,
+      "poster": "posters/minimal.jpg",
+      "poster_sha256": "019c9970a4c27dcc4f2c10fce128656fe9f44aa3648bfc3e2237334526d7054d",
+      "posterFrame": 175,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 125,
+      "primaryDuration": 87,
+      "primarySeconds": [
+        5.0,
+        8.48
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "data-viz",
+      "name": "数据可视化",
+      "version": "4.0.0",
+      "file": "05_数据可视化.mp4",
+      "sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+      "bytes": 5254560,
+      "poster": "posters/data-viz.jpg",
+      "poster_sha256": "3d0cf38f6e33b8ec9d4bcc0bfc87a3ba33d2ec70241d7d8d2eac1c8e894450e9",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "doodle",
+      "name": "手绘涂鸦",
+      "version": "4.0.0",
+      "file": "06_手绘涂鸦.mp4",
+      "sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "bytes": 6614962,
+      "poster": "posters/doodle.jpg",
+      "poster_sha256": "8f326f36ee635c3dfbd54c57c494cc5e776820cca65c6ea98f9c426ed496f4b9",
+      "posterFrame": 175,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 125,
+      "primaryDuration": 87,
+      "primarySeconds": [
+        5.0,
+        8.48
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "paper",
+      "name": "拼贴剪纸",
+      "version": "4.0.0",
+      "file": "07_拼贴剪纸.mp4",
+      "sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "bytes": 6186662,
+      "poster": "posters/paper.jpg",
+      "poster_sha256": "979815c3810a4d492ad9ac85d3fccb335fd1f6430a56ddd9219d170e141c8585",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "pixel",
+      "name": "复古像素",
+      "version": "4.0.0",
+      "file": "08_复古像素.mp4",
+      "sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "bytes": 5478461,
+      "poster": "posters/pixel.jpg",
+      "poster_sha256": "148cdb1d839390dd3f0be3f5348e3bd6c0c342b0be7617433ebb006aabbc437a",
+      "posterFrame": 100,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 60,
+      "primaryDuration": 84,
+      "primarySeconds": [
+        2.4,
+        5.76
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "three-d",
+      "name": "3D动画",
+      "version": "4.0.0",
+      "file": "09_3D动画.mp4",
+      "sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "bytes": 6497012,
+      "poster": "posters/three-d.jpg",
+      "poster_sha256": "e72f5f04b5e1cbe71119cd31ff58daa07d26262b0bffb3e170dd973f82e59bd9",
+      "posterFrame": 175,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 125,
+      "primaryDuration": 87,
+      "primarySeconds": [
+        5.0,
+        8.48
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    },
+    {
+      "id": "mixed-media",
+      "name": "影像混合",
+      "version": "4.0.0",
+      "file": "10_影像混合.mp4",
+      "sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+      "bytes": 8530813,
+      "poster": "posters/mixed-media.jpg",
+      "poster_sha256": "49e2c39e58295d94dc04737f615ce0992f0c8865d5e4d1e8060781cabcf28607",
+      "posterFrame": 175,
+      "variant": "A",
+      "fps": 25,
+      "durationSeconds": 8.48,
+      "totalFrames": 212,
+      "primaryFrom": 125,
+      "primaryDuration": 87,
+      "primarySeconds": [
+        5.0,
+        8.48
+      ],
+      "reviewStatus": "current-A-encoded-and-agent-reviewed; B-keyframes-only"
+    }
+  ],
+  "skillVersion": "1.3.0",
+  "engineRecordedSkillVersion": "1.2.0",
+  "versionIdentityNote": "Frozen demo engine4.0.0 was originally verified under1.2 rules; this active Skill uses1.3 rules, routing and package metadata without rewriting the original evidence."
+}

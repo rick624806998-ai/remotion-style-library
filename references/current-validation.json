@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "skillVersion": "1.3.0",
+  "engineVersion": "4.0.0",
+  "scope": "Current Skill package, inherited byte-identical v4 A references, actual bounded invocation and manager tests",
+  "all_pass": true,
+  "windows": {
+    "unitTests": 34,
+    "passed": 34,
+    "failed": 0,
+    "currentEngineTests": 8,
+    "frozenDependencies": 89,
+    "forwardTest": "doodle to HUD B; independently generated plan and two actual primary keyframes75,132; not a fullB-video approval"
+  },
+  "linuxWSL": {
+    "unitTests": 34,
+    "passed": 30,
+    "skipped": 4,
+    "failed": 0,
+    "scope": "stdlib policy and manager tests only; native Linux Node/npm absent; Windows npm wrapper explicitly rejected"
+  },
+  "macOS": "No new native run; target OS bootstrap and smoke required.",
+  "currentReferenceCount": 10,
+  "referenceIdentity": "references/current-baseline.json",
+  "reports": [
+    {
+      "path": "references/validation/current-1.3.0/manager-integration.json",
+      "sha256": "74bad9fcac7552d9d7c4ab87aeab79b01a9bb9f19aa2e640ce700a417f6a614a"
+    },
+    {
+      "path": "references/validation/current-1.3.0/forward-test-result.json",
+      "sha256": "7f68bd78c216c841ed6a497f8975c62412a890fd771a67219397ec802f23becf"
+    },
+    {
+      "path": "references/validation/current-1.3.0/unit-windows-v1.3.0-native-runtime-fix.log",
+      "sha256": "0c43699bf15b680c504937c440055bac45271b5c2018cd8655ce3ce27fe361a7"
+    },
+    {
+      "path": "references/validation/current-1.3.0/unit-linux-wsl-v1.3.0-native-runtime-fix.log",
+      "sha256": "24f6d63dd3b0f3ef60f4617b79fc2aed4cc5bbd0fd44ab874f0c8428c8ae7bfd"
+    },
+    {
+      "path": "references/validation/current-1.3.0/native-runtime-fix-audit.json",
+      "sha256": "29ec754749602217c3dc868d3829571dd119d2994958cc702dd8e03fcfd70296"
+    }
+  ],
+  "historical": "Old platform results in validation-summary.json and validation/ are retained as historical evidence only; earlier1.3 Linux failure log remains in external audit, with subsequent tested correction."
+}

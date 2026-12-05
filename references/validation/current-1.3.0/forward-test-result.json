@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "test_id": "skill-1.3.0-independent-forward-test",
+  "status": "pass_requested_scope",
+  "all_requested_actions_pass": true,
+  "request": "使用随包当前示例内容，从手绘涂鸦切成科技HUD的B版，生成独立RenderPlan并渲染两张动画主场景关键帧，不导出整片；说明当前样片和展示要求。",
+  "authority": {
+    "skill": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\SKILL.md",
+    "skillVersion": "1.3.0",
+    "readFirst": true,
+    "preexistingChatNotUsedAsInvocationGuide": true,
+    "readReferences": [
+      "presentation-policy.md",
+      "current-baseline.json",
+      "reproduce-and-switch.md",
+      "install-and-runtime.md"
+    ],
+    "targetSpec": "styles/hud.md",
+    "targetStoryboard": "styles/hud.storyboard.json",
+    "catalogLookup": "resolveStyle('doodle'),resolveStyle('hud') from scripts/catalog.mjs"
+  },
+  "isolation": {
+    "project": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test",
+    "skillFilesEdited": false,
+    "originalProjectEdited": false,
+    "installedDependencies": false,
+    "networkUsed": false,
+    "configurationOutsideIsolatedProjectEdited": false,
+    "nodeModules": "manage init --offline copied the supplied physical complete dependencies automatically; no npm install/ci and no junction creation were needed.",
+    "newFullVideoRendered": false
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.22631-SP0",
+    "architecture": "amd64",
+    "python": "3.12.10 bundled",
+    "node": "v24.14.0 bundled",
+    "remotion": "4.0.540",
+    "browser": "Chromium 158.0.8127.2 bundled",
+    "additionalPlatformClaims": false
+  },
+  "commands": [
+    {
+      "step": "init",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' init --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test' --mode baseline --offline",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "Copying complete offline Remotion dependencies...\r\nWorking project created: E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\r\nCurrent baseline copied byte-for-byte: digital-human-coffee-template-demo-v4-8480ms. Shipped A policy/proof covers packaged reference files; B has no full-video approval. Rerendered outputs need current QA.\r\n"
+    },
+    {
+      "step": "doctor",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' doctor --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test'",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "{\r\n  \"skillVersion\": \"1.3.0\",\r\n  \"platform\": \"Windows-11-10.0.22631-SP0\",\r\n  \"offlineWindowsRuntime\": true,\r\n  \"project\": \"E:\\\\AI Project\\\\自动剪辑\\\\package-audit\\\\v1.3.0\\\\forward-test\",\r\n  \"all_pass\": true,\r\n  \"checks\": [\r\n    {\r\n      \"check\": \"Remotion Windows requirement\",\r\n      \"pass\": true,\r\n      \"result\": \"Windows amd64; this edition supports Windows x64\"\r\n    },\r\n    {\r\n      \"check\": \"Node\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"v24.14.0\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"Python scientific runtime (locked versions)\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]\",\r\n        \"1.26.4 1.13.1 10.4.0 6.0.2\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"ffmpeg\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"ffmpeg version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers\",\r\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\r\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"ffprobe\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"ffprobe version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2024 the FFmpeg developers\",\r\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\r\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"FFmpeg filters needed by QA/preview\",\r\n      \"pass\": true,\r\n      \"missing\": []\r\n    },\r\n    {\r\n      \"check\": \"FFmpeg encoders needed by QA/preview\",\r\n      \"pass\": true,\r\n      \"missing\": []\r\n    },\r\n    {\r\n      \"check\": \"complete Remotion CLI and lock\",\r\n      \"pass\": true\r\n    },\r\n    {\r\n      \"check\": \"Remotion CLI\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"@remotion/cli 4.0.540\",\r\n        \"© 2026 Remotion AG\",\r\n        \"\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"Remotion bundled browser\",\r\n      \"pass\": true,\r\n      \"result\": [\r\n        \"Chromium 158.0.8127.2\"\r\n      ]\r\n    },\r\n    {\r\n      \"check\": \"StyleSans\",\r\n      \"pass\": true\r\n    },\r\n    {\r\n      \"check\": \"StyleHand\",\r\n      \"pass\": true\r\n    },\r\n    {\r\n      \"check\": \"StyleSerif\",\r\n      \"pass\": true\r\n    },\r\n    {\r\n      \"check\": \"StyleMono\",\r\n      \"pass\": true\r\n    }\r\n  ]\r\n}\r\n"
+    },
+    {
+      "step": "catalog",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe' --input-type=module -e \"import {resolveStyle} from './scripts/catalog.mjs'; console.log(JSON.stringify({from:resolveStyle('doodle'),to:resolveStyle('hud')}, null, 2));\"",
+      "cwd": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test",
+      "exit_code": 0,
+      "stdout_stderr": "{\n  \"from\": {\n    \"id\": \"doodle\",\n    \"name\": \"手绘涂鸦\",\n    \"composition\": \"Doodle\",\n    \"module\": \"Doodle\",\n    \"component\": \"DoodleSample\",\n    \"palette\": [\n      \"#fff5da\",\n      \"#27211d\",\n      \"#e3543d\"\n    ],\n    \"signature\": {\n      \"composition\": \"full-primary-doodle-showcase-v4\",\n      \"medium\": \"growing-irregular-strokes\",\n      \"motion\": \"stroke-draw-and-wobble\",\n      \"transition\": \"scribble-reveal\",\n      \"sound\": \"pencil-scratch\"\n    },\n    \"version\": \"4.0.0\"\n  },\n  \"to\": {\n    \"id\": \"hud\",\n    \"name\": \"科技HUD\",\n    \"composition\": \"HUD\",\n    \"module\": \"HUD\",\n    \"component\": \"HUDSample\",\n    \"palette\": [\n      \"#071622\",\n      \"#55d9e8\",\n      \"#f19a56\"\n    ],\n    \"signature\": {\n      \"composition\": \"full-primary-hud-showcase-v4\",\n      \"medium\": \"technical-wireframe\",\n      \"motion\": \"scan-and-lock\",\n      \"transition\": \"scan-reveal\",\n      \"sound\": \"scan-ping\"\n    },\n    \"version\": \"4.0.0\"\n  }\n}\n"
+    },
+    {
+      "step": "check",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' check --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test'",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "✔ current source remains the complete supplied digital-human clip (6.4222ms)\n✔ every style and variant independently authors at least one third primary animation (46.3059ms)\n✔ a primary stage cannot silently regress to an auxiliary card or a short cue (0.5942ms)\n✔ legacy talk-first and shipped hotpot content are rejected as this revision (0.7178ms)\n✔ target style switches rebuild both support scenes and primary scene identity (2.224ms)\n✔ A and B remain independent and deterministic, without borrowing render evidence (19.4019ms)\n✔ changed captions or modified plans cannot reuse an old plan fingerprint (2.5359ms)\n✔ support remains bounded away from faces and captions in presenter intervals (1.688ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 152.8437\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline.\n"
+    },
+    {
+      "step": "switch",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' switch --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test' --from doodle --style hud --variant B",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "Presentation policy: pass_planning; phase=planning; automatic visual judgement=false\r\nPresentation policy: pass_planning; planning; automatic visual judgement=false\ndoodle A -> plans\\doodle.json | 4 scenes | 011e17447772\nPresentation policy: pass_planning; planning; automatic visual judgement=false\nhud B -> plans\\hud.B.json | 4 scenes | 391239ed6a3d\n"
+    },
+    {
+      "step": "render",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' render --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test' --style hud --variant B --frames 75,132 --scale 0.6",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "Presentation policy: pass_planning; phase=planning; automatic visual judgement=false\r\nPresentation policy: pass_planning; planning; automatic visual judgement=false\nRendering 科技HUD B frames 75,132...\nFinished 科技HUD\n"
+    },
+    {
+      "step": "presentation_check",
+      "command": "& 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe' 'E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py' presentation-check --project 'E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test' --phase planning --style hud --variant B",
+      "cwd": "E:\\AI Project\\自动剪辑",
+      "exit_code": 0,
+      "stdout_stderr": "{\r\n  \"version\": 1,\r\n  \"phase\": \"planning\",\r\n  \"status\": \"pass_planning\",\r\n  \"planning\": {\r\n    \"pass\": true,\r\n    \"errors\": []\r\n  },\r\n  \"actual_qa_pass\": false,\r\n  \"new_policy_compliant\": false,\r\n  \"all_pass\": false,\r\n  \"automatic_visual_judgement\": false,\r\n  \"evidence_scope\": \"File/hash integrity and explicitly recorded visual/motion reviews only; no automatic judgement of primary visual role,subject completeness,or style quality.\",\r\n  \"selected_clip_count\": 1,\r\n  \"expected_clips\": [\r\n    [\r\n      \"hud\",\r\n      \"B\"\r\n    ]\r\n  ],\r\n  \"missing_clips\": [],\r\n  \"clips\": [\r\n    {\r\n      \"clip_id\": \"digital-human-template-demo-v4-hud-B\",\r\n      \"style_id\": \"hud\",\r\n      \"variant\": \"B\",\r\n      \"purpose\": \"template_demo\",\r\n      \"status\": \"pass_planning\",\r\n      \"planning_sha256\": \"c85b705a1c72e9dabb5f524dcb9cc942eeb427c3b40ada7913ddedcb7cd4150b\",\r\n      \"planning\": {\r\n        \"pass\": true,\r\n        \"errors\": []\r\n      },\r\n      \"actual_qa\": {\r\n        \"status\": \"pending\",\r\n        \"pass\": false,\r\n        \"issues\": []\r\n      },\r\n      \"animation\": {\r\n        \"required_frames\": 71,\r\n        \"declared_unique_primary_frames\": 84,\r\n        \"union_intervals\": [\r\n          [\r\n            60,\r\n            144\r\n          ]\r\n        ],\r\n        \"required_seconds\": 2.84,\r\n        \"qualifying_segment_ids\": [\r\n          \"hud-primary-animation\"\r\n        ]\r\n      },\r\n      \"customer_asset_exposure\": {},\r\n      \"render_sha256\": null,\r\n      \"new_policy_compliant\": false,\r\n      \"all_pass\": false\r\n    }\r\n  ],\r\n  \"policy_file\": \"E:\\\\AI Project\\\\自动剪辑\\\\package-audit\\\\v1.3.0\\\\forward-test\\\\content\\\\presentation-policy.json\",\r\n  \"policy_sha256\": \"2ea4a2032d0c7800b2ea9c8a493ca7c4f741d9675f309cfb734edcf8abfdff0e\"\r\n}\r\n"
+    }
+  ],
+  "commandResults": {
+    "doctor": {
+      "all_pass": true,
+      "checkCount": 14
+    },
+    "check": {
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "skipped": 0,
+      "baselineHashesPassed": true
+    },
+    "switch": {
+      "from": "doodle A",
+      "to": "hud B",
+      "reuseTranscript": true,
+      "reusePreviousStoryboard": false
+    },
+    "render": {
+      "requestedFrames": [
+        75,
+        132
+      ],
+      "actualNewFrameFiles": 2,
+      "scale": 0.6,
+      "dimensions": [
+        648,
+        1152
+      ],
+      "exit_code": 0
+    }
+  },
+  "currentSample": {
+    "engineVersion": "4.0.0",
+    "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+    "treatmentId": "template-demo-v4",
+    "purpose": "template_demo",
+    "durationFrames": 212,
+    "fps": 25,
+    "durationSeconds": 8.48,
+    "width": 1080,
+    "height": 1920,
+    "captionCount": 7,
+    "transcript": "不用露脸，不用背词。数字人帮你把话说完。省下的时间去喝杯咖啡，不好吗？",
+    "sourceSha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "customerAssets": [],
+    "derivedAssets": "portrait/detail are original-source extracts, not client-provided PIP.",
+    "packagedApprovalScope": "Ten A complete MP4s encoded/reviewed; B plans and stills only. This test adds two fresh HUD B stills, no B full-video approval."
+  },
+  "planIdentity": {
+    "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\plans\\hud.B.json",
+    "propsPath": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\plans\\hud.B.props.json",
+    "styleId": "hud",
+    "variant": "B",
+    "composition": "HUD",
+    "styleVersion": "4.0.0",
+    "fingerprint": "391239ed6a3d367d8dca91319cb891534341e2cc3d0fbc7c0c4102667bcee314",
+    "canonicalPlanningSha256": "c85b705a1c72e9dabb5f524dcb9cc942eeb427c3b40ada7913ddedcb7cd4150b",
+    "canonicalHashSource": "manage presentation-check --phase planning output, not raw JSON hash",
+    "showcase": {
+      "from": 60,
+      "duration": 84,
+      "toExclusive": 144,
+      "layout": "b-fullscreen-left-wireframe-right-route-panel",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      },
+      "motion": "rotating reticle, wireframe scan, active waveform and route markers"
+    },
+    "supportSceneCount": 4,
+    "supportLayout": "b-path-left-glyph-right",
+    "doodleShowcaseNotRetained": true
+  },
+  "displayRequirements": {
+    "templateDemoMinimumFrames": 71,
+    "calculation": "ceil(212/3)",
+    "hudBDeclaredUniquePrimaryFrames": 84,
+    "hudBPrimaryFraction": 0.39622641509433965,
+    "counts": "Primary animation as lead; interval union per clip/style/variant.",
+    "excludes": "Corner overlays, normal captions, static photos and short transitions do not count.",
+    "customerPip": "Prefer full-screen primary display, preserve natural proportions, overview then subject push/pan; blurred same-image background plus a small foreground card is insufficient. Original voice may continue and person may be temporarily hidden.",
+    "finalVideo": "No forced template-demo one-third quota; compose from actual spoken content and supplied assets.",
+    "actualPlanningGate": {
+      "status": "pass_planning",
+      "actual_qa_pass": false,
+      "new_policy_compliant": false,
+      "all_pass": false,
+      "explanation": "The validator correctly leaves rendered full-video approval pending; no new B MP4 or full motion review was supplied."
+    }
+  },
+  "visualReview": {
+    "method": "Actual view_image inspection of both newly rendered full frames, not old reference images.",
+    "status": "pass_two_stills",
+    "frames": [
+      {
+        "frame": 75,
+        "timeSeconds": 3,
+        "semantic": "avatar",
+        "observed": "Large left wireframe face/reticle, right vertical INPUT/ROUTE/VOICE panel, cyan grid and active-looking waveform. Title 表达交给/数字人 and caption 数字人帮你 complete and separated. HUD primary clearly dominates; no presenter expected inside primary interval."
+      },
+      {
+        "frame": 132,
+        "timeSeconds": 5.28,
+        "semantic": "time",
+        "observed": "Clock replaces wireframe face; title 时间/留给自己 and caption 省下的时间 complete. Right routing panel remains B layout. No coffee object before its spoken cue. No blocking clip/overlap or tofu glyphs observed."
+      }
+    ],
+    "continuousMotionReviewed": false,
+    "realTimePlayback": false,
+    "audioListening": false,
+    "completeVideoApproved": false
+  },
+  "ambiguities": [
+    {
+      "severity": "informational",
+      "item": "scripts/catalog.mjs --help returned exit0 with no output because it exports a module rather than a CLI.",
+      "resolution": "Read the targeted catalog module and used its exported resolveStyle() with bundled Node. No patch or undocumented manager workaround required."
+    },
+    {
+      "severity": "informational",
+      "item": "Content filename is content/hotpot.json despite digital-human content.",
+      "resolution": "The file explicitly marks legacy filename compatibility and binds current contentId, source SHA, captions and212f metadata. Current content is not hotpot."
+    },
+    {
+      "severity": "informational",
+      "item": "--offline initialization performs a physical dependency copy rather than a junction.",
+      "resolution": "Allowed supplied runtime/dependency reuse; completed without install/network. No need to replace it with a junction."
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\plans\\hud.B.json",
+      "size_bytes": 4232,
+      "sha256": "d749bfb91084a6787aca187077be56d555c6b04d65b18404ee79b1fd377f403d"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\plans\\hud.B.props.json",
+      "size_bytes": 4625,
+      "sha256": "181ddf3c0185d62a528549fc876aee46503962312b0edea315952d7a82dcf636"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\out\\frames-manifest-B.json",
+      "size_bytes": 6119,
+      "sha256": "7a90411297ba0c0262017b9ac0bc78c92a80c77fe7181b53c37f0434ae9835b4"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\out\\logs\\hud.B.frames.log",
+      "size_bytes": 670,
+      "sha256": "30710593d4f58f1f3522bb2a0ec5a4093287d7abb12b81d146438bd8e6f13595"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\public\\source.mp4",
+      "size_bytes": 4579241,
+      "sha256": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\content\\hotpot.json",
+      "size_bytes": 2812,
+      "sha256": "86eaf41f51b60173598daff061d3d594d4be8135a330e05182807c9bb08ffe57"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\SKILL.md",
+      "size_bytes": 6714,
+      "sha256": "0e70183d539ff4ff5c67e151791fa8ba197fdd4c8f94f1cfa92016d5f70ccec4"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+      "size_bytes": 26838,
+      "sha256": "cfaf09d954318eddf116a5d999c7d9a290dbbfc4bf089d77473c5d927a73784a"
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\out\\frames\\hud-B\\element-075.jpeg",
+      "size_bytes": 78183,
+      "sha256": "155be8ee569cc1543260f0d905e960299d21f94e0165ad430538c486ca317d4a",
+      "dimensions": [
+        648,
+        1152
+      ]
+    },
+    {
+      "path": "E:\\AI Project\\自动剪辑\\package-audit\\v1.3.0\\forward-test\\out\\frames\\hud-B\\element-132.jpeg",
+      "size_bytes": 72034,
+      "sha256": "3843055cb51900c30d55f6d390cb59e2d2f44ce311663bb2ee738b67dd06e1c2",
+      "dimensions": [
+        648,
+        1152
+      ]
+    }
+  ],
+  "newOutFiles": [
+    "out\\frames\\hud-B\\element-075.jpeg",
+    "out\\frames\\hud-B\\element-132.jpeg",
+    "out\\frames-manifest-B.json",
+    "out\\logs\\hud.B.frames.log"
+  ],
+  "limitations": [
+    "Exactly two static frames were newly rendered. They confirm selected states, composition and text but do not prove continuous animation for the entire84-frame interval.",
+    "No complete movie was rendered, listened to, or newly approved. Historical copied reference videos are not new outputs.",
+    "No Linux/macOS test in this invocation."
+  ],
+  "blockingIssues": []
+}

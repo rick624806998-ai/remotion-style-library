@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "status": "passed_forward_test_and_installer_path_review",
+  "complete": true,
+  "scenario": "在新目录复现火锅10秒基准，从剪纸A换成科技HUD B，先预览关键帧，不覆盖已有工作。",
+  "skill": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+  "skillVersion": "1.1.0",
+  "project": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+  "scope": "Windows x64 fresh working-copy reproduction, Paper A→HUD B plan switch, one actual preview frame95; no complete MP4 or motion/audio QA requested or claimed.",
+  "checks": {
+    "initNonemptyProtection": "pass; original KEEP sentinel and directory contents preserved",
+    "bootstrap": "pass; original offline dependency-copy flow, no junction for frozen-project",
+    "doctor": "pass incl Node24.14.0, Python3.12.10 scientific stack, FFmpeg7.0.2, Chromium158.0.8127.2, Remotion4.0.540 and four bundled fonts",
+    "typescript": "pass",
+    "workflowTests": "initial8/8; after mixed-case Chinese alias regression fix9/9",
+    "portableBaselineHashes": "pass again after authorized catalog/test/lock update",
+    "switch": "pass; hud.B.json equals HUD B target storyboard, differs from Paper and preserves contentHash",
+    "previewFrame95": "rendered and visually passed",
+    "newModeManagedGuard": "pass: render and switch blocked old hotpot binding",
+    "newModeDirectProjectGuard": "pass: direct planner and renderer also blocked old hotpot identity",
+    "writeBoundary": "all working projects, outputs, temp and reports remain under skill-forward-test; no original Skill/style-lab modifications",
+    "chineseStyleAlias": "pass after root fix: 拼贴剪纸→科技HUD B plus HUD/MG/3D and uppercase composition cases",
+    "installerAgentPaths": "pass:13 mocked installer cases and6 command wrappers consistent with documentation",
+    "helperRevisionBoundary": "Helper changed nonvisual install/alias/platform/bootstrap code during recheck; all4 repeat core commands returned0. Root confirmed visual components/lock unchanged; no pixel identity claim across helper revisions."
+  },
+  "currentOpenIssues": [],
+  "resolvedHistoricalFindings": [
+    {
+      "id": "PORTABLE-BASELINE-LOCK-NOT-FROZEN",
+      "status": "closed after root freeze",
+      "firstEvidence": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\05-check-full-baseline.log",
+      "verification": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\16-frozen-check.log",
+      "note": "Initial snapshot had original-machine reference paths and pre-portable source hashes; did not bypass or patch it. Retained old snapshot and initialized fresh frozen-project."
+    },
+    {
+      "id": "CHINESE-MIXED-CASE-STYLE-ALIAS",
+      "status": "closed after root normalized all candidate aliases and added ninth regression test",
+      "firstEvidence": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\29-chinese-style-alias-switch-before-fix.log",
+      "fixedEvidence": [
+        "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\30-alias-fix-check-nine-tests.log",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\31-alias-fix-paper-to-HUD.log",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\32-alias-fix-HUD-to-flat.log",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\33-alias-fix-3D-to-type.log",
+        "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\34-alias-fix-uppercase-composition.log"
+      ]
+    }
+  ],
+  "frozenRun": {
+    "project": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+    "lockSchemaVersion": 2,
+    "lockVersion": "1.1.0",
+    "lockSha256": "374f92ccaa8a321bee7db764bd10e8563b6ae518d9ca8894635303f29f840817",
+    "skillSha256": "fc79866cc23addc9502b10ae7508207b6dad17c662cca6b1e7b2b2654401dd42",
+    "managerSha256": "43f7237d1600ff899b6306bd021ec091f3170a0ebd0d396a535ca192e346d2f2",
+    "steps": [
+      {
+        "name": "13-frozen-init",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "init",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project"
+        ],
+        "returncode": 0,
+        "seconds": 0.328,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\13-frozen-init.log",
+        "stdoutTail": "Working project created: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "14-frozen-bootstrap-original-flow",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "bootstrap",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--install"
+        ],
+        "returncode": 0,
+        "seconds": 12.953,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\14-frozen-bootstrap-original-flow.log",
+        "stdoutTail": "Restoring bundled Windows Remotion dependencies...\nRuntime dependencies ready. Run doctor, then check or render.\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "15-frozen-doctor-with-chrome",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "doctor",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project"
+        ],
+        "returncode": 0,
+        "seconds": 15.516,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\15-frozen-doctor-with-chrome.log",
+        "stdoutTail": "{\n  \"skillVersion\": \"1.1.0\",\n  \"platform\": \"Windows-11-10.0.22631-SP0\",\n  \"offlineWindowsRuntime\": true,\n  \"project\": \"E:\\\\AI Project\\\\自动剪辑\\\\skill-packages\\\\skill-forward-test\\\\frozen-project\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"check\": \"Node\",\n      \"pass\": true,\n      \"result\": [\n        \"v24.14.0\"\n      ]\n    },\n    {\n      \"check\": \"Python scientific runtime\",\n      \"pass\": true,\n      \"result\": [\n        \"3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]\",\n        \"1.26.4 1.13.1 10.4.0 6.0.2\"\n      ]\n    },\n    {\n      \"check\": \"ffmpeg\",\n      \"pass\": true,\n      \"result\": [\n        \"ffmpeg version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers\",\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\n      ]\n    },\n    {\n      \"check\": \"ffprobe\",\n      \"pass\": true,\n      \"result\": [\n        \"ffprobe version 7.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2024 the FFmpeg developers\",\n        \"built with gcc 13.2.0 (Rev5, Built by MSYS2 project)\",\n        \"configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\"\n      ]\n    },\n    {\n      \"check\": \"complete Remotion CLI and lock\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"Remotion CLI\",\n      \"pass\": true,\n      \"result\": [\n        \"@remotion/cli 4.0.540\",\n        \"© 2026 Remotion AG\",\n        \"\"\n      ]\n    },\n    {\n      \"check\": \"Remotion bundled browser\",\n      \"pass\": true,\n      \"result\": [\n        \"Chromium 158.0.8127.2\"\n      ]\n    },\n    {\n      \"check\": \"StyleSans\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleHand\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleSerif\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"StyleMono\",\n      \"pass\": true\n    }\n  ]\n}\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "16-frozen-check",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "check",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project"
+        ],
+        "returncode": 0,
+        "seconds": 7.625,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\16-frozen-check.log",
+        "stdoutTail": "✔ same content, style and version reproduce the same plan (8.9562ms)\n✔ all ten styles route to independent components and valid A/B timelines (16.7102ms)\n✔ switching style rebuilds the storyboard and preserves content (0.8594ms)\n✔ variant B changes at least two planned scenes for every style (3.8798ms)\n✔ stale content and forged old storyboard cannot pass validation (1.4327ms)\n✔ unknown styles, unsupported duration and inherited storyboards are rejected (0.314ms)\n✔ data values require provenance and valid numbers (0.29ms)\n✔ new content cannot silently render with old hotpot bindings (0.2522ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 138.896\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline.\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "17-frozen-switch-paper-to-hud-B",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--from",
+          "paper",
+          "--style",
+          "hud",
+          "--variant",
+          "B"
+        ],
+        "returncode": 0,
+        "seconds": 0.25,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\17-frozen-switch-paper-to-hud-B.log",
+        "stdoutTail": "paper A -> plans\\paper.json | 4 scenes | b6f776fdd667\nhud B -> plans\\hud.B.json | 4 scenes | 2f96ba95da2c\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "18-frozen-render-hud-B-frame95",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "render",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--style",
+          "hud",
+          "--variant",
+          "B",
+          "--frames",
+          "95",
+          "--scale",
+          "0.6",
+          "--out",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-preview"
+        ],
+        "returncode": 0,
+        "seconds": 5.281,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\18-frozen-render-hud-B-frame95.log",
+        "stdoutTail": "Rendering 科技HUD B frames 95...\nFinished 科技HUD\n",
+        "stderrTail": ""
+      }
+    ],
+    "switchEvidence": {
+      "planFile": "plans/hud.B.json",
+      "targetStyle": "hud",
+      "targetVariant": "B",
+      "sameContentAsPaper": true,
+      "targetScenesExactMatch": true,
+      "scenesDifferFromPaper": true,
+      "reusePreviousStoryboard": false,
+      "hudFingerprint": "2f96ba95da2c48c89274a7e3add13b233ff648a94d9cb556b79ecd719b5aa1ed",
+      "paperFingerprint": "b6f776fdd667ee62c7c7249f634d5367942e66e97dce08c2e67337049ba9c1d4",
+      "layouts": [
+        "side-target-and-rail",
+        "side-target-and-rail",
+        "side-target-and-rail",
+        "side-target-and-rail"
+      ]
+    },
+    "harnessCorrection": "The switch command correctly wrote plans/hud.B.json as its log reported. Initial harness inspected bundled plans/hud.json (A); corrected the harness to inspect the actual B output. This was not a Skill failure. Remotion selected-frame output uses element-95.jpeg rather than element-095.jpeg for this one-frame range; discovered and reviewed actual output from the manifest directory.",
+    "frame95": {
+      "path": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-preview\\frames\\hud-B\\element-95.jpeg",
+      "exists": true,
+      "bytes": 85552,
+      "sha256": "f136a80463bd52948234f7b1a97c5d4939fced45483aa10490aaed4b59359a19",
+      "size": [
+        648,
+        1152
+      ],
+      "visualReview": "pass; actual HUD B frame directly reviewed after bundled runtime render"
+    },
+    "modeNewNegativeSteps": [
+      {
+        "name": "19-frozen-nonempty-init-protection",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "init",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\occupied-project"
+        ],
+        "returncode": 1,
+        "seconds": 0.14,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\19-frozen-nonempty-init-protection.log",
+        "stdoutTail": "",
+        "stderrTail": "ERROR: Project already contains files; refusing to overwrite user work.\n"
+      },
+      {
+        "name": "20-frozen-init-new-mode",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "init",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-project",
+          "--mode",
+          "new"
+        ],
+        "returncode": 0,
+        "seconds": 0.344,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\20-frozen-init-new-mode.log",
+        "stdoutTail": "Working project created: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-project\nNew-content mode: adapt actual media, captions and storyboards before rendering; the shipped benchmark is not a substitute.\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "21-frozen-new-managed-render-block",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "render",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-project",
+          "--style",
+          "hud",
+          "--variant",
+          "B",
+          "--frames",
+          "95",
+          "--out",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-managed-output"
+        ],
+        "returncode": 1,
+        "seconds": 0.125,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\21-frozen-new-managed-render-block.log",
+        "stdoutTail": "",
+        "stderrTail": "ERROR: New-content mode still has the shipped hotpot binding. Follow references/adapt-new-content.md before rendering.\n"
+      },
+      {
+        "name": "22-frozen-new-managed-switch-block",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-project",
+          "--style",
+          "hud",
+          "--variant",
+          "B"
+        ],
+        "returncode": 1,
+        "seconds": 0.141,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\22-frozen-new-managed-switch-block.log",
+        "stdoutTail": "",
+        "stderrTail": "ERROR: New-content mode still has the shipped hotpot binding. Follow references/adapt-new-content.md before rendering.\n"
+      },
+      {
+        "name": "23-frozen-new-direct-plan-block",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe",
+          "scripts/plan.mjs",
+          "--style",
+          "hud",
+          "--variant",
+          "B"
+        ],
+        "returncode": 1,
+        "seconds": 0.062,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\23-frozen-new-direct-plan-block.log",
+        "stdoutTail": "",
+        "stderrTail": "file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:12\n if(fs.existsSync(marker)&&readJson(marker).mode==='new'&&content.id==='hotpot-preferences-10s')throw new Error('New-content project still uses the bundled hotpot identity. Adapt actual media, captions and storyboards before running any project entrypoint.');\n                                                                                                      ^\n\nError: New-content project still uses the bundled hotpot identity. Adapt actual media, captions and storyboards before running any project entrypoint.\n    at validateContent (file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:12:103)\n    at createPlan (file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:28:2)\n    at file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/plan.mjs:9:36\n    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.14.0\n"
+      },
+      {
+        "name": "24-frozen-new-direct-render-block",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\nodejs\\node.exe",
+          "scripts/render.mjs",
+          "--style",
+          "hud",
+          "--variant",
+          "B",
+          "--frames",
+          "95",
+          "--out",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-new-direct-output"
+        ],
+        "returncode": 1,
+        "seconds": 0.063,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\24-frozen-new-direct-render-block.log",
+        "stdoutTail": "",
+        "stderrTail": "file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:12\n if(fs.existsSync(marker)&&readJson(marker).mode==='new'&&content.id==='hotpot-preferences-10s')throw new Error('New-content project still uses the bundled hotpot identity. Adapt actual media, captions and storyboards before running any project entrypoint.');\n                                                                                                      ^\n\nError: New-content project still uses the bundled hotpot identity. Adapt actual media, captions and storyboards before running any project entrypoint.\n    at validateContent (file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:12:103)\n    at createPlan (file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/planner.mjs:28:2)\n    at file:///E:/AI%20Project/%E8%87%AA%E5%8A%A8%E5%89%AA%E8%BE%91/skill-packages/skill-forward-test/frozen-new-project/scripts/render.mjs:16:13\n    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.14.0\n"
+      }
+    ],
+    "lockHashUnchangedDuringRun": true,
+    "managerHashAtEnd": "fd9704e651d1c5bed8149dc769dd03a36c773277bcb40fef16f83a6b689c3cfc",
+    "managerHashUnchangedDuringRun": false,
+    "doctorReport": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project\\docs\\environment-check.json"
+  },
+  "historicalEvidence": {
+    "initialProgressFile": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\progress.json",
+    "initialSnapshot": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\baseline-project",
+    "initialReportStatus": "waiting_for_frozen_portable_baseline; no false completion claimed",
+    "initialDependencyBoundary": "Primary baseline used original bootstrap copy. Only this additional new-mode negative test uses a node_modules junction to baseline-project/node_modules, both within the allowed test root."
+  },
+  "testHarnessNotes": [
+    "The first harness read plans/hud.json, but command log correctly reported plans/hud.B.json. Corrected harness; not a Skill bug.",
+    "The first image locator assumed three-digit frame padding; actual Remotion output is element-95.jpeg. Located via manifest directory; not a Skill bug.",
+    "A stable-helper hash assertion stopped the auxiliary recheck because root was intentionally editing nonvisual helper code; doctor/check/switch/render all returned0. Recorded as test boundary, not a Skill failure.",
+    "A stable-helper hash assertion stopped the auxiliary recheck because root was intentionally editing nonvisual helper code; doctor/check/switch/render all returned0. Recorded as test boundary, not a Skill failure."
+  ],
+  "limitations": [
+    "Test ran on the current Windows11 x64 host, not a clean VM or a second OS.",
+    "bootstrap used bundled dependency copy and render used bundled Chromium; host networking was available, so this is not an air-gap test.",
+    "Only frame95 was visually reviewed; temporal motion, audiovisual sync and full MP4 validation remain outside this requested preview test."
+  ],
+  "chineseAliasTest": {
+    "status": "pass",
+    "command": [
+      "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+      "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+      "switch",
+      "--project",
+      "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+      "--from",
+      "拼贴剪纸",
+      "--style",
+      "科技HUD",
+      "--variant",
+      "B"
+    ],
+    "returncode": 0,
+    "seconds": 0.25,
+    "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\29-chinese-style-alias-switch.log",
+    "actualPlan": "plans/hud.B.json",
+    "targetSceneMatch": true,
+    "sameFingerprintAsEnglishSwitch": true
+  },
+  "installerReview": {
+    "status": "pass",
+    "helperSha256Tested": "6aef81444fb4a6b4345fed2becd8fed38dddc1b4fe6d3c3503a31aa8d56d358e",
+    "method": "Execute actual install() with Path.home and environment mocked; shutil.copytree stub records destination without copying any payload. Only temporary home directories and preservation sentinels are written. No 1.5GB copies; no real Claude/WorkBuddy/Codex profile directories touched.",
+    "cases": [
+      {
+        "case": "codex-clean",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-clean\\.agents\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "codex-legacy",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-legacy\\.codex\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "codex-custom-existing",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-existing\\alternate codex\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "codex-custom-absent",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-custom-absent\\.agents\\skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "claude-code-default",
+        "agent": "claude-code",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-default\\.claude\\skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "workbuddy-default",
+        "agent": "workbuddy",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-default\\.codebuddy\\skills\\remotion-style-library\nAgent: workbuddy. Invoke Use the remotion-style-library skill. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "codex-project-destination",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination",
+        "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills",
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\codex-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: codex. Invoke $remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "claude-code-project-destination",
+        "agent": "claude-code",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination",
+        "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills",
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-code-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "workbuddy-project-destination",
+        "agent": "workbuddy",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination",
+        "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills",
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\workbuddy-project-destination\\项目 含空格\\.agent-skills\\remotion-style-library\nAgent: workbuddy. Invoke Use the remotion-style-library skill. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "claude-tilde-destination",
+        "agent": "claude-code",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination",
+        "destinationArgument": "~\\.claude\\custom skills",
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [
+          {
+            "source": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library",
+            "target": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library",
+            "kwargs": [
+              "ignore"
+            ]
+          }
+        ],
+        "error": null,
+        "stdout": "Installing complete Skill to E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library ...\nInstalled: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\claude-tilde-destination\\.claude\\custom skills\\remotion-style-library\nAgent: claude-code. Invoke /remotion-style-library. If it is not visible, reload the agent or start a new session.\n"
+      },
+      {
+        "case": "existing-target-preserved",
+        "agent": "workbuddy",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved",
+        "destinationArgument": null,
+        "expected": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved\\.codebuddy\\skills\\remotion-style-library",
+        "status": "pass",
+        "copyCalls": [],
+        "error": "Existing skill preserved: E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\existing-target-preserved\\.codebuddy\\skills\\remotion-style-library. Choose a different destination or explicitly replace it after review.",
+        "stdout": ""
+      },
+      {
+        "case": "source-self-skip",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\source-self-skip",
+        "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages",
+        "expected": null,
+        "status": "pass",
+        "copyCalls": [],
+        "error": null,
+        "stdout": "Already installed: E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\n"
+      },
+      {
+        "case": "source-recursive-child-block",
+        "agent": "codex",
+        "mockHome": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\mock_home\\source-recursive-child-block",
+        "destinationArgument": "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\nested",
+        "expected": null,
+        "status": "pass",
+        "copyCalls": [],
+        "error": "Install destination would recursively copy the Skill into itself. Choose a separate skills directory.",
+        "stdout": ""
+      }
+    ],
+    "wrapperAudit": [
+      {
+        "file": "安装到Codex.cmd",
+        "expectedAgent": "codex(default)",
+        "status": "pass",
+        "executed": false
+      },
+      {
+        "file": "安装到ClaudeCode.cmd",
+        "expectedAgent": "claude-code",
+        "status": "pass",
+        "executed": false
+      },
+      {
+        "file": "安装到WorkBuddy.cmd",
+        "expectedAgent": "workbuddy",
+        "status": "pass",
+        "executed": false
+      },
+      {
+        "file": "install.sh",
+        "expectedAgent": "codex(default)",
+        "status": "pass",
+        "executed": false
+      },
+      {
+        "file": "install-claude-code.sh",
+        "expectedAgent": "claude-code",
+        "status": "pass",
+        "executed": false
+      },
+      {
+        "file": "install-workbuddy.sh",
+        "expectedAgent": "workbuddy",
+        "status": "pass",
+        "executed": false
+      }
+    ],
+    "documentationConsistency": {
+      ".claude/skills": true,
+      ".codebuddy/skills": true,
+      ".agents/skills": true,
+      "allExplicitAgentCommands": true,
+      "projectDestination": true,
+      "claudeInvocation": true,
+      "codexInvocation": true
+    },
+    "platformScope": "Path logic executed on Windows; POSIX wrappers statically inspected, not native macOS/Linux installations. Agent discovery itself was not exercised in real Claude Code or WorkBuddy.",
+    "liveDocumentationLinksPending": [],
+    "localDocumentationLinks": {
+      "checked": 9,
+      "missing": []
+    }
+  },
+  "currentHelperRecheck": {
+    "status": "functional steps pass; helper intentionally edited concurrently",
+    "logs": [
+      "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\25-current-helper-doctor.log",
+      "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\26-current-helper-check.log",
+      "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\27-current-helper-switch.log",
+      "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\28-current-helper-render95.log"
+    ],
+    "visualComponentsAndBaselineLockChanged": false
+  },
+  "aliasFixRerun": {
+    "authorizedWorkingCopyUpdates": [
+      {
+        "file": "scripts/catalog.mjs",
+        "sha256Before": "945b060eade3c3f985146209151ee60d7d447e7e751b47b16c75f0fdd73fc9ec",
+        "sha256After": "3b354ad3c8d4b5108af89c0f305d2543e12842f74bf1abd9bff147ff2b7194cc"
+      },
+      {
+        "file": "tests/planner.test.mjs",
+        "sha256Before": "37b4b6fde2ebe6164c2e506b4231b645b9d990467225d7a75e352a37e6aaf8a3",
+        "sha256After": "47467987e9b8ba5b99d72a603173825c09d52bcb83607d6853b96993b37265fb"
+      },
+      {
+        "file": "styles/baseline-lock.json",
+        "sha256Before": "374f92ccaa8a321bee7db764bd10e8563b6ae518d9ca8894635303f29f840817",
+        "sha256After": "cb07ac09900530938d59a75442256e6a291c6c1c6ba2cc631c5bce0fbb5e8d34"
+      }
+    ],
+    "originalFailureLog": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\29-chinese-style-alias-switch-before-fix.log",
+    "originalTestCount": 8,
+    "steps": [
+      {
+        "name": "30-alias-fix-check-nine-tests",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "check",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project"
+        ],
+        "returncode": 0,
+        "seconds": 2.765,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\30-alias-fix-check-nine-tests.log",
+        "stdoutTail": "✔ same content, style and version reproduce the same plan (5.4187ms)\n✔ all ten styles route to independent components and valid A/B timelines (3.5041ms)\n✔ Chinese mixed-case style names and composition aliases select the canonical plan (6.9649ms)\n✔ switching style rebuilds the storyboard and preserves content (0.8018ms)\n✔ variant B changes at least two planned scenes for every style (4.3923ms)\n✔ stale content and forged old storyboard cannot pass validation (2.0412ms)\n✔ unknown styles, unsupported duration and inherited storyboards are rejected (0.4136ms)\n✔ data values require provenance and valid numbers (0.3427ms)\n✔ new content cannot silently render with old hotpot bindings (0.3224ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 110.4129\nTen styles, all bundled fonts, content and reference MP4s match the portable baseline.\n",
+        "stderrTail": ""
+      },
+      {
+        "name": "31-alias-fix-paper-to-HUD",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--from",
+          "拼贴剪纸",
+          "--style",
+          "科技HUD",
+          "--variant",
+          "B"
+        ],
+        "returncode": 0,
+        "seconds": 0.235,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\31-alias-fix-paper-to-HUD.log",
+        "stdoutTail": "paper A -> plans\\paper.json | 4 scenes | b6f776fdd667\nhud B -> plans\\hud.B.json | 4 scenes | 2f96ba95da2c\n",
+        "stderrTail": "",
+        "targetSceneExactMatch": true
+      },
+      {
+        "name": "32-alias-fix-HUD-to-flat",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--from",
+          "科技HUD",
+          "--style",
+          "扁平MG",
+          "--variant",
+          "B"
+        ],
+        "returncode": 0,
+        "seconds": 0.218,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\32-alias-fix-HUD-to-flat.log",
+        "stdoutTail": "hud A -> plans\\hud.json | 4 scenes | e03d5ad85802\nflat-mg B -> plans\\flat-mg.B.json | 4 scenes | 1eeda2f34699\n",
+        "stderrTail": "",
+        "targetSceneExactMatch": true
+      },
+      {
+        "name": "33-alias-fix-3D-to-type",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--from",
+          "3D动画",
+          "--style",
+          "文字动画",
+          "--variant",
+          "B"
+        ],
+        "returncode": 0,
+        "seconds": 0.25,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\33-alias-fix-3D-to-type.log",
+        "stdoutTail": "three-d A -> plans\\three-d.json | 4 scenes | 6e19ea98c0f3\ntypography B -> plans\\typography.B.json | 4 scenes | 92a451eddec2\n",
+        "stderrTail": "",
+        "targetSceneExactMatch": true
+      },
+      {
+        "name": "34-alias-fix-uppercase-composition",
+        "command": [
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\runtime\\windows-x64\\python\\python.exe",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\remotion-style-library\\scripts\\manage.py",
+          "switch",
+          "--project",
+          "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\frozen-project",
+          "--from",
+          "HUD",
+          "--style",
+          "MIXEDMEDIA",
+          "--variant",
+          "B"
+        ],
+        "returncode": 0,
+        "seconds": 0.235,
+        "log": "E:\\AI Project\\自动剪辑\\skill-packages\\skill-forward-test\\34-alias-fix-uppercase-composition.log",
+        "stdoutTail": "hud A -> plans\\hud.json | 4 scenes | e03d5ad85802\nmixed-media B -> plans\\mixed-media.B.json | 4 scenes | 20371fd83a11\n",
+        "stderrTail": "",
+        "targetSceneExactMatch": true
+      }
+    ],
+    "currentTestCount": 9,
+    "status": "pass",
+    "latestLockSha256": "cb07ac09900530938d59a75442256e6a291c6c1c6ba2cc631c5bce0fbb5e8d34"
+  }
+}

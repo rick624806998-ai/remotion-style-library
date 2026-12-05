@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 4,
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "showcase": {
+    "from": 125,
+    "duration": 87,
+    "layout": "b-ink-clock-right-to-cup-left-stacked-handwriting",
+    "motion": "draw-clock-ring-and-hands-then-cup-steam-heart-freehand-route-reordered",
+    "transition": "semantic-cut-to-visible-primary-stage",
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "presentationTimeline": [
+    {
+      "id": "doodle-presenter-intro",
+      "from": 0,
+      "duration": 125,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "doodle-primary-animation",
+      "from": 125,
+      "duration": 87,
+      "lead": "style_animation",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  ],
+  "presenterVisibleIntervals": [
+    {
+      "from": 0,
+      "end": 125
+    }
+  ],
+  "primary": {
+    "from": 0,
+    "duration": 212,
+    "fullFrame": true,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%",
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "styleId": "doodle",
+  "styleVersion": "4.0.0",
+  "composition": "Doodle",
+  "componentModule": "src/styles/Doodle.tsx",
+  "variant": "B",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reuseTranscript": true,
+  "reusePreviousStoryboard": false,
+  "signature": {
+    "composition": "full-primary-doodle-showcase-v4",
+    "medium": "growing-irregular-strokes",
+    "motion": "stroke-draw-and-wobble",
+    "transition": "scribble-reveal",
+    "sound": "pencil-scratch"
+  },
+  "scenes": [
+    {
+      "id": "doodle-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "b-demo-draw-camera-circle-arrow-art-right",
+      "motion": "camera-growth-cross-circle-arrow-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "doodle-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "b-demo-draw-script-circle-arrow-art-right",
+      "motion": "script-lines-strike-circle-arrow-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "doodle-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "b-demo-draw-avatar-speaking-circle-art-right",
+      "motion": "avatar-lines-growing-message-circle-stars-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "doodle-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "b-demo-draw-clock-to-coffee-steam-art-right",
+      "motion": "clock-check-to-cup-redraw-and-steam-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "fingerprint": "10692f6e54a60dad008352e90eeb4342c90eacb319344f123567a807bb47419d"
+}

@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "flat-mg-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "a-demo-camera-geometric-chain-art-left",
+      "motion": "spring-icon-linked-dots-sliding-labels",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "flat-mg-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "a-demo-script-linked-tiles-art-left",
+      "motion": "spring-document-linked-dots-label-stagger",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "flat-mg-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "a-demo-avatar-message-machine-art-left",
+      "motion": "spring-avatar-speaking-lines-linked-labels",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "flat-mg-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "a-demo-time-to-coffee-chain-art-left",
+      "motion": "clock-completion-to-coffee-steam-linked-pills",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "B": [
+    {
+      "id": "flat-mg-hidden",
+      "from": 0,
+      "duration": 28,
+      "layout": "b-demo-camera-geometric-chain-art-right",
+      "motion": "spring-icon-linked-dots-sliding-labels-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24
+    },
+    {
+      "id": "flat-mg-script",
+      "from": 28,
+      "duration": 33,
+      "layout": "b-demo-script-linked-tiles-art-right",
+      "motion": "spring-document-linked-dots-label-stagger-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28
+    },
+    {
+      "id": "flat-mg-avatar",
+      "from": 61,
+      "duration": 64,
+      "layout": "b-demo-avatar-message-machine-art-right",
+      "motion": "spring-avatar-speaking-lines-linked-labels-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53
+    },
+    {
+      "id": "flat-mg-coffee",
+      "from": 125,
+      "duration": 87,
+      "layout": "b-demo-time-to-coffee-chain-art-right",
+      "motion": "clock-completion-to-coffee-steam-linked-pills-reordered",
+      "transition": "local-stagger-and-root-alpha",
+      "asset": "support",
+      "role": "template-demo-support-main-talking-head-continuous",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 60,
+      "duration": 84,
+      "layout": "a-fullscreen-central-talking-machine-flow",
+      "motion": "saturated vector shape morph, speaking mouth, moving flow nodes and output ribbons",
+      "transition": "opaque-semantic-cut-in-and-return-to-presenter",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 60,
+      "duration": 84,
+      "layout": "b-fullscreen-diagonal-right-machine-left-flow",
+      "motion": "saturated vector shape morph, speaking mouth, moving flow nodes and output ribbons",
+      "transition": "opaque-semantic-cut-in-and-return-to-presenter",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

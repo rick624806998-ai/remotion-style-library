@@ -1,0 +1,178 @@
+{
+  "A": [
+    {
+      "id": "data-viz-hidden",
+      "duration": 28,
+      "layout": "a-horizontal-process",
+      "motion": "semantic-process-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "data-viz-script",
+      "duration": 33,
+      "layout": "a-horizontal-process",
+      "motion": "semantic-process-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "data-viz-avatar",
+      "duration": 64,
+      "layout": "a-horizontal-process",
+      "motion": "semantic-process-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "data-viz-coffee",
+      "duration": 87,
+      "layout": "a-horizontal-process",
+      "motion": "semantic-process-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "B": [
+    {
+      "id": "data-viz-hidden",
+      "duration": 28,
+      "layout": "b-serpentine-process",
+      "motion": "semantic-process-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "data-viz-script",
+      "duration": 33,
+      "layout": "b-serpentine-process",
+      "motion": "semantic-process-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "data-viz-avatar",
+      "duration": 64,
+      "layout": "b-serpentine-process",
+      "motion": "semantic-process-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "data-viz-coffee",
+      "duration": 87,
+      "layout": "b-serpentine-process",
+      "motion": "semantic-process-reverse",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 160,
+        "y": 1140,
+        "width": 760,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "showcase": {
+    "A": {
+      "from": 60,
+      "duration": 84,
+      "layout": "a-horizontal-caption-span-bars-bottom-time-axis",
+      "motion": "Seven horizontal duration bars grow,source-time progress fills current caption and playhead moves across full source timeline.",
+      "transition": "opaque-full-canvas-semantic-cut;internal-authored-motion",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "B": {
+      "from": 60,
+      "duration": 84,
+      "layout": "b-vertical-caption-span-columns-top-time-axis",
+      "motion": "Seven vertical columns replace rows,labels become vertical,time-axis moves above chart;source progress remains accurate.",
+      "transition": "opaque-full-canvas-semantic-cut;internal-authored-motion",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  }
+}

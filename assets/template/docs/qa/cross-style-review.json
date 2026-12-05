@@ -1,0 +1,64 @@
+{
+  "treatment_id": "template-demo-v4",
+  "status": "pass_still_grammar_comparison",
+  "reviewer": "root agent visual inspection",
+  "evidence": {
+    "path": "docs/qa/cross-style-encoded-contact.jpg",
+    "sha256": "2b2d5d469997b3e5e4d90255411bd0c15bec4a13f5c1818468b0f0a4f9ca2aba",
+    "kind": "contact sheet extracted from10actual encoded MP4s"
+  },
+  "styles": [
+    {
+      "id": "typography",
+      "render_sha256": "c4ae740c1a1f5133e8761e878fae52da3b9407b8cf29cff976cee28c1b31df88",
+      "visible_medium": "巨字、字排重组和长规则线，以语言排版为画面主体"
+    },
+    {
+      "id": "flat-mg",
+      "render_sha256": "f07f540e1a9efbe9fbfc33b44c12650b18601633a2c4f2236d014dba847d4d06",
+      "visible_medium": "饱和实心矢量与发声角色/输入输出，不是照片卡"
+    },
+    {
+      "id": "hud",
+      "render_sha256": "6fc20a06298176a0ee96d2b6419c768208669fd9d516b7cfeb9f590087e09060",
+      "visible_medium": "深色线框靶标、扫描环与活动波形"
+    },
+    {
+      "id": "minimal",
+      "render_sha256": "cafbc68b22fa3ed63d2a4e060d2a22e9cdd9789494d6351b99078cad83cfeaa8",
+      "visible_medium": "留白、细线钟/杯和克制文字栏"
+    },
+    {
+      "id": "data-viz",
+      "render_sha256": "db41325eb2727376949b3ba50e2ed4b213f49cccd9bd8d147e815215fe15cd28",
+      "visible_medium": "有标签/刻度/游标的真实字幕跨度图表"
+    },
+    {
+      "id": "doodle",
+      "render_sha256": "22c4e92364d0c79217aa6c37113cede0bd8d3a5ee28b51d93da3f5dcf775b272",
+      "visible_medium": "手绘笔迹、钟/杯、弧箭头与松散手写字"
+    },
+    {
+      "id": "paper",
+      "render_sha256": "d8c6645243e2ac8ed6eba3e8352ea8cb7308b909a1d5a5c64c8d02fc589409b3",
+      "visible_medium": "不规则撕边、纸偶剪影、纸条层叠遮挡"
+    },
+    {
+      "id": "pixel",
+      "render_sha256": "b908fcbc897cf65c202783958a10fdb7f43f6c4927ddfff4b45cc00ff044c8ee",
+      "visible_medium": "低分辨率网格角色、阶梯路径与块状运动"
+    },
+    {
+      "id": "three-d",
+      "render_sha256": "b2bfeb818285cf8feab0882265d0b168b869737a5f5466ff853fb09291bf7598",
+      "visible_medium": "实体杯/钟、可见体积/圆台阴影/透视深度"
+    },
+    {
+      "id": "mixed-media",
+      "render_sha256": "506f22e0a6da707902981cc1d4559d620b8efec710fa634ec8f84117783f3877",
+      "visible_medium": "真实活动影像分屏、胶片框/齿孔与移动蒙太奇"
+    }
+  ],
+  "limitations": "This confirms distinct visible media/composition in actual encoded representative frames. Per-clip motion/primary-role reviews are separately recorded, and no user aesthetic approval is claimed.",
+  "fontCoverageNote": "Two mixed-script spans use explicit bundled StyleSans fallback after Latin-only Lora/RobotoMono. Their current encoded replacements were independently rechecked;8other videos unchanged."
+}

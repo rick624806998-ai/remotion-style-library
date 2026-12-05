@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 4,
+  "presentationMode": "presenter-and-primary-animation-showcase",
+  "treatmentId": "template-demo-v4",
+  "purpose": "template_demo",
+  "showcase": {
+    "from": 125,
+    "duration": 87,
+    "layout": "a-whitespace-title-above-clock-cup",
+    "motion": "Fine clock hands and orbit arc move continuously;clock becomes cup with steam;title masks and lower rule reveal.",
+    "transition": "opaque-full-canvas-semantic-cut;internal-authored-motion",
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "presentationTimeline": [
+    {
+      "id": "minimal-presenter-intro",
+      "from": 0,
+      "duration": 125,
+      "lead": "presenter",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "minimal-primary-animation",
+      "from": 125,
+      "duration": 87,
+      "lead": "style_animation",
+      "layout": "full_screen",
+      "asset_ids": [],
+      "primary_stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  ],
+  "presenterVisibleIntervals": [
+    {
+      "from": 0,
+      "end": 125
+    }
+  ],
+  "primary": {
+    "from": 0,
+    "duration": 212,
+    "fullFrame": true,
+    "objectFit": "cover",
+    "objectPosition": "50% 50%",
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "styleId": "minimal",
+  "styleVersion": "4.0.0",
+  "composition": "Minimal",
+  "componentModule": "src/styles/Minimal.tsx",
+  "variant": "A",
+  "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+  "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+  "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+  "durationInFrames": 212,
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reuseTranscript": true,
+  "reusePreviousStoryboard": false,
+  "signature": {
+    "composition": "full-primary-minimal-showcase-v4",
+    "medium": "clean-photo-and-rule",
+    "motion": "restrained-eased-slide",
+    "transition": "quiet-editorial-cut",
+    "sound": "soft-click"
+  },
+  "scenes": [
+    {
+      "id": "minimal-hidden",
+      "duration": 28,
+      "layout": "a-left-title-note",
+      "motion": "quiet-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免露脸",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 2,
+      "cueDuration": 24,
+      "from": 0
+    },
+    {
+      "id": "minimal-script",
+      "duration": 33,
+      "layout": "a-left-title-note",
+      "motion": "quiet-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "免背词",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 30,
+      "cueDuration": 28,
+      "from": 28
+    },
+    {
+      "id": "minimal-avatar",
+      "duration": 64,
+      "layout": "a-left-title-note",
+      "motion": "quiet-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "数字人代说",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 64,
+      "cueDuration": 53,
+      "from": 61
+    },
+    {
+      "id": "minimal-coffee",
+      "duration": 87,
+      "layout": "a-left-title-note",
+      "motion": "quiet-editorial-forward",
+      "transition": "root-cue-fade",
+      "asset": "procedural-support",
+      "role": "省下时间与咖啡",
+      "box": {
+        "x": 80,
+        "y": 1140,
+        "width": 920,
+        "height": 440
+      },
+      "cueFrom": 132,
+      "cueDuration": 70,
+      "from": 125
+    }
+  ],
+  "fingerprint": "2a537a5e0d87e499367b78d806be25d4f6ce66484c3312225612c1c11139c4a0"
+}

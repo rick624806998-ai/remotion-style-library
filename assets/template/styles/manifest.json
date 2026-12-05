@@ -1,0 +1,202 @@
+[
+  {
+    "id": "typography",
+    "name": "文字动画",
+    "composition": "Typography",
+    "module": "Typography",
+    "component": "TypographySample",
+    "palette": [
+      "#171512",
+      "#f8f1df",
+      "#f25535"
+    ],
+    "signature": {
+      "composition": "full-primary-typography-showcase-v4",
+      "medium": "oversized-live-type",
+      "motion": "word-reflow-and-scale",
+      "transition": "type-mask-cut",
+      "sound": "rhythmic-key-tap"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "flat-mg",
+    "name": "扁平MG",
+    "composition": "FlatMG",
+    "module": "FlatMG",
+    "component": "FlatMGSample",
+    "palette": [
+      "#f6cb52",
+      "#f36748",
+      "#82b9a5"
+    ],
+    "signature": {
+      "composition": "full-primary-flat-mg-showcase-v4",
+      "medium": "solid-vector-shapes",
+      "motion": "path-and-shape-morph",
+      "transition": "shape-wipe",
+      "sound": "rubber-morph-pop"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "hud",
+    "name": "科技HUD",
+    "composition": "HUD",
+    "module": "HUD",
+    "component": "HUDSample",
+    "palette": [
+      "#071622",
+      "#55d9e8",
+      "#f19a56"
+    ],
+    "signature": {
+      "composition": "full-primary-hud-showcase-v4",
+      "medium": "technical-wireframe",
+      "motion": "scan-and-lock",
+      "transition": "scan-reveal",
+      "sound": "scan-ping"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "minimal",
+    "name": "商务极简",
+    "composition": "Minimal",
+    "module": "Minimal",
+    "component": "MinimalSample",
+    "palette": [
+      "#f5f3eb",
+      "#263c35",
+      "#9b7651"
+    ],
+    "signature": {
+      "composition": "full-primary-minimal-showcase-v4",
+      "medium": "clean-photo-and-rule",
+      "motion": "restrained-eased-slide",
+      "transition": "quiet-editorial-cut",
+      "sound": "soft-click"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "data-viz",
+    "name": "数据可视化",
+    "composition": "DataViz",
+    "module": "DataViz",
+    "component": "DataVizSample",
+    "palette": [
+      "#edf1f4",
+      "#244f75",
+      "#ef9860"
+    ],
+    "signature": {
+      "composition": "full-primary-data-viz-showcase-v4",
+      "medium": "traceable-data-marks",
+      "motion": "axis-reveal-and-count",
+      "transition": "chart-state-update",
+      "sound": "count-ticks"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "doodle",
+    "name": "手绘涂鸦",
+    "composition": "Doodle",
+    "module": "Doodle",
+    "component": "DoodleSample",
+    "palette": [
+      "#fff5da",
+      "#27211d",
+      "#e3543d"
+    ],
+    "signature": {
+      "composition": "full-primary-doodle-showcase-v4",
+      "medium": "growing-irregular-strokes",
+      "motion": "stroke-draw-and-wobble",
+      "transition": "scribble-reveal",
+      "sound": "pencil-scratch"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "paper",
+    "name": "拼贴剪纸",
+    "composition": "Paper",
+    "module": "Paper",
+    "component": "PaperSample",
+    "palette": [
+      "#ede1c8",
+      "#bb4834",
+      "#263c34"
+    ],
+    "signature": {
+      "composition": "full-primary-paper-showcase-v4",
+      "medium": "torn-paper-and-tape",
+      "motion": "layer-drop-and-occlude",
+      "transition": "paper-tear-swipe",
+      "sound": "paper-rustle"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "pixel",
+    "name": "复古像素",
+    "composition": "Pixel",
+    "module": "Pixel",
+    "component": "PixelSample",
+    "palette": [
+      "#152346",
+      "#f4ce5f",
+      "#ec7861"
+    ],
+    "signature": {
+      "composition": "full-primary-pixel-showcase-v4",
+      "medium": "low-resolution-grid",
+      "motion": "quantized-step-motion",
+      "transition": "tile-wipe",
+      "sound": "eight-bit-bleep"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "three-d",
+    "name": "3D动画",
+    "composition": "ThreeD",
+    "module": "ThreeD",
+    "component": "ThreeDSample",
+    "palette": [
+      "#f7e8cf",
+      "#eeb879",
+      "#a5baa4"
+    ],
+    "signature": {
+      "composition": "full-primary-three-d-showcase-v4",
+      "medium": "real-lit-mesh-and-texture",
+      "motion": "camera-orbit-and-depth",
+      "transition": "spatial-object-exchange",
+      "sound": "rounded-spatial-pop"
+    },
+    "version": "4.0.0"
+  },
+  {
+    "id": "mixed-media",
+    "name": "影像混合",
+    "composition": "MixedMedia",
+    "module": "MixedMedia",
+    "component": "MixedMediaSample",
+    "palette": [
+      "#161a18",
+      "#f5ebd4",
+      "#d85b37"
+    ],
+    "signature": {
+      "composition": "full-primary-mixed-media-showcase-v4",
+      "medium": "footage-and-photo-masks",
+      "motion": "image-pan-and-match-cut",
+      "transition": "film-strip-and-split",
+      "sound": "film-shutter-swish"
+    },
+    "version": "4.0.0"
+  }
+]

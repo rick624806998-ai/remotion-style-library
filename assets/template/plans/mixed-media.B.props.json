@@ -1,0 +1,167 @@
+{
+  "plan": {
+    "schemaVersion": 4,
+    "presentationMode": "presenter-and-primary-animation-showcase",
+    "treatmentId": "template-demo-v4",
+    "purpose": "template_demo",
+    "showcase": {
+      "from": 125,
+      "duration": 87,
+      "layout": "b-fullscreen-offset-vertical-active-film-split",
+      "motion": "continuously playing original video in moving split masks, film sprockets and semantic coffee reveal",
+      "transition": "opaque-film-cut-through-end",
+      "stage": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "presentationTimeline": [
+      {
+        "id": "mixed-media-presenter-intro",
+        "from": 0,
+        "duration": 125,
+        "lead": "presenter",
+        "layout": "full_screen",
+        "asset_ids": [],
+        "primary_stage": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        }
+      },
+      {
+        "id": "mixed-media-primary-animation",
+        "from": 125,
+        "duration": 87,
+        "lead": "style_animation",
+        "layout": "full_screen",
+        "asset_ids": [],
+        "primary_stage": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    ],
+    "presenterVisibleIntervals": [
+      {
+        "from": 0,
+        "end": 125
+      }
+    ],
+    "primary": {
+      "from": 0,
+      "duration": 212,
+      "fullFrame": true,
+      "objectFit": "cover",
+      "objectPosition": "50% 50%",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "styleId": "mixed-media",
+    "styleVersion": "4.0.0",
+    "composition": "MixedMedia",
+    "componentModule": "src/styles/MixedMedia.tsx",
+    "variant": "B",
+    "contentId": "digital-human-coffee-template-demo-v4-8480ms",
+    "contentHash": "2aa9411f9faade7c49f3f31d7b84cdb78a2c6eaee1c72ddb991f7ac2826cf6ff",
+    "sourceHash": "2f4e3bc52a0f6c59c6fccb9e4d4dd2559e93fd27fe48767800dd3666035fbefb",
+    "durationInFrames": 212,
+    "fps": 25,
+    "width": 1080,
+    "height": 1920,
+    "reuseTranscript": true,
+    "reusePreviousStoryboard": false,
+    "signature": {
+      "composition": "full-primary-mixed-media-showcase-v4",
+      "medium": "footage-and-photo-masks",
+      "motion": "image-pan-and-match-cut",
+      "transition": "film-strip-and-split",
+      "sound": "film-shutter-swish"
+    },
+    "scenes": [
+      {
+        "id": "mixed-media-hidden",
+        "from": 0,
+        "duration": 28,
+        "layout": "b-demo-camera-film-wave-viewfinder-art-right",
+        "motion": "perforated-film-reveal-wave-and-side-type-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 2,
+        "cueDuration": 24
+      },
+      {
+        "id": "mixed-media-script",
+        "from": 28,
+        "duration": 33,
+        "layout": "b-demo-script-film-wave-viewfinder-art-right",
+        "motion": "film-reveal-wave-side-type-slide-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 30,
+        "cueDuration": 28
+      },
+      {
+        "id": "mixed-media-avatar",
+        "from": 61,
+        "duration": 64,
+        "layout": "b-demo-avatar-film-wave-viewfinder-art-right",
+        "motion": "avatar-film-wave-viewfinder-accent-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "support",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 64,
+        "cueDuration": 53
+      },
+      {
+        "id": "mixed-media-coffee",
+        "from": 125,
+        "duration": 87,
+        "layout": "b-demo-time-slate-to-double-coffee-film-art-right",
+        "motion": "completion-slate-to-layered-photo-film-reveal-reordered",
+        "transition": "local-stagger-and-root-alpha",
+        "asset": "detail",
+        "role": "template-demo-support-main-talking-head-continuous",
+        "box": {
+          "x": 80,
+          "y": 1140,
+          "width": 920,
+          "height": 440
+        },
+        "cueFrom": 132,
+        "cueDuration": 70
+      }
+    ],
+    "fingerprint": "8b853db91437307b22ace50e101cb797fa16d468738f349ee445a2fc015d4562"
+  },
+  "variant": "B"
+}
